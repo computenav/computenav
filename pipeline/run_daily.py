@@ -2800,7 +2800,7 @@ def parse_elipic_mi300x(rec, fx):
     raw = rec["body"].decode("utf-8", "replace")
     if re.search(r"internal_server_error|critical error", raw, re.I):
         return []
-    txt = textify(raw)
+    txt = textify(rec["body"])
     if not re.search(r"MI300X", txt, re.I):
         return []
     price = None
@@ -3379,7 +3379,18 @@ def insert_observations(conn, rows):
     existing = {r[1] for r in conn.execute("PRAGMA table_info(observations)").fetchall()}
     cols = list(OBS_COLS) + [c for c in SEA_OBS_COLS if c in existing]
     q = "INSERT INTO observations (" + ",".join(cols) + ") VALUES (" + ",".join(["?"] * len(cols)) + ")"
-    conn.executemany(q, [[r.get(c) for c in cols] for r in rows])
+    # include_in_sea_* are NOT NULL DEFAULT 0 once the SEA migration has run.
+    # Official (non-SEA) rows do not carry these keys, and an explicit NULL
+    # bypasses the column default, so coerce missing/None to 0 here.
+    sea_flag_cols = {"include_in_sea_income", "include_in_sea_market", "include_in_sea_cost"}
+
+    def _val(r, c):
+        v = r.get(c)
+        if c in sea_flag_cols and v is None:
+            return 0
+        return v
+
+    conn.executemany(q, [[_val(r, c) for c in cols] for r in rows])
 
 
 def upsert_index(conn, rows, health=None):
