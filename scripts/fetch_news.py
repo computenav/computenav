@@ -35,7 +35,7 @@ UA = (
     "+https://computenav.github.io/computenav/)"
 )
 TIMEOUT = 15
-MAX_ITEMS = 8
+MAX_ITEMS = 12
 MAX_AGE_DAYS = 14
 
 # Free public RSS/Atom feeds. A non-200 or non-XML response is skipped.
@@ -152,7 +152,9 @@ SOURCE_RANK = {
     "bloomberg": 5, "reuters": 5, "cnbc": 5, "financial times": 5, "ft": 5,
     "wsj": 5, "wall street journal": 5, "associated press": 5, "ap news": 5,
     "bbc": 5, "bbc news": 5, "nikkei": 5, "nikkei asia": 5,
-    "nvidia": 5, "nvidia newsroom": 5, "amd": 5, "federal register": 5,
+    "nvidia": 5, "nvidia newsroom": 5, "amd": 5, "federal register": 5, "sec": 5,
+    "commerce department": 4, "u.s. news": 3, "us news": 3,
+    "channel newsasia": 4, "cna": 4, "bangkok post": 3,
     "tom's hardware": 4, "the register": 4, "ars technica": 4, "techcrunch": 4,
     "engadget": 4,
     "hpcwire": 4, "servethehome": 4, "data center dynamics": 4, "the verge": 4,
@@ -162,7 +164,8 @@ SOURCE_RANK = {
 
 KNOWN_OUTLETS = tuple(sorted((
     "Bloomberg", "Bloomberg.com", "Reuters", "CNBC", "TechCrunch",
-    "Federal Register", "Engadget",
+    "Federal Register", "Engadget", "Channel NewsAsia", "CNA", "Bangkok Post",
+    "U.S. News", "US News", "SEC", "Commerce Department",
     "Tom's Hardware", "The Register", "HPCwire", "ServeTheHome",
     "Data Center Dynamics", "NVIDIA", "NVIDIA Developer", "NVIDIA Newsroom",
     "NVIDIA Technical Blog", "AMD", "Ars Technica", "Wired", "WIRED",
@@ -284,6 +287,12 @@ def parse_date(raw: str | None) -> datetime | None:
     if not raw:
         return None
     s = raw.strip()
+    # Date-only strings are calendar dates in PT, not UTC midnight.
+    for fmt in ("%Y-%m-%d", "%B %d, %Y", "%b %d, %Y"):
+        try:
+            return datetime.strptime(s, fmt).replace(hour=12, tzinfo=TZ)
+        except ValueError:
+            pass
     try:
         dt = parsedate_to_datetime(s)
         if dt.tzinfo is None:
@@ -531,13 +540,13 @@ def collect(now: datetime) -> list[dict]:
             })
     items.extend(fetch_pinned(now))
     unique = cluster_items(items)
-    unique.sort(key=lambda it: (it.get("pin", 0), it["dt"].timestamp()), reverse=True)
     preferred = [it for it in unique if it.get("pin") or source_rank(it["source"]) >= 3]
     if len(preferred) >= 5:
         unique = preferred
-        unique.sort(key=lambda it: (it.get("pin", 0), it["dt"].timestamp()), reverse=True)
+    unique = cap_items(unique, MAX_ITEMS)
+    unique.sort(key=lambda it: it["dt"].timestamp(), reverse=True)
     out = []
-    for it in unique[:MAX_ITEMS]:
+    for it in unique:
         out.append({
             "title": shorten(it["title"]),
             "source": it["source"],
@@ -545,6 +554,27 @@ def collect(now: datetime) -> list[dict]:
             "url": it["url"],
         })
     return out
+
+
+def cap_items(items: list[dict], cap: int) -> list[dict]:
+    """Keep at most cap items. Drop oldest RSS first, then oldest pins.
+
+    Prefer to keep Federal Register 2026-23999 if it is in the set.
+    """
+    if len(items) <= cap:
+        return items
+    pins = [it for it in items if it.get("pin")]
+    rss = [it for it in items if not it.get("pin")]
+    rss.sort(key=lambda it: it["dt"], reverse=True)
+    def is_fr_23999(it: dict) -> bool:
+        return "2026-23999" in (it.get("url") or "")
+    keep = [p for p in pins if is_fr_23999(p)]
+    other_pins = [p for p in pins if not is_fr_23999(p)]
+    other_pins.sort(key=lambda it: it["dt"], reverse=True)
+    pins_ordered = keep + other_pins
+    if len(pins_ordered) >= cap:
+        return pins_ordered[:cap]
+    return pins_ordered + rss[: cap - len(pins_ordered)]
 
 
 def shorten(title: str, limit: int = 140) -> str:
@@ -598,6 +628,8 @@ def fetch_pinned(now: datetime) -> list[dict]:
             out.append(item)
 
     # Other specified pages: real <h1>/og:title only; skip if blocked or empty.
+    # Pinned: NVIDIA export-compliance, Channel NewsAsia / Gigabyte, Bangkok Post,
+    # Engadget shipment halt, CNBC / Megaspeed.
     for source, url, pin in (
         (
             "Engadget",
@@ -607,6 +639,21 @@ def fetch_pinned(now: datetime) -> list[dict]:
         (
             "CNBC",
             "https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html",
+            1,
+        ),
+        (
+            "NVIDIA",
+            "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+            1,
+        ),
+        (
+            "Channel NewsAsia",
+            "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546",
+            1,
+        ),
+        (
+            "Bangkok Post",
+            "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban",
             1,
         ),
     ):
@@ -676,6 +723,7 @@ def fetch_pinned_page(source: str, url: str, pin: int, now: datetime) -> dict | 
         r'property="article:published_time" content="([^"]+)"',
         r'"datePublished"\s*:\s*"([^"]+)"',
         r'<time[^>]*datetime="([^"]+)"',
+        r'class="article-date">\s*([^<]+)',
     )
     dt = parse_date(pub)
     if not (title and public_ok(title) and dt and age_ok(dt, now)):
