@@ -1,18 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-11-30T18:56:54-08:00",
+  "updated_at_pt": "2026-12-01T06:57:10-08:00",
   "items": [
+    {
+      "title": "Nvidia is deploying more than 200,000 AI chips across Israel by 2030",
+      "source": "Quartz",
+      "date_pt": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Tc2NqUkQydUduYkQyTzJINk5yVUtYNkVjUWJWRHlWd0VOV1hQZVJEVnhaaE13WVZqLWxWRDFNcW5Gci1HSkZjY3lfVnk3UHBfQmhLbVFKRTA0QWhDLVJNYWRQVVl0QkE?oc=5"
+    },
+    {
+      "title": "NVIDIA Pairs Blackwell & Rubin Servers With Cerebras Wafer-Scale Engines In Multi-Year Partnership To Drive Ultrafast Token Generation",
+      "source": "Wccftech",
+      "date_pt": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORWgwZXlMc3B3Tk8yQ1B1RkFrMDc2NEZCNk1QLXdVVXlFR0ltbWFmQWN6ZDFsQ191dlNCWXlQaE5CeGQzTm5TYjh2blctN1JrdlJlXzE4TE4zQlhvVFdMYTJhNXkwWG9uNDhZaUtxNTU3ekotWDQ4WTRtc1ZGTHB1bTJ2Zm1SeTNoTmNoWG5ZVG12eGY2MW1F0gGcAUFVX3lxTFB4eGRvMllqcWRPcF9TRkZCNS1hWVEyRGxMU1o4RC1fR1U2alNYVmRQeUhObDZnTnNGQlVkZmYxUENrSU83end4N3hTSmtvaGJ2d1NrenhnQjdKV2NhRjl5TFYxdlhoQTVNVXg0RmlOTmlHeTNGZXNsbGFSZndyZVU5ckRocVpOZUV3bUFEam5KUWcwajNpWHFQdk5Jbw?oc=5"
+    },
+    {
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "source": "NVIDIA",
+      "date_pt": "2026-12-01",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    },
     {
       "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
       "source": "NVIDIA",
       "date_pt": "2026-11-30",
       "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
-    },
-    {
-      "title": "GPU-hours now have a price floor. Enterprise loyalty will go to AI clouds that deliver a solution",
-      "source": "TechCrunch",
-      "date_pt": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMlJtY0c5Ynp5TGVBVkNZd0VZNW94eUUxXzRXU1RKcm41RW5vSUZFUDYwVC1Sa1VCbGVHbnh4dG96SkJpZ1ZrQTg0TjZncFFYajdaaThQdGl4U2QtaWRic1llenlPUG01Yk9NZHRIajVndnp0dTJEUUJoQXlOeXBVUXV6NnZxNDFMZ0hRX05HWTVuX1ZSWXh2LUdWVzhhUGRmak5xN0RHeHNzSHRCWWJNRFU2aGpGRExHTXNfR3QyVzgyNjZOUzBWdlR3WjV6NlUwZFBnUWVqWQ?oc=5"
     },
     {
       "title": "Nvidia and others unveil plans for AI factory build-out in Israel",
@@ -33,22 +45,10 @@
       "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
     },
     {
-      "title": "Distributors shrug off Nvidia chip ban",
-      "source": "Bangkok Post",
-      "date_pt": "2026-11-27",
-      "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban"
-    },
-    {
       "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
       "source": "Bloomberg",
       "date_pt": "2026-11-27",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5"
-    },
-    {
-      "title": "Intel’s Four-Year-Old Gaudi Chips Deliver 60% Higher Decode Throughput Than NVIDIA’s H100 in Qwen3.5-27B, As AI Software Optimizations...",
-      "source": "Wccftech",
-      "date_pt": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbHNLLUs2Q29kWmlnYW91akl6TjBsb3JwZzFZZ2pEa2xZUmliR2NPRDhMdFYydDQ0M0t6QWMxYnNGUzNySWJrUHVXcGRDb3c1c0NrMktsN2dKaldjRlMwZzBFNndNNFEwb3B4WE4teWlnR1NqWVFRT0Y1ZzFTTHBaMW1OLXZUQdIBiwFBVV95cUxQTWpJbXEwZHdIU0pTalpscnc3aWxRRjVBa1k3SC04dl9SdDBlQjRCSFJSZTBPZGtRT2RZN0dfak82ekxLY2E2S0IzRVdVYlVzVVN6R1NFYkZWelNuR0ZfdGRQTWZsUDNDbjd0VzJEdFBZZFF3Y2g5NTlZWVB2dXJkNzYwMVd4elFOQWxR?oc=5"
     },
     {
       "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
