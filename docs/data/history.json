@@ -282,8 +282,8 @@
         },
         {
           "asof_date_pt": "2026-11-30",
-          "computed_at_pt": "2026-11-30T09:08:06.298092-08:00",
-          "nav_indicative_usd": 20023.48,
+          "computed_at_pt": "2026-11-30T18:56:53.649191-08:00",
+          "nav_indicative_usd": 19996.31,
           "market_usd": null,
           "income_usd": 41123.05,
           "cost_usd": null,
@@ -586,10 +586,10 @@
         },
         {
           "asof_date_pt": "2026-11-30",
-          "computed_at_pt": "2026-11-30T09:08:06.298092-08:00",
-          "nav_indicative_usd": 16869.18,
+          "computed_at_pt": "2026-11-30T18:56:53.649191-08:00",
+          "nav_indicative_usd": 17528.38,
           "market_usd": null,
-          "income_usd": 26032.52,
+          "income_usd": 28115.12,
           "cost_usd": null,
           "market_n": 2,
           "income_n": 3,
@@ -890,10 +890,10 @@
         },
         {
           "asof_date_pt": "2026-11-30",
-          "computed_at_pt": "2026-11-30T09:08:06.298092-08:00",
+          "computed_at_pt": "2026-11-30T18:56:53.649191-08:00",
           "nav_indicative_usd": null,
-          "market_usd": 7253.3,
-          "income_usd": 14786.47,
+          "market_usd": 7222.1,
+          "income_usd": 15098.86,
           "cost_usd": null,
           "market_n": 3,
           "income_n": 9,
@@ -1194,7 +1194,7 @@
         },
         {
           "asof_date_pt": "2026-11-30",
-          "computed_at_pt": "2026-11-30T09:08:06.298092-08:00",
+          "computed_at_pt": "2026-11-30T18:56:53.649191-08:00",
           "nav_indicative_usd": 20721.89,
           "market_usd": null,
           "income_usd": 20721.89,
@@ -1366,7 +1366,7 @@
         },
         {
           "asof_date_pt": "2026-11-30",
-          "computed_at_pt": "2026-11-30T09:08:06.298092-08:00",
+          "computed_at_pt": "2026-11-30T18:56:53.649191-08:00",
           "nav_indicative_usd": null,
           "nav_hidden": true,
           "carried_forward": false,
@@ -1452,7 +1452,7 @@
         },
         {
           "asof_date_pt": "2026-11-30",
-          "computed_at_pt": "2026-11-30T09:08:06.298092-08:00",
+          "computed_at_pt": "2026-11-30T18:56:53.649191-08:00",
           "nav_indicative_usd": null,
           "market_usd": null,
           "income_usd": 31134.89,
@@ -1651,8 +1651,8 @@
         },
         {
           "asof_date_pt": "2026-11-30",
-          "computed_at_pt": "2026-11-30T09:08:06.298092-08:00",
-          "nav_indicative_usd": 35551.55,
+          "computed_at_pt": "2026-11-30T18:56:53.649191-08:00",
+          "nav_indicative_usd": 35545.79,
           "market_usd": null,
           "income_usd": null,
           "cost_usd": null,
@@ -1785,13 +1785,13 @@
                 "biznet_neo"
               ],
               "market_usd": null,
-              "income_usd": 51708.27,
+              "income_usd": 51679.49,
               "cost_usd": null,
-              "nav_indicative_usd": 51708.27,
+              "nav_indicative_usd": 51679.49,
               "market_n": 0,
               "income_n": 3,
               "cost_n": 0,
-              "rental_median_usd_per_hour": 4.9657,
+              "rental_median_usd_per_hour": 4.963,
               "new_card_usd": null,
               "insufficient_sample": {
                 "market": false,
@@ -1838,5 +1838,5 @@
     "2026-11-27",
     "2026-11-30"
   ],
-  "generated_at_pt": "2026-11-30T09:08:06.298092-08:00"
+  "generated_at_pt": "2026-11-30T18:56:53.649191-08:00"
 }
