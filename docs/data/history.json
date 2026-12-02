@@ -328,7 +328,7 @@
         },
         {
           "asof_date_pt": "2026-12-02",
-          "computed_at_pt": "2026-12-02T03:07:25.052356-08:00",
+          "computed_at_pt": "2026-12-02T12:41:08.609237-08:00",
           "nav_indicative_usd": 21175.97,
           "market_usd": null,
           "income_usd": 44684.3,
@@ -678,7 +678,7 @@
         },
         {
           "asof_date_pt": "2026-12-02",
-          "computed_at_pt": "2026-12-02T03:07:25.052356-08:00",
+          "computed_at_pt": "2026-12-02T12:41:08.609237-08:00",
           "nav_indicative_usd": 17519.55,
           "market_usd": null,
           "income_usd": 28115.12,
@@ -1028,7 +1028,7 @@
         },
         {
           "asof_date_pt": "2026-12-02",
-          "computed_at_pt": "2026-12-02T03:07:25.052356-08:00",
+          "computed_at_pt": "2026-12-02T12:41:08.609237-08:00",
           "nav_indicative_usd": null,
           "market_usd": 7213.57,
           "income_usd": 15098.86,
@@ -1378,7 +1378,7 @@
         },
         {
           "asof_date_pt": "2026-12-02",
-          "computed_at_pt": "2026-12-02T03:07:25.052356-08:00",
+          "computed_at_pt": "2026-12-02T12:41:08.609237-08:00",
           "nav_indicative_usd": 20721.89,
           "market_usd": null,
           "income_usd": 20721.89,
@@ -1574,7 +1574,7 @@
         },
         {
           "asof_date_pt": "2026-12-02",
-          "computed_at_pt": "2026-12-02T03:07:25.052356-08:00",
+          "computed_at_pt": "2026-12-02T12:41:08.609237-08:00",
           "nav_indicative_usd": null,
           "nav_hidden": true,
           "carried_forward": false,
@@ -1706,13 +1706,13 @@
         },
         {
           "asof_date_pt": "2026-12-02",
-          "computed_at_pt": "2026-12-02T03:07:25.052356-08:00",
+          "computed_at_pt": "2026-12-02T12:41:08.609237-08:00",
           "nav_indicative_usd": null,
           "market_usd": null,
-          "income_usd": 31134.89,
+          "income_usd": 29052.29,
           "cost_usd": null,
           "market_n": 0,
-          "income_n": 5,
+          "income_n": 4,
           "cost_n": 1,
           "insufficient_sample": {
             "market": false,
@@ -2247,7 +2247,7 @@
         },
         {
           "asof_date_pt": "2026-12-02",
-          "computed_at_pt": "2026-12-02T03:07:25.052356-08:00",
+          "computed_at_pt": "2026-12-02T12:41:08.609237-08:00",
           "nav_indicative_usd": 35525.47,
           "market_usd": null,
           "income_usd": null,
@@ -2436,5 +2436,5 @@
     "2026-12-01",
     "2026-12-02"
   ],
-  "generated_at_pt": "2026-12-02T03:07:25.052356-08:00"
+  "generated_at_pt": "2026-12-02T12:41:08.609237-08:00"
 }
