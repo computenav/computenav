@@ -22,7 +22,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -154,7 +154,8 @@ SOURCE_RANK = {
     "bbc": 5, "bbc news": 5, "nikkei": 5, "nikkei asia": 5,
     "nvidia": 5, "nvidia newsroom": 5, "amd": 5, "federal register": 5, "sec": 5,
     "commerce department": 4, "u.s. news": 3, "us news": 3,
-    "channel newsasia": 4, "cna": 4, "bangkok post": 3,
+    "channel newsasia": 4, "cna": 4, "bangkok post": 3, "the star": 3,
+    "caixin global": 4, "caixin": 4,
     "tom's hardware": 4, "the register": 4, "ars technica": 4, "techcrunch": 4,
     "engadget": 4,
     "hpcwire": 4, "servethehome": 4, "data center dynamics": 4, "the verge": 4,
@@ -165,6 +166,7 @@ SOURCE_RANK = {
 KNOWN_OUTLETS = tuple(sorted((
     "Bloomberg", "Bloomberg.com", "Reuters", "CNBC", "TechCrunch",
     "Federal Register", "Engadget", "Channel NewsAsia", "CNA", "Bangkok Post",
+    "The Star", "Caixin Global", "Caixin",
     "U.S. News", "US News", "SEC", "Commerce Department",
     "Tom's Hardware", "The Register", "HPCwire", "ServeTheHome",
     "Data Center Dynamics", "NVIDIA", "NVIDIA Developer", "NVIDIA Newsroom",
@@ -283,10 +285,55 @@ def source_rank(source: str) -> int:
     return SOURCE_RANK.get(key, 1)
 
 
+def _parse_named_tz_date(s: str) -> datetime | None:
+    """Parse dates that include a named offset such as MYT or GMT+8."""
+    m = re.search(
+        r"(?:\w+,\s+)?(\d{1,2} [A-Za-z]{3,9} \d{4})\s*\|\s*(\d{1,2}:\d{2})\s*([AP]M)\s*(MYT|SGT|HKT)\b",
+        s,
+        re.I,
+    )
+    if m:
+        dt = None
+        for fmt in ("%d %b %Y %I:%M %p", "%d %B %Y %I:%M %p"):
+            try:
+                dt = datetime.strptime(
+                    f"{m.group(1)} {m.group(2)} {m.group(3).upper()}", fmt
+                )
+                break
+            except ValueError:
+                continue
+        if dt:
+            off = {"MYT": 8, "SGT": 8, "HKT": 8}[m.group(4).upper()]
+            return dt.replace(tzinfo=timezone(timedelta(hours=off)))
+    m = re.search(
+        r"([A-Za-z]{3,9}\.?\s+\d{1,2},\s+\d{4})\s+(\d{1,2}:\d{2})\s*([ap]\.?m\.?)\s*(?:GMT|UTC)\s*([+-]\d{1,2})\b",
+        s,
+        re.I,
+    )
+    if m:
+        monthday = m.group(1).replace(".", "")
+        ampm = m.group(3).replace(".", "").upper()
+        dt = None
+        for fmt in ("%b %d, %Y %I:%M %p", "%B %d, %Y %I:%M %p"):
+            try:
+                dt = datetime.strptime(f"{monthday} {m.group(2)} {ampm}", fmt)
+                break
+            except ValueError:
+                continue
+        if dt:
+            return dt.replace(tzinfo=timezone(timedelta(hours=int(m.group(4)))))
+    return None
+
+
 def parse_date(raw: str | None) -> datetime | None:
     if not raw:
         return None
-    s = raw.strip()
+    s = raw.strip().replace("\xa0", " ")
+    s = re.sub(r"\s+", " ", s)
+    s = re.sub(r"^Published:\s*", "", s, flags=re.I)
+    named = _parse_named_tz_date(s)
+    if named is not None:
+        return named
     # Date-only strings are calendar dates in PT, not UTC midnight.
     for fmt in ("%Y-%m-%d", "%B %d, %Y", "%b %d, %Y"):
         try:
@@ -656,6 +703,21 @@ def fetch_pinned(now: datetime) -> list[dict]:
             "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban",
             1,
         ),
+        (
+            "The Star",
+            "https://www.thestar.com.my/news/nation/2026/12/01/us-must-list-nvidia-chip-importers-in-m039sia-to-help-monitor-export-restrictions-says-minister",
+            1,
+        ),
+        (
+            "Caixin Global",
+            "https://www.caixinglobal.com/2026-12-01/in-depth-us-ai-chip-controls-disrupt-southeast-asias-data-center-boom-102510239.html",
+            1,
+        ),
+        (
+            "CNBC",
+            "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html",
+            1,
+        ),
     ):
         item = fetch_pinned_page(source, url, pin, now)
         if item:
@@ -705,6 +767,41 @@ def fetch_fr_document(doc_number: str, now: datetime) -> dict | None:
     }
 
 
+def extract_pub_datetime(html: str):
+    """Pick the best publication timestamp from a page.
+
+    Prefer strings that include a named timezone (MYT, GMT+8) over a bare
+    date or a Zulu time that may actually be local time mislabeled as UTC.
+    """
+    patterns = (
+        r'class="cons-date">\s*(?:Published:\s*)?([^<]+)',
+        r'(\d{1,2} [A-Za-z]{3,9} \d{4}\s*\|\s*\d{1,2}:\d{2}\s*[AP]M\s*MYT)',
+        r'property="article:published_time" content="([^"]+)"',
+        r'"datePublished"\s*:\s*"([^"]+)"',
+        r'<time[^>]*datetime="([^"]+)"',
+        r'class="article-date">\s*([^<]+)',
+    )
+    cands = []
+    for pat in patterns:
+        for m in re.finditer(pat, html, re.I | re.S):
+            raw = clean_text(m.group(1))
+            if raw:
+                cands.append(raw)
+    def score(s: str) -> int:
+        if re.search(r"\b(?:MYT|SGT|HKT)\b|(?:GMT|UTC)\s*[+-]\d", s, re.I):
+            return 3
+        if re.search(r"[+-]\d{2}:?\d{2}$", s.strip()):
+            return 2
+        if re.search(r"T\d{2}:\d{2}", s):
+            return 1
+        return 0
+    for raw in sorted(cands, key=score, reverse=True):
+        dt = parse_date(raw)
+        if dt:
+            return dt
+    return None
+
+
 def fetch_pinned_page(source: str, url: str, pin: int, now: datetime) -> dict | None:
     log(f"pinned: {source}")
     _, raw = http_get(url, "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8")
@@ -718,14 +815,7 @@ def fetch_pinned_page(source: str, url: str, pin: int, now: datetime) -> dict | 
         r"<title[^>]*>(.*?)</title>",
     )
     title = strip_source_suffix(title, source)
-    pub = html_attr(
-        html,
-        r'property="article:published_time" content="([^"]+)"',
-        r'"datePublished"\s*:\s*"([^"]+)"',
-        r'<time[^>]*datetime="([^"]+)"',
-        r'class="article-date">\s*([^<]+)',
-    )
-    dt = parse_date(pub)
+    dt = extract_pub_datetime(html)
     if not (title and public_ok(title) and dt and age_ok(dt, now)):
         log(f"  {source} headline/date not found; skipped")
         return None

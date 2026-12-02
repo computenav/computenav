@@ -1,7 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-02T03:07:25-08:00",
+  "updated_at_pt": "2026-12-02T12:39:38-08:00",
   "items": [
+    {
+      "title": "AMD Appoints Jeff Wittich to Lead Data Center GPU Business",
+      "source": "AMD",
+      "date_pt": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHVublBLSGIyeE1LRllIQ2JDODlUY2tZRHpOZTBMVnVXcmlLR0FtUllhSHlwTDl6OV9FUkY1Tlg4MEpaaDd0WjJPUTd5OEc3ZEZBdzZ6cUhCYTNkSHYxNEF2WEVwNjloaFphb01XZElaNkliUDQ5aU1EQTg5Y2l5ZzByMlZSYy1yRmRpZzM2MA?oc=5"
+    },
     {
       "title": "NVIDIA’s Alleged $25 Million “Gift” To The White House Ballroom Opened Doors To H200 Shipments To China “Within A Couple Of Months,” Says...",
       "source": "Wccftech",
@@ -9,28 +15,16 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTndLTUZLUkQtQjZUUWgyXzJGc2pFOU9XMlMyZjhUdEhEMElTV0RSYmU1dFlyeVplTV9fRmRac1lMY1J0MGo1SlZyQ0g4RkgybWw3MHhjS2tCME53TjI2ZEJmMWpvZDRfMXhDMkVzUnAyRVoyLTZ3eTRkeXlkSEJjei10U3JiU1RfdzhKSnpXOHZEbGhqbUZMSnY3OHpzVEU2X1RmUXlMby1DeFZfTS1KakhnOS3SAboBQVVfeXFMUC1ITHBHb2VfaGNyUy1memFITTdNaUhMNDJhX3F6Y05XSy1IR25FT1ZybDhzeExYNlpWVEJzSlZETnRNVzBXd3A3UU1OYkg5TVlKcnRRSE9Gem14V0ctbXBPczJlcjBDZXIwWW5KbVdWYzMxVWJwQkRmZDM1ODMtWTNwUmFDZVlWUEpNNGdpZmJyc2QtYjRYaFdTTUhkM2ZfbnNQcWhTNEhCNnZnbjJjOGkyM0pGNF9DOGNR?oc=5"
     },
     {
-      "title": "Huawei Cloud starts renting its flagship GPU clusters to the world",
-      "source": "The Register",
-      "date_pt": "2026-12-01",
-      "url": "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893"
+      "title": "US must list Nvidia chip importers in M'sia to help monitor export restrictions, says minister",
+      "source": "The Star",
+      "date_pt": "2026-11-30",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/01/us-must-list-nvidia-chip-importers-in-m039sia-to-help-monitor-export-restrictions-says-minister"
     },
     {
-      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform",
-      "source": "HPCwire",
-      "date_pt": "2026-12-01",
-      "url": "https://www.hpcwire.com/off-the-wire/nvidia-launches-vera-rubin-nvl72-space-computing-platform/"
-    },
-    {
-      "title": "AWS to deploy two million additional Nvidia GPUs in next two years",
-      "source": "Data Center Dynamics",
-      "date_pt": "2026-12-01",
-      "url": "https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/"
-    },
-    {
-      "title": "NVIDIA Pairs Blackwell & Rubin Servers With Cerebras Wafer-Scale Engines In Multi-Year Partnership To Drive Ultrafast Token Generation",
-      "source": "Wccftech",
-      "date_pt": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORWgwZXlMc3B3Tk8yQ1B1RkFrMDc2NEZCNk1QLXdVVXlFR0ltbWFmQWN6ZDFsQ191dlNCWXlQaE5CeGQzTm5TYjh2blctN1JrdlJlXzE4TE4zQlhvVFdMYTJhNXkwWG9uNDhZaUtxNTU3ekotWDQ4WTRtc1ZGTHB1bTJ2Zm1SeTNoTmNoWG5ZVG12eGY2MW1F0gGcAUFVX3lxTFB4eGRvMllqcWRPcF9TRkZCNS1hWVEyRGxMU1o4RC1fR1U2alNYVmRQeUhObDZnTnNGQlVkZmYxUENrSU83end4N3hTSmtvaGJ2d1NrenhnQjdKV2NhRjl5TFYxdlhoQTVNVXg0RmlOTmlHeTNGZXNsbGFSZndyZVU5ckRocVpOZUV3bUFEam5KUWcwajNpWHFQdk5Jbw?oc=5"
+      "title": "In Depth: U.S. AI Chip Controls Disrupt Southeast Asia’s Data Center Boom",
+      "source": "Caixin Global",
+      "date_pt": "2026-11-30",
+      "url": "https://www.caixinglobal.com/2026-12-01/in-depth-us-ai-chip-controls-disrupt-southeast-asias-data-center-boom-102510239.html"
     },
     {
       "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
@@ -61,6 +55,12 @@
       "source": "Federal Register",
       "date_pt": "2026-11-25",
       "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
+    },
+    {
+      "title": "Nvidia sellers seek new buyers as U.S. curbs China AI chip access, sources tell CNBC",
+      "source": "CNBC",
+      "date_pt": "2026-11-25",
+      "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html"
     },
     {
       "title": "U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy",
