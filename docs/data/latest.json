@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "asof_date_pt": "2026-12-01",
-  "computed_at_pt": "2026-12-01T06:57:10.454600-08:00",
-  "computed_at_utc": "2026-12-01T14:57:10.454600+00:00",
-  "run_id": "20261201T065452_PT",
+  "asof_date_pt": "2026-12-02",
+  "computed_at_pt": "2026-12-02T03:07:25.052356-08:00",
+  "computed_at_utc": "2026-12-02T11:07:25.052356+00:00",
+  "run_id": "20261202T030629_PT",
   "disclaimer": "High-school student research project. Indicative data only, no sold transactions yet; income/cost parameters are placeholders to be calibrated. Not an official index. Not investment advice.",
   "sold_count_today": 0,
-  "observation_count": 134,
+  "observation_count": 133,
   "official_observation_counts": {
     "market": 6,
     "income": 32,
@@ -14,7 +14,7 @@
   },
   "fx": {
     "source": "https://www.exchangerate-api.com (https://www.exchangerate-api.com/docs/free)",
-    "asof_utc": "Tue, 01 Dec 2026 00:02:31 +0000",
+    "asof_utc": "Wed, 02 Dec 2026 00:02:32 +0000",
     "note": "All published values are in USD. Non-USD source prices are converted to USD internally at this daily FX rate; the rates themselves are not published."
   },
   "assumptions": {
@@ -78,7 +78,7 @@
     "H100_SXM": {
       "model_key": "H100_SXM",
       "label": "H100 SXM",
-      "nav_indicative_usd": 21183.4,
+      "nav_indicative_usd": 21175.97,
       "market_usd": null,
       "income_usd": 44684.3,
       "cost_usd": null,
@@ -108,7 +108,7 @@
     "H100_PCIe": {
       "model_key": "H100_PCIe",
       "label": "H100 PCIe",
-      "nav_indicative_usd": 17528.38,
+      "nav_indicative_usd": 17519.55,
       "market_usd": null,
       "income_usd": 28115.12,
       "cost_usd": null,
@@ -139,7 +139,7 @@
       "model_key": "A100_80GB",
       "label": "A100 80GB",
       "nav_indicative_usd": null,
-      "market_usd": 7222.1,
+      "market_usd": 7213.57,
       "income_usd": 15098.86,
       "cost_usd": null,
       "market_n": 3,
@@ -230,7 +230,7 @@
     "SEA": {
       "model_key": "SEA",
       "label": "Southeast Asia GPU (Singapore, Malaysia, Indonesia, Vietnam) — separate sub-index, not in composite",
-      "nav_indicative_usd": 35545.79,
+      "nav_indicative_usd": 35525.47,
       "market_usd": null,
       "income_usd": null,
       "cost_usd": null,
@@ -400,13 +400,13 @@
             "biznet_neo"
           ],
           "market_usd": null,
-          "income_usd": 51679.49,
+          "income_usd": 51577.91,
           "cost_usd": null,
-          "nav_indicative_usd": 51679.49,
+          "nav_indicative_usd": 51577.91,
           "market_n": 0,
           "income_n": 3,
           "cost_n": 0,
-          "rental_median_usd_per_hour": 4.963,
+          "rental_median_usd_per_hour": 4.9532,
           "new_card_usd": null,
           "insufficient_sample": {
             "market": false,
@@ -461,13 +461,13 @@
     },
     {
       "source_id": "anchorgpu",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "http_status": null,
-      "observation_count": 0,
+      "http_status": 200,
+      "observation_count": 3,
       "role": "cross_check_only",
       "observation_only": false,
-      "error": "TimeoutError: The read operation timed out"
+      "error": null
     },
     {
       "source_id": "geniushpc",
@@ -604,7 +604,7 @@
       "ok": true,
       "skipped": false,
       "http_status": 200,
-      "observation_count": 6,
+      "observation_count": 2,
       "role": "collected",
       "observation_only": false,
       "error": null

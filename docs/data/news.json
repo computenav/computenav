@@ -1,12 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-01T06:57:10-08:00",
+  "updated_at_pt": "2026-12-02T03:07:25-08:00",
   "items": [
     {
-      "title": "Nvidia is deploying more than 200,000 AI chips across Israel by 2030",
-      "source": "Quartz",
+      "title": "NVIDIA’s Alleged $25 Million “Gift” To The White House Ballroom Opened Doors To H200 Shipments To China “Within A Couple Of Months,” Says...",
+      "source": "Wccftech",
+      "date_pt": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTndLTUZLUkQtQjZUUWgyXzJGc2pFOU9XMlMyZjhUdEhEMElTV0RSYmU1dFlyeVplTV9fRmRac1lMY1J0MGo1SlZyQ0g4RkgybWw3MHhjS2tCME53TjI2ZEJmMWpvZDRfMXhDMkVzUnAyRVoyLTZ3eTRkeXlkSEJjei10U3JiU1RfdzhKSnpXOHZEbGhqbUZMSnY3OHpzVEU2X1RmUXlMby1DeFZfTS1KakhnOS3SAboBQVVfeXFMUC1ITHBHb2VfaGNyUy1memFITTdNaUhMNDJhX3F6Y05XSy1IR25FT1ZybDhzeExYNlpWVEJzSlZETnRNVzBXd3A3UU1OYkg5TVlKcnRRSE9Gem14V0ctbXBPczJlcjBDZXIwWW5KbVdWYzMxVWJwQkRmZDM1ODMtWTNwUmFDZVlWUEpNNGdpZmJyc2QtYjRYaFdTTUhkM2ZfbnNQcWhTNEhCNnZnbjJjOGkyM0pGNF9DOGNR?oc=5"
+    },
+    {
+      "title": "Huawei Cloud starts renting its flagship GPU clusters to the world",
+      "source": "The Register",
       "date_pt": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Tc2NqUkQydUduYkQyTzJINk5yVUtYNkVjUWJWRHlWd0VOV1hQZVJEVnhaaE13WVZqLWxWRDFNcW5Gci1HSkZjY3lfVnk3UHBfQmhLbVFKRTA0QWhDLVJNYWRQVVl0QkE?oc=5"
+      "url": "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893"
+    },
+    {
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform",
+      "source": "HPCwire",
+      "date_pt": "2026-12-01",
+      "url": "https://www.hpcwire.com/off-the-wire/nvidia-launches-vera-rubin-nvl72-space-computing-platform/"
+    },
+    {
+      "title": "AWS to deploy two million additional Nvidia GPUs in next two years",
+      "source": "Data Center Dynamics",
+      "date_pt": "2026-12-01",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/"
     },
     {
       "title": "NVIDIA Pairs Blackwell & Rubin Servers With Cerebras Wafer-Scale Engines In Multi-Year Partnership To Drive Ultrafast Token Generation",
@@ -15,28 +33,10 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORWgwZXlMc3B3Tk8yQ1B1RkFrMDc2NEZCNk1QLXdVVXlFR0ltbWFmQWN6ZDFsQ191dlNCWXlQaE5CeGQzTm5TYjh2blctN1JrdlJlXzE4TE4zQlhvVFdMYTJhNXkwWG9uNDhZaUtxNTU3ekotWDQ4WTRtc1ZGTHB1bTJ2Zm1SeTNoTmNoWG5ZVG12eGY2MW1F0gGcAUFVX3lxTFB4eGRvMllqcWRPcF9TRkZCNS1hWVEyRGxMU1o4RC1fR1U2alNYVmRQeUhObDZnTnNGQlVkZmYxUENrSU83end4N3hTSmtvaGJ2d1NrenhnQjdKV2NhRjl5TFYxdlhoQTVNVXg0RmlOTmlHeTNGZXNsbGFSZndyZVU5ckRocVpOZUV3bUFEam5KUWcwajNpWHFQdk5Jbw?oc=5"
     },
     {
-      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
-      "source": "NVIDIA",
-      "date_pt": "2026-12-01",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
-    },
-    {
       "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
       "source": "NVIDIA",
       "date_pt": "2026-11-30",
       "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
-    },
-    {
-      "title": "Nvidia and others unveil plans for AI factory build-out in Israel",
-      "source": "AP News",
-      "date_pt": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa29kVHhWRVA2b2M5VFRhLUpSMUVMR1dtTTFaMGJXM2doeHlYRFZ6d1VEXzJqWG9ESDFJbVVSeDJMLTVCOWQzbzVFZ25kU3VnUlB0N0phZUFVLVpib1UyeVU3c0VlTkpkbzNDZFdvX1hkaEM1NWdTbG54OERjaDQ1Tm84MTRRNTgxdUxLYURlbw?oc=5"
-    },
-    {
-      "title": "Israel to Install 200,000 Nvidia Chips in Data Centers by 2030",
-      "source": "Bloomberg",
-      "date_pt": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGc1ODVfd0ZqR0pZbGpaUE96TEZpRjhfY21ZWnpjN0FIdnVWSjVidlo1aEFsTTRfUWw5c2ZyenN6bUhFREVFWDFoVTY0cUN6MFdXbnJKSkJLV25ZaWNkRHJlNkloTTJhYVVmTThsamlmUkRlX3dWYnhIRU1RQ3RvNnZBMDltVU8tdldZSzJmS0pRbVpXZnUyNk1WLWFvZTdvLTMwYW93dzBVWmNCVzhQQWJQbw?oc=5"
     },
     {
       "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
@@ -45,10 +45,10 @@
       "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
     },
     {
-      "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-      "source": "Bloomberg",
+      "title": "Distributors shrug off Nvidia chip ban",
+      "source": "Bangkok Post",
       "date_pt": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5"
+      "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban"
     },
     {
       "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
