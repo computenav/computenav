@@ -1,18 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-03T07:14:49-08:00",
+  "updated_at_pt": "2026-12-03T08:09:22-08:00",
   "items": [
     {
-      "title": "AMD Appoints Jeff Wittich to Lead Data Center GPU Business",
-      "source": "AMD",
-      "date_pt": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHVublBLSGIyeE1LRllIQ2JDODlUY2tZRHpOZTBMVnVXcmlLR0FtUllhSHlwTDl6OV9FUkY1Tlg4MEpaaDd0WjJPUTd5OEc3ZEZBdzZ6cUhCYTNkSHYxNEF2WEVwNjloaFphb01XZElaNkliUDQ5aU1EQTg5Y2l5ZzByMlZSYy1yRmRpZzM2MA?oc=5"
+      "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+      "source": "CNBC",
+      "date_pt": "2026-12-03",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
     },
     {
-      "title": "DeepSeek Speeds Up Huawei’s Ascend 950DT By 2.75x To ~6,800 Tokens/Sec While Generating ~40% of NVIDIA Blackwell’s Hourly Revenue With Only...",
-      "source": "Wccftech",
+      "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+      "source": "CNBC",
       "date_pt": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMXg0NEVZblc3N2NoSjc2Z3NUNzdHRFU5MXpjMm81VnJob0pwaG5fMjFGZTRpazl5ODRad0RfWnNOYXVSOENhdnMtd0kyX2F5cFNjbDhTbWJGWDBtbi1hTnlaT2p2U2ZickJzam5KSFBMcDNIR0dSVG9sN3JxQkhRUkI1ZDFkd3lXUkNkSlJUUzFpdWszdE00eEhxLVhNNmVnQ3BRVElualk4Sk9oRWpuQmlCeGs4dEJzemV4YVNHUFRHa1hLMlh6TkhkSUVFWU01bVFFcll4VFlLejhLTk9xaFVqcEk4Nnc3Sk90VVdBS09OU2xEV2FNb01rNDA2eF8z0gGGAkFVX3lxTE1xbW5OV0Njb3ppREoxSy1vTzZaUjV3ZXNNeF9maGZyZnE2SWZLS1owaW0yWDFlQlhoRU12eVRSaTZnR0lWNlFaUFdwdnlrMEY1VUNkTU0yWmE1S3lNaFRYM0V6QnV1bGV4eGJMM3MwV2FsWlVral9PSm9wUnAyX0pkU2o3UTJmWnJtNXJRRmg4WnRLajN0QjYtOGlDcTRlZ3p6RU5Xb1VDbUdia0ZvZHBaWXVnTmUwd2I3T2hnbnFJQmNqWEZMUlpFd056TUdKMUxlR2Z5UExoVVpfN3ltX1I3Uk54NUZBTk9uZWo0U3c3aEREQy1ONVRySmMwX084UlN2VmxFb1E?oc=5"
+      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+    },
+    {
+      "title": "AI Computing Futures Hit Speed Bump Over Manipulation Concerns",
+      "source": "Bloomberg Law",
+      "date_pt": "2026-12-02",
+      "url": "https://news.bloomberglaw.com/bloomberg-government-news/ai-computing-futures-hit-speed-bump-over-manipulation-concerns"
     },
     {
       "title": "US must list Nvidia chip importers in M'sia to help monitor export restrictions, says minister",
@@ -31,6 +37,12 @@
       "source": "NVIDIA",
       "date_pt": "2026-11-30",
       "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+    },
+    {
+      "title": "Some multiyear Nvidia GPU rental rates fall 20% or more as servers pile up after US curbs on Chinese remote access, The Information reports",
+      "source": "Dealroom",
+      "date_pt": "2026-11-30",
+      "url": "https://dealroom.co/news/177299-nvidia-gpu-rental-rates-slide-20-as-servers-pile-up/"
     },
     {
       "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
@@ -61,18 +73,6 @@
       "source": "CNBC",
       "date_pt": "2026-11-25",
       "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html"
-    },
-    {
-      "title": "U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy",
-      "source": "CNBC",
-      "date_pt": "2026-11-23",
-      "url": "https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html"
-    },
-    {
-      "title": "Addressing Remote Access to Advanced Semiconductors",
-      "source": "Federal Register",
-      "date_pt": "2026-11-19",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
     }
   ]
 }

@@ -12,6 +12,7 @@ are skipped.
 from __future__ import annotations
 
 import argparse
+import gzip
 import html
 import json
 import re
@@ -155,7 +156,8 @@ SOURCE_RANK = {
     "nvidia": 5, "nvidia newsroom": 5, "amd": 5, "federal register": 5, "sec": 5,
     "commerce department": 4, "u.s. news": 3, "us news": 3,
     "channel newsasia": 4, "cna": 4, "bangkok post": 3, "the star": 3,
-    "caixin global": 4, "caixin": 4,
+    "caixin global": 4, "caixin": 4, "bloomberg law": 5,
+    "dealroom": 3,
     "tom's hardware": 4, "the register": 4, "ars technica": 4, "techcrunch": 4,
     "engadget": 4,
     "hpcwire": 4, "servethehome": 4, "data center dynamics": 4, "the verge": 4,
@@ -166,7 +168,7 @@ SOURCE_RANK = {
 KNOWN_OUTLETS = tuple(sorted((
     "Bloomberg", "Bloomberg.com", "Reuters", "CNBC", "TechCrunch",
     "Federal Register", "Engadget", "Channel NewsAsia", "CNA", "Bangkok Post",
-    "The Star", "Caixin Global", "Caixin",
+    "The Star", "Caixin Global", "Caixin", "Bloomberg Law", "Dealroom",
     "U.S. News", "US News", "SEC", "Commerce Department",
     "Tom's Hardware", "The Register", "HPCwire", "ServeTheHome",
     "Data Center Dynamics", "NVIDIA", "NVIDIA Developer", "NVIDIA Newsroom",
@@ -427,7 +429,7 @@ def fetch(url: str) -> bytes | None:
     try:
         with urllib.request.urlopen(req, timeout=TIMEOUT, context=ctx) as resp:
             status = getattr(resp, "status", 200)
-            data = resp.read()
+            data = maybe_gunzip(resp.read())
             if status != 200:
                 log(f"  HTTP {status}; skipped")
                 return None
@@ -631,6 +633,17 @@ def shorten(title: str, limit: int = 140) -> str:
     return cut.rstrip(" ,;:.--") + "..."
 
 
+
+def maybe_gunzip(data: bytes) -> bytes:
+    """Decode a gzip body if the server sent one that urllib left compressed."""
+    if len(data) >= 2 and data[:2] == b"\x1f\x8b":
+        try:
+            return gzip.decompress(data)
+        except OSError:
+            return data
+    return data
+
+
 def http_get(url: str, accept: str) -> tuple[int, bytes] | tuple[None, None]:
     req = urllib.request.Request(
         url,
@@ -640,7 +653,7 @@ def http_get(url: str, accept: str) -> tuple[int, bytes] | tuple[None, None]:
     try:
         with urllib.request.urlopen(req, timeout=TIMEOUT, context=ctx) as resp:
             status = getattr(resp, "status", 200)
-            data = resp.read()
+            data = maybe_gunzip(resp.read())
             if status != 200:
                 log(f"  HTTP {status} for {url}; skipped")
                 return None, None
@@ -668,24 +681,20 @@ def fetch_pinned(now: datetime) -> list[dict]:
     # Official Federal Register documents. Titles and publication dates come
     # from the public FR API only (never invented). Newest official first.
     # 2026-23999: Entity List additions.
-    # 2026-23529: Addressing Remote Access to Advanced Semiconductors.
-    for doc_number in ("2026-23999", "2026-23529"):
+    # Older FR 2026-23529 (Remote Access, 2026-11-19) was pruned from the
+    # pin list so the 12-item cap can keep newer regulatory headlines.
+    for doc_number in ("2026-23999",):
         item = fetch_fr_document(doc_number, now)
         if item:
             out.append(item)
 
     # Other specified pages: real <h1>/og:title only; skip if blocked or empty.
-    # Pinned: NVIDIA export-compliance, Channel NewsAsia / Gigabyte, Bangkok Post,
-    # Engadget shipment halt, CNBC / Megaspeed.
+    # Newest pins first in this comment only; cap_items sorts by date.
+    # Pruned as oldest: CNBC Megaspeed (2026-11-23) and FR 2026-23529.
     for source, url, pin in (
         (
             "Engadget",
             "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
-            1,
-        ),
-        (
-            "CNBC",
-            "https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html",
             1,
         ),
         (
@@ -716,6 +725,26 @@ def fetch_pinned(now: datetime) -> list[dict]:
         (
             "CNBC",
             "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html",
+            1,
+        ),
+        (
+            "Bloomberg Law",
+            "https://news.bloomberglaw.com/bloomberg-government-news/ai-computing-futures-hit-speed-bump-over-manipulation-concerns",
+            1,
+        ),
+        (
+            "Dealroom",
+            "https://dealroom.co/news/177299-nvidia-gpu-rental-rates-slide-20-as-servers-pile-up/",
+            1,
+        ),
+        (
+            "CNBC",
+            "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+            1,
+        ),
+        (
+            "CNBC",
+            "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
             1,
         ),
     ):
