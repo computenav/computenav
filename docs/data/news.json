@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-03T08:09:22-08:00",
+  "updated_at_pt": "2026-12-03T12:40:06-08:00",
   "items": [
     {
-      "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+      "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
       "source": "CNBC",
       "date_pt": "2026-12-03",
       "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
@@ -13,6 +13,12 @@
       "source": "CNBC",
       "date_pt": "2026-12-02",
       "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+    },
+    {
+      "title": "AMD Appoints Jeff Wittich to Lead Data Center GPU Business",
+      "source": "AMD",
+      "date_pt": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHVublBLSGIyeE1LRllIQ2JDODlUY2tZRHpOZTBMVnVXcmlLR0FtUllhSHlwTDl6OV9FUkY1Tlg4MEpaaDd0WjJPUTd5OEc3ZEZBdzZ6cUhCYTNkSHYxNEF2WEVwNjloaFphb01XZElaNkliUDQ5aU1EQTg5Y2l5ZzByMlZSYy1yRmRpZzM2MA?oc=5"
     },
     {
       "title": "AI Computing Futures Hit Speed Bump Over Manipulation Concerns",
@@ -49,12 +55,6 @@
       "source": "Channel NewsAsia",
       "date_pt": "2026-11-29",
       "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
-    },
-    {
-      "title": "Distributors shrug off Nvidia chip ban",
-      "source": "Bangkok Post",
-      "date_pt": "2026-11-27",
-      "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban"
     },
     {
       "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
