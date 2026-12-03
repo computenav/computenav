@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "asof_date_pt": "2026-12-03",
-  "computed_at_pt": "2026-12-03T07:01:18.093120-08:00",
-  "computed_at_utc": "2026-12-03T15:01:18.093120+00:00",
-  "run_id": "20261203T070040_PT",
+  "computed_at_pt": "2026-12-03T07:14:49.175801-08:00",
+  "computed_at_utc": "2026-12-03T15:14:49.175801+00:00",
+  "run_id": "20261203T071413_PT",
   "disclaimer": "High-school student research project. Indicative data only, no sold transactions yet; income/cost parameters are placeholders to be calibrated. Not an official index. Not investment advice.",
   "sold_count_today": 0,
   "observation_count": 131,
