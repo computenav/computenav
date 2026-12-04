@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-04T05:40:43-08:00",
+  "updated_at_pt": "2026-12-04T05:57:48-08:00",
   "items": [
     {
       "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
@@ -15,34 +15,10 @@
       "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
     },
     {
-      "title": "AMD Appoints Jeff Wittich to Lead Data Center GPU Business",
-      "source": "AMD",
-      "date_pt": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHVublBLSGIyeE1LRllIQ2JDODlUY2tZRHpOZTBMVnVXcmlLR0FtUllhSHlwTDl6OV9FUkY1Tlg4MEpaaDd0WjJPUTd5OEc3ZEZBdzZ6cUhCYTNkSHYxNEF2WEVwNjloaFphb01XZElaNkliUDQ5aU1EQTg5Y2l5ZzByMlZSYy1yRmRpZzM2MA?oc=5"
-    },
-    {
-      "title": "Jensen Huang Admits NVIDIA AI Chips Were Shipped To China",
-      "source": "Engadget",
-      "date_pt": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk5yN1VOOU1mREV1bF94czRGS29saUpLUjVmOWZmU0tsMU0yWjVxZVRwM3c2VmJKTkhsTUVuemV3ZWdjTnpLNWJVR0lZckpTVjhzY0VhQ0hNMHFYZnBUbG1hUHJlblJRdzhLYzNTeEFYM3R6QU5vbE5BZXk4X0lrYzI3Qi1LYXhVblQzR1NCYmlGeE5ubnc?oc=5"
-    },
-    {
       "title": "AI Computing Futures Hit Speed Bump Over Manipulation Concerns",
       "source": "Bloomberg Law",
       "date_pt": "2026-12-02",
       "url": "https://news.bloomberglaw.com/bloomberg-government-news/ai-computing-futures-hit-speed-bump-over-manipulation-concerns"
-    },
-    {
-      "title": "NVIDIA’s Alleged $25 Million “Gift” To The White House Ballroom Opened Doors To H200 Shipments To China “Within A Couple Of Months,” Says...",
-      "source": "Wccftech",
-      "date_pt": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTndLTUZLUkQtQjZUUWgyXzJGc2pFOU9XMlMyZjhUdEhEMElTV0RSYmU1dFlyeVplTV9fRmRac1lMY1J0MGo1SlZyQ0g4RkgybWw3MHhjS2tCME53TjI2ZEJmMWpvZDRfMXhDMkVzUnAyRVoyLTZ3eTRkeXlkSEJjei10U3JiU1RfdzhKSnpXOHZEbGhqbUZMSnY3OHpzVEU2X1RmUXlMby1DeFZfTS1KakhnOS3SAboBQVVfeXFMUC1ITHBHb2VfaGNyUy1memFITTdNaUhMNDJhX3F6Y05XSy1IR25FT1ZybDhzeExYNlpWVEJzSlZETnRNVzBXd3A3UU1OYkg5TVlKcnRRSE9Gem14V0ctbXBPczJlcjBDZXIwWW5KbVdWYzMxVWJwQkRmZDM1ODMtWTNwUmFDZVlWUEpNNGdpZmJyc2QtYjRYaFdTTUhkM2ZfbnNQcWhTNEhCNnZnbjJjOGkyM0pGNF9DOGNR?oc=5"
-    },
-    {
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "source": "NVIDIA",
-      "date_pt": "2026-12-01",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
     },
     {
       "title": "US must list Nvidia chip importers in M'sia to help monitor export restrictions, says minister",
@@ -73,6 +49,30 @@
       "source": "Channel NewsAsia",
       "date_pt": "2026-11-29",
       "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
+    },
+    {
+      "title": "Distributors shrug off Nvidia chip ban",
+      "source": "Bangkok Post",
+      "date_pt": "2026-11-27",
+      "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban"
+    },
+    {
+      "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
+      "source": "Engadget",
+      "date_pt": "2026-11-26",
+      "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/"
+    },
+    {
+      "title": "Additions to the Entity List",
+      "source": "Federal Register",
+      "date_pt": "2026-11-25",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
+    },
+    {
+      "title": "Nvidia sellers seek new buyers as U.S. curbs China AI chip access, sources tell CNBC",
+      "source": "CNBC",
+      "date_pt": "2026-11-25",
+      "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html"
     }
   ]
 }
