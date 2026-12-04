@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-04T05:57:48-08:00",
+  "updated_at_pt": "2026-12-04T11:40:41-08:00",
   "items": [
+    {
+      "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+      "source": "Reuters (via Investing.com)",
+      "date_pt": "2026-12-04",
+      "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493"
+    },
+    {
+      "title": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+      "source": "Senate Banking Committee",
+      "date_pt": "2026-12-03",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    },
     {
       "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
       "source": "CNBC",
@@ -57,22 +69,10 @@
       "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban"
     },
     {
-      "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
-      "source": "Engadget",
-      "date_pt": "2026-11-26",
-      "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/"
-    },
-    {
       "title": "Additions to the Entity List",
       "source": "Federal Register",
       "date_pt": "2026-11-25",
       "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
-    },
-    {
-      "title": "Nvidia sellers seek new buyers as U.S. curbs China AI chip access, sources tell CNBC",
-      "source": "CNBC",
-      "date_pt": "2026-11-25",
-      "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html"
     }
   ]
 }

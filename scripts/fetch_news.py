@@ -157,7 +157,8 @@ SOURCE_RANK = {
     "commerce department": 4, "u.s. news": 3, "us news": 3,
     "channel newsasia": 4, "cna": 4, "bangkok post": 3, "the star": 3,
     "caixin global": 4, "caixin": 4, "bloomberg law": 5,
-    "dealroom": 3,
+    "dealroom": 3, "senate banking committee": 5,
+    "reuters (via investing.com)": 5,
     "tom's hardware": 4, "the register": 4, "ars technica": 4, "techcrunch": 4,
     "engadget": 4,
     "hpcwire": 4, "servethehome": 4, "data center dynamics": 4, "the verge": 4,
@@ -169,6 +170,7 @@ KNOWN_OUTLETS = tuple(sorted((
     "Bloomberg", "Bloomberg.com", "Reuters", "CNBC", "TechCrunch",
     "Federal Register", "Engadget", "Channel NewsAsia", "CNA", "Bangkok Post",
     "The Star", "Caixin Global", "Caixin", "Bloomberg Law", "Dealroom",
+    "Senate Banking Committee", "Reuters (via Investing.com)", "Investing.com",
     "U.S. News", "US News", "SEC", "Commerce Department",
     "Tom's Hardware", "The Register", "HPCwire", "ServeTheHome",
     "Data Center Dynamics", "NVIDIA", "NVIDIA Developer", "NVIDIA Newsroom",
@@ -337,9 +339,16 @@ def parse_date(raw: str | None) -> datetime | None:
     if named is not None:
         return named
     # Date-only strings are calendar dates in PT, not UTC midnight.
+    # Official hearing pages may prefix the calendar date with a weekday.
+    s_date = re.sub(
+        r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+",
+        "",
+        s,
+        flags=re.I,
+    )
     for fmt in ("%Y-%m-%d", "%B %d, %Y", "%b %d, %Y"):
         try:
-            return datetime.strptime(s, fmt).replace(hour=12, tzinfo=TZ)
+            return datetime.strptime(s_date, fmt).replace(hour=12, tzinfo=TZ)
         except ValueError:
             pass
     try:
@@ -689,6 +698,9 @@ def fetch_pinned(now: datetime) -> list[dict]:
             out.append(item)
 
     # Other specified pages: real <h1>/og:title only; skip if blocked or empty.
+    # A 5-tuple (source, url, pin, title, date_pt) may follow a pin whose
+    # source page is blocked (e.g. Investing.com 403). The verified title
+    # and PT calendar date are used only when the live fetch fails.
     # Newest pins first in this comment only; cap_items sorts by date.
     # Pruned as oldest: CNBC Megaspeed (2026-11-23) and FR 2026-23529.
     for row in (
@@ -747,9 +759,26 @@ def fetch_pinned(now: datetime) -> list[dict]:
             "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
             1,
         ),
+        (
+            "Senate Banking Committee",
+            "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+            1,
+        ),
+        (
+            "Reuters (via Investing.com)",
+            "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493",
+            1,
+            # Investing.com returns HTTP 403 to the fetcher (expected; do not bypass).
+            # Title and date were verified against the public article: Dec 4, 2026
+            # Reuters dateline, headline matches the approved GPU News pin.
+            "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+            "2026-12-04",
+        ),
     ):
         source, url, pin = row[0], row[1], row[2]
         item = fetch_pinned_page(source, url, pin, now)
+        if not item and len(row) >= 5:
+            item = static_pinned_item(source, url, pin, row[3], row[4], now)
         if item:
             out.append(item)
     return out
@@ -810,6 +839,9 @@ def extract_pub_datetime(html: str):
         r'"datePublished"\s*:\s*"([^"]+)"',
         r'<time[^>]*datetime="([^"]+)"',
         r'class="article-date">\s*([^<]+)',
+        # Senate hearing pages: "Date:&nbsp;&nbsp;</span> Thursday, December 3, 2026"
+        r'Date:(?:&nbsp;|\s)*</span>\s*([A-Za-z]+,\s+[A-Za-z]+\s+\d{1,2},\s+\d{4})',
+        r'Date:\s*(?:&nbsp;\s*)*([A-Za-z]+,\s+[A-Za-z]+\s+\d{1,2},\s+\d{4})',
     )
     cands = []
     for pat in patterns:
@@ -830,6 +862,39 @@ def extract_pub_datetime(html: str):
         if dt:
             return dt
     return None
+
+
+def static_pinned_item(
+    source: str,
+    url: str,
+    pin: int,
+    title: str,
+    date_pt: str,
+    now: datetime,
+) -> dict | None:
+    """Use a verified title and PT calendar date when the source page is blocked."""
+    title = clean_text(title)
+    if not (title and public_ok(title) and re.match(r"^https?://", url, re.I)):
+        log(f"  {source} verified pin missing a usable title or URL; skipped")
+        return None
+    try:
+        dt = datetime.strptime(date_pt, "%Y-%m-%d").replace(hour=12, tzinfo=TZ)
+    except ValueError:
+        log(f"  {source} verified pin missing a usable date; skipped")
+        return None
+    if not age_ok(dt, now):
+        log(f"  {source} verified pin is older than {MAX_AGE_DAYS} days; skipped")
+        return None
+    log(f"  {date_pt} PT | {source} | {title} (page blocked or unreadable; verified pin)")
+    return {
+        "title": title,
+        "source": source,
+        "date_pt": date_pt,
+        "url": url,
+        "score": 5,
+        "dt": dt,
+        "pin": pin,
+    }
 
 
 def fetch_pinned_page(source: str, url: str, pin: int, now: datetime) -> dict | None:
