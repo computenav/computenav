@@ -13,8 +13,11 @@
 #   * Licence-restricted sources are skipped entirely (COMPUTENAV_SKIP_SOURCES).
 #   * Only docs/data/latest.json and docs/data/history.json (aggregates) and
 #     docs/data/news.json (third-party headline links, no article text) are
-#     committed back and published. export_public.py refuses to publish if a
-#     restricted source contributed observations.
+#     committed back by this workflow. docs/data/commentary.json and
+#     docs/commentary/* are hand-maintained team commentary and are published
+#     with the site; this job does not overwrite them.
+#     export_public.py refuses to publish if a restricted source contributed
+#     observations.
 #   * News headlines are fetched best-effort from public RSS/Atom feeds; a
 #     failed fetch does not fail the job and leaves the last news.json in place.
 #   * History continuity: docs/data/history.json in the repo is the long-term
@@ -31,6 +34,7 @@ on:
     paths:
       - "docs/**"
       - "!docs/data/**"
+      - "docs/data/commentary.json"
 
 permissions:
   contents: write
@@ -117,7 +121,7 @@ jobs:
           if find docs \( -name '*.db' -o -name '*.bin' -o -name 'dashboard_data.json' -o -name 'raw_quotes_*' -o -name 'event_windows_*' -o -name '*.csv' \) | grep -q .; then
             echo "private file found under docs/"; exit 1
           fi
-          python -c "import json, pathlib; fs=['docs/data/latest.json','docs/data/history.json'] + (['docs/data/news.json'] if pathlib.Path('docs/data/news.json').exists() else []); [json.load(open(f)) for f in fs]"
+          python -c "import json, pathlib; fs=['docs/data/latest.json','docs/data/history.json'] + [p for p in ('docs/data/news.json','docs/data/commentary.json') if pathlib.Path(p).exists()]; [json.load(open(f)) for f in fs]"
 
       - name: Commit updated public JSON
         if: github.event_name != 'push'

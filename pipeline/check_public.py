@@ -66,18 +66,41 @@ def public_files(root: Path = ROOT):
     yield root / "README.md"
     for p in sorted((root / "docs").rglob("*")):
         if p.is_file() and p.suffix.lower() in {".html", ".md", ".js", ".json", ".css", ".txt"}:
+            # Includes docs/data/news.json, docs/data/commentary.json, and
+            # docs/commentary/*.html.
             yield p
+
+
+def commentary_files(root: Path = ROOT) -> list[Path]:
+    """Hand-maintained team commentary published with the dashboard."""
+    files = []
+    cj = root / "docs" / "data" / "commentary.json"
+    if cj.is_file():
+        files.append(cj)
+    cdir = root / "docs" / "commentary"
+    if cdir.is_dir():
+        files.extend(sorted(p for p in cdir.glob("*.html") if p.is_file()))
+    return files
+
+
+def _scan_public_file(p: Path, root: Path) -> list[str]:
+    rel = str(p.relative_to(root))
+    text = p.read_text(encoding="utf-8")
+    if p.suffix == ".json":
+        return json_problems(json.loads(text), rel)
+    return text_problems(text, rel)
 
 
 def check(root: Path = ROOT) -> list[str]:
     problems = []
+    seen = set()
     for p in public_files(root):
-        rel = str(p.relative_to(root))
-        text = p.read_text(encoding="utf-8")
-        if p.suffix == ".json":
-            problems += json_problems(json.loads(text), rel)
-        else:
-            problems += text_problems(text, rel)
+        problems += _scan_public_file(p, root)
+        seen.add(p.resolve())
+    # Always scan team commentary, even if a future public_files change misses it.
+    for p in commentary_files(root):
+        if p.resolve() not in seen:
+            problems += _scan_public_file(p, root)
     return problems
 
 

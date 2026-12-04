@@ -438,30 +438,64 @@
     return "<li>" + headline + (meta ? " <span class='news-meta'>" + meta + "</span>" : "") + "</li>";
   }
 
+  function isSafeInternalUrl(u) {
+    var s = String(u || "").trim();
+    // Same-site relative paths only: no scheme, no protocol-relative URL, no "..".
+    return !!(s && !/^[a-z][a-z0-9+.-]*:/i.test(s) && s.indexOf("//") === -1 && s.indexOf("..") === -1);
+  }
+
+  function commentaryItemHTML(it) {
+    var title = esc(it.title || DASH);
+    var author = esc(it.author || "");
+    var date = esc(it.date_pt || "");
+    var meta = [author, date ? date + " PT" : ""].filter(Boolean).join(" · ");
+    var url = String(it.url || "").trim();
+    var headline = title;
+    if (isHttpUrl(url)) {
+      headline = "<a href='" + esc(url) + "' target='_blank' rel='noopener noreferrer'>" + title + "</a>";
+    } else if (isSafeInternalUrl(url)) {
+      headline = "<a href='" + esc(url) + "'>" + title + "</a>";
+    }
+    return "<li>" + headline + (meta ? " <span class='news-meta'>" + meta + "</span>" : "") + "</li>";
+  }
+
+  function showNewsSection() {
+    var sec = $("news-section");
+    if (sec) sec.hidden = false;
+  }
+
   function renderNews(N) {
-    var el = $("news"), comm = $("commentary"), sec = $("news-section");
+    var el = $("news"), sec = $("news-section"), newsCol = $("news-col-news");
     if (!el || !sec) return;
     var items = (N && N.items) || [];
-    var news = [], commentary = [];
-    items.forEach(function (it) {
-      if ((it.category || "news") === "commentary") commentary.push(it);
-      else news.push(it);
-    });
-    if (!news.length && !commentary.length) { sec.hidden = true; return; }
-    el.innerHTML = news.map(newsItemHTML).join("");
-    var newsCol = $("news-col-news");
-    var commCol = $("news-col-commentary");
-    if (newsCol) newsCol.hidden = !news.length;
-    if (comm && commCol) {
-      comm.innerHTML = commentary.map(newsItemHTML).join("");
-      commCol.hidden = !commentary.length;
+    if (!items.length) {
+      if (newsCol) newsCol.hidden = true;
+      showNewsSection();
+      return;
     }
+    el.innerHTML = items.map(newsItemHTML).join("");
+    if (newsCol) newsCol.hidden = false;
     var cols = sec.querySelector(".news-columns");
-    if (cols) {
-      if (!news.length || !commentary.length) cols.classList.add("single");
-      else cols.classList.remove("single");
+    if (cols) cols.classList.remove("single");
+    showNewsSection();
+  }
+
+  function renderCommentary(C) {
+    var el = $("commentary"), empty = $("commentary-empty"), commCol = $("news-col-commentary");
+    var items = (C && C.items) || (Array.isArray(C) ? C : []) || [];
+    if (commCol) commCol.hidden = false;
+    if (el) {
+      if (items.length) {
+        el.innerHTML = items.map(commentaryItemHTML).join("");
+        el.hidden = false;
+        if (empty) empty.hidden = true;
+      } else {
+        el.innerHTML = "";
+        el.hidden = true;
+        if (empty) empty.hidden = false;
+      }
     }
-    sec.hidden = false;
+    showNewsSection();
   }
 
   Promise.all([getJSON("data/latest.json"), getJSON("data/history.json")]).then(function (r) {
@@ -474,8 +508,13 @@
     el.textContent = "Failed to load data: " + e.message;
   });
 
-  // News is optional: a missing or stale file must not block the dashboard.
+  // Headlines and team commentary are optional: a missing file must not
+  // block the dashboard. The commentary column stays visible when empty.
   getJSON("data/news.json").then(renderNews).catch(function () {
-    var sec = $("news-section"); if (sec) sec.hidden = true;
+    var newsCol = $("news-col-news"); if (newsCol) newsCol.hidden = true;
+    showNewsSection();
+  });
+  getJSON("data/commentary.json").then(renderCommentary).catch(function () {
+    renderCommentary({ items: [] });
   });
 })();

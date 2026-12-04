@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Behind the CFTC's Slowdown on Compute Futures · ComputeNAV Commentary</title>
+<meta name="description" content="ComputeNAV commentary: why compute financialization needs a multi-source, auditable GPU asset-value index. High-school student research project. Indicative data only. Not investment advice.">
+<link rel="stylesheet" href="../assets/style.css?v=20261204c">
+<style>
+main.article{max-width:760px}
+.article-meta{color:var(--muted);margin:4px 0 24px;font-size:14px}
+.article h1{font-size:28px;line-height:1.25;margin:12px 0 8px}
+.article h2{font-size:20px;margin:28px 0 10px}
+.article p{margin:0 0 16px}
+.article .byline{color:var(--muted);margin:28px 0 0;font-size:14px}
+</style>
+</head>
+<body>
+<header class="banner" role="note" aria-label="Disclaimer">
+  <div class="banner-row">
+    <span class="pill">High-school student research project</span>
+    <span class="pill">Indicative data only</span>
+    <span class="pill">Not investment advice</span>
+  </div>
+</header>
+<main class="article">
+  <p><a href="../index.html">← Back to dashboard</a></p>
+  <h1>Behind the CFTC's Slowdown on Compute Futures: Why Compute Financialization Needs a Multi-Source, Auditable Asset-Value Index</h1>
+  <p class="article-meta">ComputeNAV team · December 4, 2026 (PT)</p>
+
+  <p>On December 2, <a href="https://news.bloomberglaw.com/bloomberg-government-news/ai-computing-futures-hit-speed-bump-over-manipulation-concerns" target="_blank" rel="noopener noreferrer">Bloomberg Law</a> reported that the U.S. Commodity Futures Trading Commission (CFTC) is slowing its review of AI computing futures. The review period for CME's contracts tied to GPU rental-price indexes has been extended to January 8, 2027, and a final decision is expected to slip into next year.</p>
+
+  <p>What is really holding regulators back is not whether compute should be financialized at all. It is three hard problems that existing rental-price indexes cannot get around: supply is highly concentrated in a few large providers; online quotes are thinly traded and easy to manipulate; and different chip specifications are hard to standardize. When the underlying benchmark relies on a single dimension of rental quotes, a handful of trades or quotes from related parties can distort price discovery and push derivatives toward speculation that is hard to supervise.</p>
+
+  <p>This highlights the value of a different path: rather than betting all pricing on spot rental rates that are easy to manipulate, build a multi-source, auditable GPU asset-value index. Take <a href="https://computenav.github.io/computenav/" target="_blank" rel="noopener noreferrer">ComputeNAV</a> as an example. Its core purpose is not to measure hourly rental prices but to measure the orderly-liquidation net asset value of in-service GPUs as collateral (Orderly-Liquidation NAV, USD per card). Its design speaks directly to the pain points regulators care about:</p>
+
+  <h2>Three methods cross-checked, lowering single-source manipulation risk</h2>
+
+  <p>ComputeNAV does not depend on rental quotes from any one platform. It combines three independent valuation methods, the market approach, the income approach and the cost approach, at equal weight. Even if short-term rental quotes swing abnormally or are artificially pushed up, the two other anchors, market transactions and replacement cost, act as a check, so no single channel dominates the final reading.</p>
+
+  <h2>Small-sample hiding and anti-back-out rules, guarding against distortion from thin quotes</h2>
+
+  <p>To address regulators' concern about thin liquidity, ComputeNAV sets a clear publication threshold: a method with fewer than 3 observations (n&lt;3) is not published, and if publishing a composite NAV would let an unpublished method's value be backed out, the composite is hidden as well. It would rather leave a blank than publish a manipulable benchmark built on a weak sample.</p>
+
+  <h2>Model-level pricing and separate regional baskets, addressing standardization and compliance divergence</h2>
+
+  <p>Chips of different generations and form factors cannot be lumped together, so ComputeNAV prices each model separately (H100 SXM, H100 PCIe, A100 80GB, A100 40GB). It also lists AMD Instinct MI300X and a Southeast Asia GPU basket (Singapore, Malaysia, Indonesia, Vietnam) as separate sub-indices, kept out of the main NVIDIA composite. At a time when export controls are sharply splitting asset liquidity across jurisdictions, this separation keeps the main index clean and honestly reflects regional compliance risk.</p>
+
+  <h2>Open methodology and history, auditable end to end</h2>
+
+  <p>From the v0 methodology document to the daily-updated latest.json and history.json, ComputeNAV makes its calculation logic and historical series public, so any institution can reproduce and verify them.</p>
+
+  <p>As GPU-backed lending and compute-infrastructure financing keep growing, what lenders and institutional investors really need is not just a short-term rental-price curve but an auditable, manipulation-resistant yardstick for valuing collateral. The CFTC pressing the brakes on rental-price futures shows that the market needs to move from single rental quotes toward a multi-source, auditable asset-NAV benchmark.</p>
+
+  <p class="byline">ComputeNAV team · December 4, 2026 (PT). High-school student research project; indicative data; not investment advice.</p>
+</main>
+<footer>
+  <p>ComputeNAV is a high-school student research project for learning purposes. Indicative data only; not investment advice; no warranty of accuracy. © 2026 ComputeNAV project authors. All rights reserved.</p>
+</footer>
+</body>
+</html>

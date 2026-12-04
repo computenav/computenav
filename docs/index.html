@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ComputeNAV · GPU NAV Index Dashboard</title>
 <meta name="description" content="ComputeNAV: indicative NAV for used H100/A100 GPUs, plus separate AMD Instinct MI300X and Southeast Asia GPU sub-indices. High-school student research project. Indicative data only. Not investment advice.">
-<link rel="stylesheet" href="assets/style.css?v=20261204layout">
+<link rel="stylesheet" href="assets/style.css?v=20261204c">
 </head>
 <body>
 <header class="banner" role="note" aria-label="Disclaimer">
@@ -23,15 +23,16 @@
 
   <section id="news-section" class="news-section" hidden>
     <div class="news-columns">
-      <div class="news-col" id="news-col-news">
+      <div class="news-col" id="news-col-news" hidden>
         <h2>GPU News</h2>
         <ul id="news" class="news"></ul>
         <p class="note">Headlines are links to third-party sources; not curated or endorsed.</p>
       </div>
-      <div class="news-col" id="news-col-commentary" hidden>
-        <h2>Commentary &amp; Media</h2>
-        <ul id="commentary" class="news"></ul>
-        <p class="note">Headlines are links to third-party sources; not curated or endorsed.</p>
+      <div class="news-col" id="news-col-commentary">
+        <h2>ComputeNAV Commentary</h2>
+        <ul id="commentary" class="news" hidden></ul>
+        <p id="commentary-empty" class="news-placeholder">Commentary from the ComputeNAV team is coming soon.</p>
+        <p class="note">Views of the ComputeNAV student research team; not investment advice.</p>
       </div>
     </div>
   </section>
@@ -81,7 +82,7 @@
   <section>
     <h2>Methodology</h2>
     <p><a href="methodology.html">ComputeNAV Methodology v0</a> · <a href="methodology.md">Markdown source</a> ·
-      Data files: <a href="data/latest.json">latest.json</a>, <a href="data/history.json">history.json</a>, <a href="data/news.json">news.json</a></p>
+      Data files: <a href="data/latest.json">latest.json</a>, <a href="data/history.json">history.json</a>, <a href="data/news.json">news.json</a>, <a href="data/commentary.json">commentary.json</a></p>
   </section>
 
   <section>
@@ -92,6 +93,6 @@
 <footer>
   <p>ComputeNAV is a high-school student research project for learning purposes. Indicative data only; not investment advice; no warranty of accuracy. © 2026 ComputeNAV project authors. All rights reserved.</p>
 </footer>
-<script src="assets/app.js?v=20261204layout"></script>
+<script src="assets/app.js?v=20261204c"></script>
 </body>
 </html>
