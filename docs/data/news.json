@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-04T05:34:20-08:00",
+  "updated_at_pt": "2026-12-04T05:40:43-08:00",
   "items": [
     {
       "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
@@ -10,17 +10,17 @@
       "category": "commentary"
     },
     {
-      "title": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space",
-      "source": "ServeTheHome",
-      "date_pt": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa1JOX2pncU9lX08tWDhQVlhaSmptbDBDSHgzNnFLaW0wV0tvVVZiR01Ra2RLa1plYWJOYW5fMzdqYnZtTzF2Wjl0U2hIMWZmei0yZUxaaXVNSHhmSnA0VVEtbnplV1dDUjJPcm5rY2NfR2RxLXRwRDc1NVlINm14M1FLUmp2VHJZZTQzMUZHV0Q?oc=5",
-      "category": "news"
-    },
-    {
       "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
       "source": "CNBC",
       "date_pt": "2026-12-02",
       "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "category": "news"
+    },
+    {
+      "title": "AMD Appoints Jeff Wittich to Lead Data Center GPU Business",
+      "source": "AMD",
+      "date_pt": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHVublBLSGIyeE1LRllIQ2JDODlUY2tZRHpOZTBMVnVXcmlLR0FtUllhSHlwTDl6OV9FUkY1Tlg4MEpaaDd0WjJPUTd5OEc3ZEZBdzZ6cUhCYTNkSHYxNEF2WEVwNjloaFphb01XZElaNkliUDQ5aU1EQTg5Y2l5ZzByMlZSYy1yRmRpZzM2MA?oc=5",
       "category": "news"
     },
     {
@@ -45,10 +45,10 @@
       "category": "news"
     },
     {
-      "title": "Internal Records Reveal $13.3 Billion In NVIDIA Blackwell AI GPU Deals Across 110 Approvals, Linking Alibaba Subsidiary To Blacklisted Firm...",
-      "source": "Wccftech",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "source": "NVIDIA",
       "date_pt": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEJaNzFnVXFXdTJReEZ3cklCak5UVFg0NzA0SUNYQklWQksxSXRqZE9lWk4yUnJhU201eXZfU2RTWkJmTndiam1nNUZxMUVaZkRFanBTLUxkSy0xWEtKVXFNTmdGWWxVaEhRWjZRclQ4TGdhX2VVaDEwc29WdnNMMHMzdFdkZ1BvMHpWaW01RkRGaEHSAZgBQVVfeXFMUHdzNnB3QWE5VXNJM1NrcGxBWjk1SUQydlU1OG9ER3RiQ3lERUZXclJFSmpZVzNFNHFoT1FwdDE1dnZiR0Y0ZmVwbTZIeGh0aEFwdkFlSmlDTW9ZRmljdkhrMEU3MGhVbWlWXzJDd2piZUZZX2tCRjVGNTRwS3ROQWtWYng3T29lU1J4Tm1ma0dlSjlnbnpjX00?oc=5",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
       "category": "news"
     },
     {
