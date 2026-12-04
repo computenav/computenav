@@ -93,8 +93,8 @@
     }).join("");
   }
 
-  function nvidiaCardHTML(k, m, H, asof, cls) {
-    if (!m) return "<div class='metric warn " + (cls || "") + "'><div class='v'>" + DASH + "</div><div class='l'>" + k + "</div><div class='d'>No data</div></div>";
+  function nvidiaCardInner(k, m, H, asof) {
+    if (!m) return { html: "<div class='v'>" + DASH + "</div><div class='l'>" + k + "</div><div class='d'>No data</div>", warn: true };
     var ins = m.insufficient_sample || {};
     var legNames = [], small = [];
     ["market", "income", "cost"].forEach(function (lg) {
@@ -110,11 +110,17 @@
     if (hidden && m.nav_hidden_reason) detail = esc(m.nav_hidden_reason) + "<br>" + detail;
     var stale = isStale(m);
     var dod = hidden ? "" : dodHTML(m.nav_indicative_usd, lastComparable(H, k, asof), isDodExcluded(m));
-    return "<div class='metric" + (cls ? " " + cls : "") + (partial || hidden || stale ? " warn" : "") + "'><div class='v'>" + (hidden ? hiddenHTML() : usd(m.nav_indicative_usd)) +
-      "</div><div class='l'>" + esc(m.label || k) + (stale ? "<br>" + staleBadge(m) : "") + "</div>" + dod + "<div class='d'>" + detail + "</div></div>";
+    var html = "<div class='v'>" + (hidden ? hiddenHTML() : usd(m.nav_indicative_usd)) +
+      "</div><div class='l'>" + esc(m.label || k) + (stale ? "<br>" + staleBadge(m) : "") + "</div>" + dod + "<div class='d'>" + detail + "</div>";
+    return { html: html, warn: partial || hidden || stale };
   }
 
-  function compositeCardHTML(c, H, asof, cls) {
+  function nvidiaCardHTML(k, m, H, asof, cls) {
+    var inner = nvidiaCardInner(k, m, H, asof);
+    return "<div class='metric" + (cls ? " " + cls : "") + (inner.warn ? " warn" : "") + "'>" + inner.html + "</div>";
+  }
+
+  function compositeCardInner(c, H, asof) {
     var cHidden = !!c.nav_hidden;
     var cStale = isStale(c);
     var cDod = cHidden ? "" : dodHTML(c.nav_indicative_usd, lastComparable(H, "COMPOSITE", asof), isDodExcluded(c));
@@ -126,11 +132,27 @@
       if (excluded.indexOf("SEA") >= 0) parts.push("the Southeast Asia GPU basket");
       exclNote = " " + parts.join(" and ") + (parts.length > 1 ? " are separate sub-indices and are not included." : " is a separate sub-index and is not included.");
     }
-    return "<div class='metric " + (cls || "primary") + (cHidden || cStale ? " warn" : "") + "'><div class='v'>" + (cHidden ? hiddenHTML() : usd(c.nav_indicative_usd)) +
+    var html = "<div class='v'>" + (cHidden ? hiddenHTML() : usd(c.nav_indicative_usd)) +
       "</div><div class='l'>" + esc(c.label || "Composite") + (isStale(c) ? "<br>" + staleBadge(c) : "") + "</div>" + cDod + "<div class='d'>" +
       (cHidden && c.nav_hidden_reason ? esc(c.nav_hidden_reason) + "<br>" : "") +
       "Equal-weight mean of the four NVIDIA sub-indices (" + int(c.n_models) + " models with a value); installed-base weights to be calibrated." +
-      exclNote + "</div></div>";
+      exclNote + "</div>";
+    return { html: html, warn: cHidden || cStale };
+  }
+
+  function compositeCardHTML(c, H, asof, cls) {
+    var inner = compositeCardInner(c, H, asof);
+    return "<div class='metric " + (cls || "primary") + (inner.warn ? " warn" : "") + "'>" + inner.html + "</div>";
+  }
+
+  function hiddenPrintsCardHTML(c, hiddenModels, H, asof) {
+    var sections = [];
+    if (c && c.nav_hidden) sections.push(compositeCardInner(c, H, asof).html);
+    (hiddenModels || []).forEach(function (row) {
+      sections.push(nvidiaCardInner(row.key, row.model, H, asof).html);
+    });
+    if (!sections.length) return "";
+    return "<div class='metric hidden-print warn merged-hidden'>" + sections.join("<hr class='hidden-split'>") + "</div>";
   }
 
   function renderMetrics(L, H) {
@@ -225,12 +247,15 @@
       if (k === "SEA") html += seaCardHTML(m, H, asof);
       else html += mi300xCardHTML(m, H, asof);
     });
-    // NVIDIA prints currently hidden by the n<3 rule sit in this same row.
-    if (c.nav_hidden) html += compositeCardHTML(c, H, asof, "hidden-print");
+    // Hidden NVIDIA composite / model NAVs share one card (composite on top,
+    // each hidden model below, divided by a thin rule) so a tall empty
+    // composite card does not sit beside the sub-index method tables.
+    var hiddenModels = [];
     MODEL_KEYS.forEach(function (k) {
       var m = (L.models || {})[k];
-      if (m && m.nav_hidden) html += nvidiaCardHTML(k, m, H, asof, "hidden-print");
+      if (m && m.nav_hidden) hiddenModels.push({ key: k, model: m });
     });
+    html += hiddenPrintsCardHTML(c, hiddenModels, H, asof);
     if (!html) { el.parentNode.hidden = true; return; }
     el.parentNode.hidden = false;
     el.innerHTML = html;
@@ -402,21 +427,40 @@
 
   function isHttpUrl(u) { return /^https?:\/\//i.test(String(u || "")); }
 
+  function newsItemHTML(it) {
+    var title = esc(it.title || DASH);
+    var src = esc(it.source || "");
+    var date = esc(it.date_pt || "");
+    var meta = [src, date ? date + " PT" : ""].filter(Boolean).join(" · ");
+    var headline = isHttpUrl(it.url)
+      ? "<a href='" + esc(it.url) + "' target='_blank' rel='noopener noreferrer'>" + title + "</a>"
+      : title;
+    return "<li>" + headline + (meta ? " <span class='news-meta'>" + meta + "</span>" : "") + "</li>";
+  }
+
   function renderNews(N) {
-    var el = $("news"), sec = $("news-section");
+    var el = $("news"), comm = $("commentary"), sec = $("news-section");
     if (!el || !sec) return;
     var items = (N && N.items) || [];
-    if (!items.length) { sec.hidden = true; return; }
-    el.innerHTML = items.map(function (it) {
-      var title = esc(it.title || DASH);
-      var src = esc(it.source || "");
-      var date = esc(it.date_pt || "");
-      var meta = [src, date ? date + " PT" : ""].filter(Boolean).join(" · ");
-      var headline = isHttpUrl(it.url)
-        ? "<a href='" + esc(it.url) + "' target='_blank' rel='noopener noreferrer'>" + title + "</a>"
-        : title;
-      return "<li>" + headline + (meta ? " <span class='news-meta'>" + meta + "</span>" : "") + "</li>";
-    }).join("");
+    var news = [], commentary = [];
+    items.forEach(function (it) {
+      if ((it.category || "news") === "commentary") commentary.push(it);
+      else news.push(it);
+    });
+    if (!news.length && !commentary.length) { sec.hidden = true; return; }
+    el.innerHTML = news.map(newsItemHTML).join("");
+    var newsCol = $("news-col-news");
+    var commCol = $("news-col-commentary");
+    if (newsCol) newsCol.hidden = !news.length;
+    if (comm && commCol) {
+      comm.innerHTML = commentary.map(newsItemHTML).join("");
+      commCol.hidden = !commentary.length;
+    }
+    var cols = sec.querySelector(".news-columns");
+    if (cols) {
+      if (!news.length || !commentary.length) cols.classList.add("single");
+      else cols.classList.remove("single");
+    }
     sec.hidden = false;
   }
 

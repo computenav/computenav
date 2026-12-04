@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ComputeNAV · GPU NAV Index Dashboard</title>
 <meta name="description" content="ComputeNAV: indicative NAV for used H100/A100 GPUs, plus separate AMD Instinct MI300X and Southeast Asia GPU sub-indices. High-school student research project. Indicative data only. Not investment advice.">
-<link rel="stylesheet" href="assets/style.css?v=20261127sea">
+<link rel="stylesheet" href="assets/style.css?v=20261204layout">
 </head>
 <body>
 <header class="banner" role="note" aria-label="Disclaimer">
@@ -22,9 +22,18 @@
   <p class="lede">Daily indicative orderly-liquidation NAV (USD per card) for H100 SXM, H100 PCIe, A100 80GB and A100 40GB, equal-weighting the market, income and cost approaches. AMD Instinct MI300X and the Southeast Asia GPU basket (Singapore, Malaysia, Indonesia, Vietnam) are published as separate sub-indices and are not part of the NVIDIA composite.</p>
 
   <section id="news-section" class="news-section" hidden>
-    <h2>GPU News</h2>
-    <ul id="news" class="news"></ul>
-    <p class="note">Headlines are links to third-party sources; not curated or endorsed.</p>
+    <div class="news-columns">
+      <div class="news-col" id="news-col-news">
+        <h2>GPU News</h2>
+        <ul id="news" class="news"></ul>
+        <p class="note">Headlines are links to third-party sources; not curated or endorsed.</p>
+      </div>
+      <div class="news-col" id="news-col-commentary" hidden>
+        <h2>Commentary &amp; Media</h2>
+        <ul id="commentary" class="news"></ul>
+        <p class="note">Headlines are links to third-party sources; not curated or endorsed.</p>
+      </div>
+    </div>
   </section>
 
   <div id="error" class="error" hidden></div>
@@ -83,6 +92,6 @@
 <footer>
   <p>ComputeNAV is a high-school student research project for learning purposes. Indicative data only; not investment advice; no warranty of accuracy. © 2026 ComputeNAV project authors. All rights reserved.</p>
 </footer>
-<script src="assets/app.js?v=20261127sea"></script>
+<script src="assets/app.js?v=20261204layout"></script>
 </body>
 </html>

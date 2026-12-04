@@ -1,78 +1,118 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-03T12:40:06-08:00",
+  "updated_at_pt": "2026-12-04T05:34:20-08:00",
   "items": [
     {
       "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
       "source": "CNBC",
       "date_pt": "2026-12-03",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+      "category": "commentary"
+    },
+    {
+      "title": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space",
+      "source": "ServeTheHome",
+      "date_pt": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa1JOX2pncU9lX08tWDhQVlhaSmptbDBDSHgzNnFLaW0wV0tvVVZiR01Ra2RLa1plYWJOYW5fMzdqYnZtTzF2Wjl0U2hIMWZmei0yZUxaaXVNSHhmSnA0VVEtbnplV1dDUjJPcm5rY2NfR2RxLXRwRDc1NVlINm14M1FLUmp2VHJZZTQzMUZHV0Q?oc=5",
+      "category": "news"
     },
     {
       "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
       "source": "CNBC",
       "date_pt": "2026-12-02",
-      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "category": "news"
     },
     {
-      "title": "AMD Appoints Jeff Wittich to Lead Data Center GPU Business",
-      "source": "AMD",
+      "title": "Jensen Huang Admits NVIDIA AI Chips Were Shipped To China",
+      "source": "Engadget",
       "date_pt": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHVublBLSGIyeE1LRllIQ2JDODlUY2tZRHpOZTBMVnVXcmlLR0FtUllhSHlwTDl6OV9FUkY1Tlg4MEpaaDd0WjJPUTd5OEc3ZEZBdzZ6cUhCYTNkSHYxNEF2WEVwNjloaFphb01XZElaNkliUDQ5aU1EQTg5Y2l5ZzByMlZSYy1yRmRpZzM2MA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk5yN1VOOU1mREV1bF94czRGS29saUpLUjVmOWZmU0tsMU0yWjVxZVRwM3c2VmJKTkhsTUVuemV3ZWdjTnpLNWJVR0lZckpTVjhzY0VhQ0hNMHFYZnBUbG1hUHJlblJRdzhLYzNTeEFYM3R6QU5vbE5BZXk4X0lrYzI3Qi1LYXhVblQzR1NCYmlGeE5ubnc?oc=5",
+      "category": "news"
     },
     {
       "title": "AI Computing Futures Hit Speed Bump Over Manipulation Concerns",
       "source": "Bloomberg Law",
       "date_pt": "2026-12-02",
-      "url": "https://news.bloomberglaw.com/bloomberg-government-news/ai-computing-futures-hit-speed-bump-over-manipulation-concerns"
+      "url": "https://news.bloomberglaw.com/bloomberg-government-news/ai-computing-futures-hit-speed-bump-over-manipulation-concerns",
+      "category": "commentary"
+    },
+    {
+      "title": "NVIDIA’s Alleged $25 Million “Gift” To The White House Ballroom Opened Doors To H200 Shipments To China “Within A Couple Of Months,” Says...",
+      "source": "Wccftech",
+      "date_pt": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTndLTUZLUkQtQjZUUWgyXzJGc2pFOU9XMlMyZjhUdEhEMElTV0RSYmU1dFlyeVplTV9fRmRac1lMY1J0MGo1SlZyQ0g4RkgybWw3MHhjS2tCME53TjI2ZEJmMWpvZDRfMXhDMkVzUnAyRVoyLTZ3eTRkeXlkSEJjei10U3JiU1RfdzhKSnpXOHZEbGhqbUZMSnY3OHpzVEU2X1RmUXlMby1DeFZfTS1KakhnOS3SAboBQVVfeXFMUC1ITHBHb2VfaGNyUy1memFITTdNaUhMNDJhX3F6Y05XSy1IR25FT1ZybDhzeExYNlpWVEJzSlZETnRNVzBXd3A3UU1OYkg5TVlKcnRRSE9Gem14V0ctbXBPczJlcjBDZXIwWW5KbVdWYzMxVWJwQkRmZDM1ODMtWTNwUmFDZVlWUEpNNGdpZmJyc2QtYjRYaFdTTUhkM2ZfbnNQcWhTNEhCNnZnbjJjOGkyM0pGNF9DOGNR?oc=5",
+      "category": "news"
+    },
+    {
+      "title": "Internal Records Reveal $13.3 Billion In NVIDIA Blackwell AI GPU Deals Across 110 Approvals, Linking Alibaba Subsidiary To Blacklisted Firm...",
+      "source": "Wccftech",
+      "date_pt": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEJaNzFnVXFXdTJReEZ3cklCak5UVFg0NzA0SUNYQklWQksxSXRqZE9lWk4yUnJhU201eXZfU2RTWkJmTndiam1nNUZxMUVaZkRFanBTLUxkSy0xWEtKVXFNTmdGWWxVaEhRWjZRclQ4TGdhX2VVaDEwc29WdnNMMHMzdFdkZ1BvMHpWaW01RkRGaEHSAZgBQVVfeXFMUHdzNnB3QWE5VXNJM1NrcGxBWjk1SUQydlU1OG9ER3RiQ3lERUZXclJFSmpZVzNFNHFoT1FwdDE1dnZiR0Y0ZmVwbTZIeGh0aEFwdkFlSmlDTW9ZRmljdkhrMEU3MGhVbWlWXzJDd2piZUZZX2tCRjVGNTRwS3ROQWtWYng3T29lU1J4Tm1ma0dlSjlnbnpjX00?oc=5",
+      "category": "news"
     },
     {
       "title": "US must list Nvidia chip importers in M'sia to help monitor export restrictions, says minister",
       "source": "The Star",
       "date_pt": "2026-11-30",
-      "url": "https://www.thestar.com.my/news/nation/2026/12/01/us-must-list-nvidia-chip-importers-in-m039sia-to-help-monitor-export-restrictions-says-minister"
+      "url": "https://www.thestar.com.my/news/nation/2026/12/01/us-must-list-nvidia-chip-importers-in-m039sia-to-help-monitor-export-restrictions-says-minister",
+      "category": "news"
     },
     {
       "title": "In Depth: U.S. AI Chip Controls Disrupt Southeast Asia’s Data Center Boom",
       "source": "Caixin Global",
       "date_pt": "2026-11-30",
-      "url": "https://www.caixinglobal.com/2026-12-01/in-depth-us-ai-chip-controls-disrupt-southeast-asias-data-center-boom-102510239.html"
+      "url": "https://www.caixinglobal.com/2026-12-01/in-depth-us-ai-chip-controls-disrupt-southeast-asias-data-center-boom-102510239.html",
+      "category": "commentary"
     },
     {
       "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
       "source": "NVIDIA",
       "date_pt": "2026-11-30",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "category": "news"
     },
     {
       "title": "Some multiyear Nvidia GPU rental rates fall 20% or more as servers pile up after US curbs on Chinese remote access, The Information reports",
       "source": "Dealroom",
       "date_pt": "2026-11-30",
-      "url": "https://dealroom.co/news/177299-nvidia-gpu-rental-rates-slide-20-as-servers-pile-up/"
+      "url": "https://dealroom.co/news/177299-nvidia-gpu-rental-rates-slide-20-as-servers-pile-up/",
+      "category": "commentary"
     },
     {
       "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
       "source": "Channel NewsAsia",
       "date_pt": "2026-11-29",
-      "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
+      "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546",
+      "category": "news"
+    },
+    {
+      "title": "Distributors shrug off Nvidia chip ban",
+      "source": "Bangkok Post",
+      "date_pt": "2026-11-27",
+      "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban",
+      "category": "news"
     },
     {
       "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
       "source": "Engadget",
       "date_pt": "2026-11-26",
-      "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/"
+      "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
+      "category": "news"
     },
     {
       "title": "Additions to the Entity List",
       "source": "Federal Register",
       "date_pt": "2026-11-25",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+      "category": "news"
     },
     {
       "title": "Nvidia sellers seek new buyers as U.S. curbs China AI chip access, sources tell CNBC",
       "source": "CNBC",
       "date_pt": "2026-11-25",
-      "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html"
+      "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html",
+      "category": "news"
     }
   ]
 }

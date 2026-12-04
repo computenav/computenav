@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Fetch recent GPU / AI-compute headlines from public RSS/Atom feeds.
 
-Writes docs/data/news.json with title, source, date (PT) and a link only —
-no article body or images. On any fetch or parse failure the last existing
+Writes docs/data/news.json with title, source, date (PT), a link, and a
+category ('news' or 'commentary') only — no article body or images. On any fetch or parse failure the last existing
 news.json is left unchanged and the process exits 0, so the daily workflow
 is not failed by a down feed.
 
@@ -37,6 +37,7 @@ UA = (
 )
 TIMEOUT = 15
 MAX_ITEMS = 12
+MAX_PER_CATEGORY = 12
 MAX_AGE_DAYS = 14
 
 # Free public RSS/Atom feeds. A non-200 or non-XML response is skipped.
@@ -592,7 +593,9 @@ def collect(now: datetime) -> list[dict]:
     preferred = [it for it in unique if it.get("pin") or source_rank(it["source"]) >= 3]
     if len(preferred) >= 5:
         unique = preferred
-    unique = cap_items(unique, MAX_ITEMS)
+    for it in unique:
+        it["category"] = item_category(it)
+    unique = cap_items_by_category(unique, MAX_PER_CATEGORY)
     unique.sort(key=lambda it: it["dt"].timestamp(), reverse=True)
     out = []
     for it in unique:
@@ -601,8 +604,45 @@ def collect(now: datetime) -> list[dict]:
             "source": it["source"],
             "date_pt": it["date_pt"],
             "url": it["url"],
+            "category": it["category"] if it.get("category") == "commentary" else "news",
         })
     return out
+
+
+COMMENTARY_SOURCES = {
+    "caixin global",
+    "caixin",
+    "bloomberg law",
+    "dealroom",
+}
+COMMENTARY_TITLE = re.compile(
+    r"\b(in[\s-]depth|analysis|opinion|commentary|recap)\b",
+    re.I,
+)
+
+
+def item_category(it: dict) -> str:
+    """Classify a headline as straight news or commentary/analysis/media."""
+    preset = (it.get("category") or "").strip().lower()
+    if preset in ("news", "commentary"):
+        return preset
+    src = (it.get("source") or "").strip().lower()
+    if src in COMMENTARY_SOURCES:
+        return "commentary"
+    if COMMENTARY_TITLE.search(it.get("title") or ""):
+        return "commentary"
+    return "news"
+
+
+def cap_items_by_category(items: list[dict], cap: int) -> list[dict]:
+    """Cap each category separately so both columns can hold up to 12 items."""
+    news, commentary = [], []
+    for it in items:
+        if item_category(it) == "commentary":
+            commentary.append(it)
+        else:
+            news.append(it)
+    return cap_items(news, cap) + cap_items(commentary, cap)
 
 
 def cap_items(items: list[dict], cap: int) -> list[dict]:
@@ -691,7 +731,7 @@ def fetch_pinned(now: datetime) -> list[dict]:
     # Other specified pages: real <h1>/og:title only; skip if blocked or empty.
     # Newest pins first in this comment only; cap_items sorts by date.
     # Pruned as oldest: CNBC Megaspeed (2026-11-23) and FR 2026-23529.
-    for source, url, pin in (
+    for row in (
         (
             "Engadget",
             "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
@@ -721,6 +761,7 @@ def fetch_pinned(now: datetime) -> list[dict]:
             "Caixin Global",
             "https://www.caixinglobal.com/2026-12-01/in-depth-us-ai-chip-controls-disrupt-southeast-asias-data-center-boom-102510239.html",
             1,
+            "commentary",
         ),
         (
             "CNBC",
@@ -731,11 +772,13 @@ def fetch_pinned(now: datetime) -> list[dict]:
             "Bloomberg Law",
             "https://news.bloomberglaw.com/bloomberg-government-news/ai-computing-futures-hit-speed-bump-over-manipulation-concerns",
             1,
+            "commentary",
         ),
         (
             "Dealroom",
             "https://dealroom.co/news/177299-nvidia-gpu-rental-rates-slide-20-as-servers-pile-up/",
             1,
+            "commentary",
         ),
         (
             "CNBC",
@@ -746,10 +789,14 @@ def fetch_pinned(now: datetime) -> list[dict]:
             "CNBC",
             "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
             1,
+            "commentary",
         ),
     ):
+        source, url, pin = row[0], row[1], row[2]
+        category = row[3] if len(row) > 3 else "news"
         item = fetch_pinned_page(source, url, pin, now)
         if item:
+            item["category"] = category
             out.append(item)
     return out
 
@@ -793,6 +840,7 @@ def fetch_fr_document(doc_number: str, now: datetime) -> dict | None:
         "score": 5,
         "dt": dt,
         "pin": 3,
+        "category": "news",
     }
 
 
