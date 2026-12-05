@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "asof_date_pt": "2026-12-04",
-  "computed_at_pt": "2026-12-04T13:06:39.284105-08:00",
-  "computed_at_utc": "2026-12-04T21:06:39.284105+00:00",
-  "run_id": "20261204T130603_PT",
+  "asof_date_pt": "2026-12-05",
+  "computed_at_pt": "2026-12-05T06:54:12.598028-08:00",
+  "computed_at_utc": "2026-12-05T14:54:12.598028+00:00",
+  "run_id": "20261205T065319_PT",
   "disclaimer": "High-school student research project. Indicative data only, no sold transactions yet; income/cost parameters are placeholders to be calibrated. Not an official index. Not investment advice.",
   "sold_count_today": 0,
   "observation_count": 131,
@@ -14,7 +14,7 @@
   },
   "fx": {
     "source": "https://www.exchangerate-api.com (https://www.exchangerate-api.com/docs/free)",
-    "asof_utc": "Fri, 04 Dec 2026 00:02:32 +0000",
+    "asof_utc": "Sat, 05 Dec 2026 00:02:31 +0000",
     "note": "All published values are in USD. Non-USD source prices are converted to USD internally at this daily FX rate; the rates themselves are not published."
   },
   "assumptions": {
@@ -78,7 +78,7 @@
     "H100_SXM": {
       "model_key": "H100_SXM",
       "label": "H100 SXM",
-      "nav_indicative_usd": 21143.47,
+      "nav_indicative_usd": 21145.7,
       "market_usd": null,
       "income_usd": 44684.3,
       "cost_usd": null,
@@ -108,7 +108,7 @@
     "H100_PCIe": {
       "model_key": "H100_PCIe",
       "label": "H100 PCIe",
-      "nav_indicative_usd": 17479.63,
+      "nav_indicative_usd": 17481.97,
       "market_usd": null,
       "income_usd": 28115.12,
       "cost_usd": null,
@@ -139,7 +139,7 @@
       "model_key": "A100_80GB",
       "label": "A100 80GB",
       "nav_indicative_usd": null,
-      "market_usd": 7176.25,
+      "market_usd": 7178.8,
       "income_usd": 15098.86,
       "cost_usd": null,
       "market_n": 3,
@@ -230,7 +230,7 @@
     "SEA": {
       "model_key": "SEA",
       "label": "Southeast Asia GPU (Singapore, Malaysia, Indonesia, Vietnam) — separate sub-index, not in composite",
-      "nav_indicative_usd": 35438.26,
+      "nav_indicative_usd": 35394.32,
       "market_usd": null,
       "income_usd": null,
       "cost_usd": null,
@@ -400,13 +400,13 @@
             "biznet_neo"
           ],
           "market_usd": null,
-          "income_usd": 51141.86,
+          "income_usd": 50922.12,
           "cost_usd": null,
-          "nav_indicative_usd": 51141.86,
+          "nav_indicative_usd": 50922.12,
           "market_n": 0,
           "income_n": 3,
           "cost_n": 0,
-          "rental_median_usd_per_hour": 4.9113,
+          "rental_median_usd_per_hour": 4.8902,
           "new_card_usd": null,
           "insufficient_sample": {
             "market": false,
