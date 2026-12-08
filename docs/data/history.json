@@ -443,8 +443,8 @@
         },
         {
           "asof_date_pt": "2026-12-07",
-          "computed_at_pt": "2026-12-07T05:49:32.035917-08:00",
-          "nav_indicative_usd": 21143.24,
+          "computed_at_pt": "2026-12-07T18:31:15.870477-08:00",
+          "nav_indicative_usd": 21169.52,
           "market_usd": null,
           "income_usd": 44684.3,
           "cost_usd": null,
@@ -908,8 +908,8 @@
         },
         {
           "asof_date_pt": "2026-12-07",
-          "computed_at_pt": "2026-12-07T05:49:32.035917-08:00",
-          "nav_indicative_usd": 17482.03,
+          "computed_at_pt": "2026-12-07T18:31:15.870477-08:00",
+          "nav_indicative_usd": 17505.11,
           "market_usd": null,
           "income_usd": 28115.12,
           "cost_usd": null,
@@ -1373,9 +1373,9 @@
         },
         {
           "asof_date_pt": "2026-12-07",
-          "computed_at_pt": "2026-12-07T05:49:32.035917-08:00",
+          "computed_at_pt": "2026-12-07T18:31:15.870477-08:00",
           "nav_indicative_usd": null,
-          "market_usd": 7175.98,
+          "market_usd": 7206.16,
           "income_usd": 15098.86,
           "cost_usd": null,
           "market_n": 3,
@@ -1838,7 +1838,7 @@
         },
         {
           "asof_date_pt": "2026-12-07",
-          "computed_at_pt": "2026-12-07T05:49:32.035917-08:00",
+          "computed_at_pt": "2026-12-07T18:31:15.870477-08:00",
           "nav_indicative_usd": 20721.89,
           "market_usd": null,
           "income_usd": 20721.89,
@@ -2094,7 +2094,7 @@
         },
         {
           "asof_date_pt": "2026-12-07",
-          "computed_at_pt": "2026-12-07T05:49:32.035917-08:00",
+          "computed_at_pt": "2026-12-07T18:31:15.870477-08:00",
           "nav_indicative_usd": null,
           "nav_hidden": true,
           "carried_forward": false,
@@ -2341,7 +2341,7 @@
         },
         {
           "asof_date_pt": "2026-12-07",
-          "computed_at_pt": "2026-12-07T05:49:32.035917-08:00",
+          "computed_at_pt": "2026-12-07T18:31:15.870477-08:00",
           "nav_indicative_usd": null,
           "market_usd": null,
           "income_usd": 29052.29,
@@ -3737,8 +3737,8 @@
         },
         {
           "asof_date_pt": "2026-12-07",
-          "computed_at_pt": "2026-12-07T05:49:32.035917-08:00",
-          "nav_indicative_usd": 35389.61,
+          "computed_at_pt": "2026-12-07T18:31:15.870477-08:00",
+          "nav_indicative_usd": 35103.63,
           "market_usd": null,
           "income_usd": null,
           "cost_usd": null,
@@ -3862,30 +3862,28 @@
               "model_key": "H200",
               "label": "H200",
               "regions": [
-                "MY",
-                "ID"
+                "MY"
               ],
               "sources": [
                 "novagpu_my",
-                "teamcloud_my",
-                "biznet_neo"
+                "teamcloud_my"
               ],
               "market_usd": null,
-              "income_usd": 50898.6,
+              "income_usd": null,
               "cost_usd": null,
-              "nav_indicative_usd": 50898.6,
+              "nav_indicative_usd": null,
               "market_n": 0,
-              "income_n": 3,
+              "income_n": 2,
               "cost_n": 0,
-              "rental_median_usd_per_hour": 4.888,
+              "rental_median_usd_per_hour": null,
               "new_card_usd": null,
               "insufficient_sample": {
                 "market": false,
-                "income": false,
+                "income": true,
                 "cost": false
               },
-              "nav_hidden": false,
-              "nav_hidden_reason": null
+              "nav_hidden": true,
+              "nav_hidden_reason": "Hidden: together with other published values it would reveal a method value with n<3. The formula is unchanged; the NAV is still computed upstream from all methods."
             }
           },
           "sea_country_codes": [
@@ -3896,7 +3894,7 @@
           ],
           "sea_official_observation_counts": {
             "market": 0,
-            "income": 10,
+            "income": 9,
             "cost": 0
           },
           "carried_forward": false,
@@ -3931,5 +3929,5 @@
     "2026-12-06",
     "2026-12-07"
   ],
-  "generated_at_pt": "2026-12-07T05:49:32.035917-08:00"
+  "generated_at_pt": "2026-12-07T18:31:15.870477-08:00"
 }

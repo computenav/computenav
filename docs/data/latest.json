@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "asof_date_pt": "2026-12-07",
-  "computed_at_pt": "2026-12-07T05:49:32.035917-08:00",
-  "computed_at_utc": "2026-12-07T13:49:32.035917+00:00",
-  "run_id": "20261207T054851_PT",
+  "computed_at_pt": "2026-12-07T18:31:15.870477-08:00",
+  "computed_at_utc": "2026-12-08T02:31:15.870477+00:00",
+  "run_id": "20261207T182737_PT",
   "disclaimer": "High-school student research project. Indicative data only, no sold transactions yet; income/cost parameters are placeholders to be calibrated. Not an official index. Not investment advice.",
   "sold_count_today": 0,
-  "observation_count": 131,
+  "observation_count": 129,
   "official_observation_counts": {
     "market": 6,
     "income": 31,
@@ -14,7 +14,7 @@
   },
   "fx": {
     "source": "https://www.exchangerate-api.com (https://www.exchangerate-api.com/docs/free)",
-    "asof_utc": "Mon, 07 Dec 2026 00:02:31 +0000",
+    "asof_utc": "Tue, 08 Dec 2026 00:02:31 +0000",
     "note": "All published values are in USD. Non-USD source prices are converted to USD internally at this daily FX rate; the rates themselves are not published."
   },
   "assumptions": {
@@ -78,7 +78,7 @@
     "H100_SXM": {
       "model_key": "H100_SXM",
       "label": "H100 SXM",
-      "nav_indicative_usd": 21143.24,
+      "nav_indicative_usd": 21169.52,
       "market_usd": null,
       "income_usd": 44684.3,
       "cost_usd": null,
@@ -108,7 +108,7 @@
     "H100_PCIe": {
       "model_key": "H100_PCIe",
       "label": "H100 PCIe",
-      "nav_indicative_usd": 17482.03,
+      "nav_indicative_usd": 17505.11,
       "market_usd": null,
       "income_usd": 28115.12,
       "cost_usd": null,
@@ -139,7 +139,7 @@
       "model_key": "A100_80GB",
       "label": "A100 80GB",
       "nav_indicative_usd": null,
-      "market_usd": 7175.98,
+      "market_usd": 7206.16,
       "income_usd": 15098.86,
       "cost_usd": null,
       "market_n": 3,
@@ -230,7 +230,7 @@
     "SEA": {
       "model_key": "SEA",
       "label": "Southeast Asia GPU (Singapore, Malaysia, Indonesia, Vietnam) — separate sub-index, not in composite",
-      "nav_indicative_usd": 35389.61,
+      "nav_indicative_usd": 35103.63,
       "market_usd": null,
       "income_usd": null,
       "cost_usd": null,
@@ -264,21 +264,19 @@
       ],
       "sea_official_observation_counts": {
         "market": 0,
-        "income": 10,
+        "income": 9,
         "cost": 0
       },
       "sea_regions_with_official_quotes": [
         "SG",
         "VN",
-        "MY",
-        "ID"
+        "MY"
       ],
       "sea_source_ids": [
         "acc_sg",
         "fpt_vn",
         "novagpu_my",
-        "teamcloud_my",
-        "biznet_neo"
+        "teamcloud_my"
       ],
       "sea_members": {
         "H100_SXM": {
@@ -391,30 +389,28 @@
           "model_key": "H200",
           "label": "H200",
           "regions": [
-            "MY",
-            "ID"
+            "MY"
           ],
           "sources": [
             "novagpu_my",
-            "teamcloud_my",
-            "biznet_neo"
+            "teamcloud_my"
           ],
           "market_usd": null,
-          "income_usd": 50898.6,
+          "income_usd": null,
           "cost_usd": null,
-          "nav_indicative_usd": 50898.6,
+          "nav_indicative_usd": null,
           "market_n": 0,
-          "income_n": 3,
+          "income_n": 2,
           "cost_n": 0,
-          "rental_median_usd_per_hour": 4.888,
+          "rental_median_usd_per_hour": null,
           "new_card_usd": null,
           "insufficient_sample": {
             "market": false,
-            "income": false,
+            "income": true,
             "cost": false
           },
-          "nav_hidden": false,
-          "nav_hidden_reason": null
+          "nav_hidden": true,
+          "nav_hidden_reason": "Hidden: together with other published values it would reveal a method value with n<3. The formula is unchanged; the NAV is still computed upstream from all methods."
         }
       },
       "carried_forward": false,
@@ -523,11 +519,11 @@
       "source_id": "clustermelt",
       "ok": false,
       "skipped": false,
-      "http_status": 404,
+      "http_status": 451,
       "observation_count": 0,
       "role": "cross_check_only",
       "observation_only": false,
-      "error": "HTTPError 404 Not Found"
+      "error": "HTTPError 451 Unavailable For Legal Reasons"
     },
     {
       "source_id": "mulligan",
@@ -841,23 +837,23 @@
     },
     {
       "source_id": "biznet_neo",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "http_status": 200,
-      "observation_count": 1,
+      "http_status": null,
+      "observation_count": 0,
       "role": "collected",
       "observation_only": false,
-      "error": null
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "source_id": "biznet_pricelist",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "http_status": 200,
-      "observation_count": 1,
+      "http_status": null,
+      "observation_count": 0,
       "role": "collected",
       "observation_only": false,
-      "error": null
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "source_id": "fpt_vn",
