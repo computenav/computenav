@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "asof_date_pt": "2026-12-07",
-  "computed_at_pt": "2026-12-07T18:31:15.870477-08:00",
-  "computed_at_utc": "2026-12-08T02:31:15.870477+00:00",
-  "run_id": "20261207T182737_PT",
+  "asof_date_pt": "2026-12-08",
+  "computed_at_pt": "2026-12-08T07:01:24.778624-08:00",
+  "computed_at_utc": "2026-12-08T15:01:24.778624+00:00",
+  "run_id": "20261208T070059_PT",
   "disclaimer": "High-school student research project. Indicative data only, no sold transactions yet; income/cost parameters are placeholders to be calibrated. Not an official index. Not investment advice.",
   "sold_count_today": 0,
-  "observation_count": 129,
+  "observation_count": 131,
   "official_observation_counts": {
     "market": 6,
     "income": 31,
@@ -230,7 +230,7 @@
     "SEA": {
       "model_key": "SEA",
       "label": "Southeast Asia GPU (Singapore, Malaysia, Indonesia, Vietnam) — separate sub-index, not in composite",
-      "nav_indicative_usd": 35103.63,
+      "nav_indicative_usd": 35448.76,
       "market_usd": null,
       "income_usd": null,
       "cost_usd": null,
@@ -264,19 +264,21 @@
       ],
       "sea_official_observation_counts": {
         "market": 0,
-        "income": 9,
+        "income": 10,
         "cost": 0
       },
       "sea_regions_with_official_quotes": [
         "SG",
         "VN",
-        "MY"
+        "MY",
+        "ID"
       ],
       "sea_source_ids": [
         "acc_sg",
         "fpt_vn",
         "novagpu_my",
-        "teamcloud_my"
+        "teamcloud_my",
+        "biznet_neo"
       ],
       "sea_members": {
         "H100_SXM": {
@@ -389,28 +391,30 @@
           "model_key": "H200",
           "label": "H200",
           "regions": [
-            "MY"
+            "MY",
+            "ID"
           ],
           "sources": [
             "novagpu_my",
-            "teamcloud_my"
+            "teamcloud_my",
+            "biznet_neo"
           ],
           "market_usd": null,
-          "income_usd": null,
+          "income_usd": 51194.36,
           "cost_usd": null,
-          "nav_indicative_usd": null,
+          "nav_indicative_usd": 51194.36,
           "market_n": 0,
-          "income_n": 2,
+          "income_n": 3,
           "cost_n": 0,
-          "rental_median_usd_per_hour": null,
+          "rental_median_usd_per_hour": 4.9164,
           "new_card_usd": null,
           "insufficient_sample": {
             "market": false,
-            "income": true,
+            "income": false,
             "cost": false
           },
-          "nav_hidden": true,
-          "nav_hidden_reason": "Hidden: together with other published values it would reveal a method value with n<3. The formula is unchanged; the NAV is still computed upstream from all methods."
+          "nav_hidden": false,
+          "nav_hidden_reason": null
         }
       },
       "carried_forward": false,
@@ -837,23 +841,23 @@
     },
     {
       "source_id": "biznet_neo",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "http_status": null,
-      "observation_count": 0,
+      "http_status": 200,
+      "observation_count": 1,
       "role": "collected",
       "observation_only": false,
-      "error": "TimeoutError: The read operation timed out"
+      "error": null
     },
     {
       "source_id": "biznet_pricelist",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "http_status": null,
-      "observation_count": 0,
+      "http_status": 200,
+      "observation_count": 1,
       "role": "collected",
       "observation_only": false,
-      "error": "TimeoutError: The read operation timed out"
+      "error": null
     },
     {
       "source_id": "fpt_vn",
