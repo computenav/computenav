@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-08T07:01:25-08:00",
+  "updated_at_pt": "2026-12-08T15:45:15-08:00",
   "items": [
     {
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
@@ -51,6 +51,12 @@
       "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
     },
     {
+      "title": "Some multiyear Nvidia GPU rental rates fall 20% or more as servers pile up after US curbs on Chinese remote access, The Information reports",
+      "source": "Dealroom",
+      "date_pt": "2026-11-30",
+      "url": "https://dealroom.co/news/177299-nvidia-gpu-rental-rates-slide-20-as-servers-pile-up/"
+    },
+    {
       "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
       "source": "Channel NewsAsia",
       "date_pt": "2026-11-29",
@@ -61,12 +67,6 @@
       "source": "Bangkok Post",
       "date_pt": "2026-11-27",
       "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban"
-    },
-    {
-      "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
-      "source": "Engadget",
-      "date_pt": "2026-11-26",
-      "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/"
     },
     {
       "title": "Additions to the Entity List",
