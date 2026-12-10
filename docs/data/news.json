@@ -1,18 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-08T15:45:15-08:00",
+  "updated_at_pt": "2026-12-09T19:30:01-08:00",
   "items": [
     {
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
       "source": "Reuters (via Investing.com)",
       "date_pt": "2026-12-04",
       "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493"
-    },
-    {
-      "title": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
-      "source": "Senate Banking Committee",
-      "date_pt": "2026-12-03",
-      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
     },
     {
       "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
@@ -31,6 +25,12 @@
       "source": "Bloomberg Law",
       "date_pt": "2026-12-02",
       "url": "https://news.bloomberglaw.com/bloomberg-government-news/ai-computing-futures-hit-speed-bump-over-manipulation-concerns"
+    },
+    {
+      "title": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+      "source": "Senate Banking Committee",
+      "date_pt": "2026-12-01",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
     },
     {
       "title": "US must list Nvidia chip importers in M'sia to help monitor export restrictions, says minister",
