@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-11T06:52:55-08:00",
+  "updated_at_pt": "2026-12-11T13:39:03-08:00",
   "items": [
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "source": "TechCrunch",
+      "date_pt": "2026-12-10",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+      "title": "Nvidia’s Software Moat Is Eroding, Says AWS CEO, as Amazon’s Chips Beat Blackwell on Cost Efficiency",
+      "source": "Yahoo Finance",
+      "date_pt": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEtUbGtha0FuSTJLNFpDcEQwdjUtaXFsNHNsNlEwVllHcllNSGhWTnZBZWZ6RDBKRzZiSUhRQlF6aTJvWFZvVk15TGQ5bnZ0MmJfV2pveGVqZ2N6c1E1OE5xS3ZtcGRCRnEzVmEzM0hPRWtuMmlzUTlnMlI3ZDBfOXBUY2htNVhfQnhRYmJlV2Q0RUYzM0VwQXNXRU8tQQ?oc=5"
+    },
     {
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
       "source": "Reuters (via Investing.com)",
@@ -61,18 +73,6 @@
       "source": "Channel NewsAsia",
       "date_pt": "2026-11-29",
       "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
-    },
-    {
-      "title": "Distributors shrug off Nvidia chip ban",
-      "source": "Bangkok Post",
-      "date_pt": "2026-11-27",
-      "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban"
-    },
-    {
-      "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
-      "source": "Engadget",
-      "date_pt": "2026-11-26",
-      "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/"
     }
   ]
 }
