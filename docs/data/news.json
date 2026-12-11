@@ -1,13 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-10T22:05:25-08:00",
+  "updated_at_pt": "2026-12-11T06:52:55-08:00",
   "items": [
-    {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "source": "TechCrunch",
-      "date_pt": "2026-12-10",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
-    },
     {
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
       "source": "Reuters (via Investing.com)",
@@ -67,6 +61,12 @@
       "source": "Channel NewsAsia",
       "date_pt": "2026-11-29",
       "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
+    },
+    {
+      "title": "Distributors shrug off Nvidia chip ban",
+      "source": "Bangkok Post",
+      "date_pt": "2026-11-27",
+      "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban"
     },
     {
       "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",

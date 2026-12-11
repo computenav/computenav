@@ -532,6 +532,29 @@
           "carry_reason": null,
           "carried_from_asof": null,
           "legs_present": 3
+        },
+        {
+          "asof_date_pt": "2026-12-11",
+          "computed_at_pt": "2026-12-11T06:52:55.475644-08:00",
+          "nav_indicative_usd": 21135.05,
+          "market_usd": null,
+          "income_usd": 44684.3,
+          "cost_usd": null,
+          "market_n": 1,
+          "income_n": 11,
+          "cost_n": 1,
+          "insufficient_sample": {
+            "market": true,
+            "income": false,
+            "cost": true
+          },
+          "nav_hidden": false,
+          "carried_forward": false,
+          "stale": false,
+          "dod_excluded": false,
+          "carry_reason": null,
+          "carried_from_asof": null,
+          "legs_present": 3
         }
       ]
     },
@@ -1047,6 +1070,29 @@
         {
           "asof_date_pt": "2026-12-10",
           "computed_at_pt": "2026-12-10T22:05:24.687526-08:00",
+          "nav_indicative_usd": 17473.38,
+          "market_usd": null,
+          "income_usd": 28115.12,
+          "cost_usd": null,
+          "market_n": 2,
+          "income_n": 3,
+          "cost_n": 1,
+          "insufficient_sample": {
+            "market": true,
+            "income": false,
+            "cost": true
+          },
+          "nav_hidden": false,
+          "carried_forward": false,
+          "stale": false,
+          "dod_excluded": false,
+          "carry_reason": null,
+          "carried_from_asof": null,
+          "legs_present": 3
+        },
+        {
+          "asof_date_pt": "2026-12-11",
+          "computed_at_pt": "2026-12-11T06:52:55.475644-08:00",
           "nav_indicative_usd": 17473.38,
           "market_usd": null,
           "income_usd": 28115.12,
@@ -1600,6 +1646,29 @@
           "carry_reason": null,
           "carried_from_asof": null,
           "legs_present": 3
+        },
+        {
+          "asof_date_pt": "2026-12-11",
+          "computed_at_pt": "2026-12-11T06:52:55.475644-08:00",
+          "nav_indicative_usd": null,
+          "market_usd": 7166.58,
+          "income_usd": 15098.86,
+          "cost_usd": null,
+          "market_n": 3,
+          "income_n": 9,
+          "cost_n": 2,
+          "insufficient_sample": {
+            "market": false,
+            "income": false,
+            "cost": true
+          },
+          "nav_hidden": true,
+          "carried_forward": false,
+          "stale": false,
+          "dod_excluded": false,
+          "carry_reason": null,
+          "carried_from_asof": null,
+          "legs_present": 3
         }
       ]
     },
@@ -2134,6 +2203,29 @@
           "carry_reason": null,
           "carried_from_asof": null,
           "legs_present": 1
+        },
+        {
+          "asof_date_pt": "2026-12-11",
+          "computed_at_pt": "2026-12-11T06:52:55.475644-08:00",
+          "nav_indicative_usd": 20721.89,
+          "market_usd": null,
+          "income_usd": 20721.89,
+          "cost_usd": null,
+          "market_n": 0,
+          "income_n": 4,
+          "cost_n": 0,
+          "insufficient_sample": {
+            "market": false,
+            "income": false,
+            "cost": false
+          },
+          "nav_hidden": false,
+          "carried_forward": false,
+          "stale": false,
+          "dod_excluded": false,
+          "carry_reason": null,
+          "carried_from_asof": null,
+          "legs_present": 1
         }
       ]
     },
@@ -2407,6 +2499,18 @@
         {
           "asof_date_pt": "2026-12-10",
           "computed_at_pt": "2026-12-10T22:05:24.687526-08:00",
+          "nav_indicative_usd": null,
+          "nav_hidden": true,
+          "carried_forward": false,
+          "stale": false,
+          "dod_excluded": false,
+          "carry_reason": null,
+          "carried_from_asof": null,
+          "legs_present": null
+        },
+        {
+          "asof_date_pt": "2026-12-11",
+          "computed_at_pt": "2026-12-11T06:52:55.475644-08:00",
           "nav_indicative_usd": null,
           "nav_hidden": true,
           "carried_forward": false,
@@ -2723,6 +2827,29 @@
         {
           "asof_date_pt": "2026-12-10",
           "computed_at_pt": "2026-12-10T22:05:24.687526-08:00",
+          "nav_indicative_usd": null,
+          "market_usd": null,
+          "income_usd": 29052.29,
+          "cost_usd": null,
+          "market_n": 0,
+          "income_n": 4,
+          "cost_n": 1,
+          "insufficient_sample": {
+            "market": false,
+            "income": false,
+            "cost": true
+          },
+          "nav_hidden": true,
+          "carried_forward": false,
+          "stale": false,
+          "dod_excluded": false,
+          "carry_reason": null,
+          "carried_from_asof": null,
+          "legs_present": 2
+        },
+        {
+          "asof_date_pt": "2026-12-11",
+          "computed_at_pt": "2026-12-11T06:52:55.475644-08:00",
           "nav_indicative_usd": null,
           "market_usd": null,
           "income_usd": 29052.29,
@@ -4783,6 +4910,163 @@
           "carry_reason": null,
           "carried_from_asof": null,
           "legs_present": 2
+        },
+        {
+          "asof_date_pt": "2026-12-11",
+          "computed_at_pt": "2026-12-11T06:52:55.475644-08:00",
+          "nav_indicative_usd": null,
+          "market_usd": null,
+          "income_usd": null,
+          "cost_usd": null,
+          "market_n": 0,
+          "income_n": 0,
+          "cost_n": 0,
+          "insufficient_sample": {
+            "market": false,
+            "income": false,
+            "cost": false
+          },
+          "nav_hidden": true,
+          "sea_members": {
+            "H100_SXM": {
+              "model_key": "H100_SXM",
+              "label": "H100 SXM",
+              "regions": [
+                "VN"
+              ],
+              "sources": [
+                "fpt_vn"
+              ],
+              "market_usd": null,
+              "income_usd": null,
+              "cost_usd": null,
+              "nav_indicative_usd": null,
+              "market_n": 0,
+              "income_n": 1,
+              "cost_n": 0,
+              "rental_median_usd_per_hour": null,
+              "new_card_usd": null,
+              "insufficient_sample": {
+                "market": false,
+                "income": true,
+                "cost": false
+              },
+              "nav_hidden": true,
+              "nav_hidden_reason": "Hidden: together with other published values it would reveal a method value with n<3. The formula is unchanged; the NAV is still computed upstream from all methods."
+            },
+            "H100_PCIe": {
+              "model_key": "H100_PCIe",
+              "label": "H100 PCIe",
+              "regions": [],
+              "sources": [],
+              "market_usd": null,
+              "income_usd": null,
+              "cost_usd": null,
+              "nav_indicative_usd": null,
+              "market_n": 0,
+              "income_n": 0,
+              "cost_n": 0,
+              "rental_median_usd_per_hour": null,
+              "new_card_usd": null,
+              "insufficient_sample": {
+                "market": false,
+                "income": false,
+                "cost": false
+              },
+              "nav_hidden": false,
+              "nav_hidden_reason": null
+            },
+            "A100_80GB": {
+              "model_key": "A100_80GB",
+              "label": "A100 80GB",
+              "regions": [],
+              "sources": [],
+              "market_usd": null,
+              "income_usd": null,
+              "cost_usd": null,
+              "nav_indicative_usd": null,
+              "market_n": 0,
+              "income_n": 0,
+              "cost_n": 0,
+              "rental_median_usd_per_hour": null,
+              "new_card_usd": null,
+              "insufficient_sample": {
+                "market": false,
+                "income": false,
+                "cost": false
+              },
+              "nav_hidden": false,
+              "nav_hidden_reason": null
+            },
+            "A100_40GB": {
+              "model_key": "A100_40GB",
+              "label": "A100 40GB",
+              "regions": [],
+              "sources": [],
+              "market_usd": null,
+              "income_usd": null,
+              "cost_usd": null,
+              "nav_indicative_usd": null,
+              "market_n": 0,
+              "income_n": 0,
+              "cost_n": 0,
+              "rental_median_usd_per_hour": null,
+              "new_card_usd": null,
+              "insufficient_sample": {
+                "market": false,
+                "income": false,
+                "cost": false
+              },
+              "nav_hidden": false,
+              "nav_hidden_reason": null
+            },
+            "H200": {
+              "model_key": "H200",
+              "label": "H200",
+              "regions": [
+                "MY",
+                "ID"
+              ],
+              "sources": [
+                "novagpu_my",
+                "teamcloud_my",
+                "biznet_neo"
+              ],
+              "market_usd": null,
+              "income_usd": 51405.47,
+              "cost_usd": null,
+              "nav_indicative_usd": 51405.47,
+              "market_n": 0,
+              "income_n": 3,
+              "cost_n": 0,
+              "rental_median_usd_per_hour": 4.9367,
+              "new_card_usd": null,
+              "insufficient_sample": {
+                "market": false,
+                "income": false,
+                "cost": false
+              },
+              "nav_hidden": false,
+              "nav_hidden_reason": null
+            }
+          },
+          "sea_country_codes": [
+            "SG",
+            "MY",
+            "ID",
+            "VN"
+          ],
+          "sea_official_observation_counts": {
+            "market": 0,
+            "income": 4,
+            "cost": 0
+          },
+          "carried_forward": false,
+          "stale": false,
+          "dod_excluded": false,
+          "carry_reason": null,
+          "carried_from_asof": null,
+          "legs_present": 2
         }
       ]
     }
@@ -4810,7 +5094,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
-  "generated_at_pt": "2026-12-10T22:05:24.687526-08:00"
+  "generated_at_pt": "2026-12-11T06:52:55.475644-08:00"
 }
