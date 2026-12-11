@@ -1,7 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-10T07:01:53-08:00",
+  "updated_at_pt": "2026-12-10T22:05:25-08:00",
   "items": [
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "source": "TechCrunch",
+      "date_pt": "2026-12-10",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
     {
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
       "source": "Reuters (via Investing.com)",
@@ -67,12 +73,6 @@
       "source": "Engadget",
       "date_pt": "2026-11-26",
       "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/"
-    },
-    {
-      "title": "Additions to the Entity List",
-      "source": "Federal Register",
-      "date_pt": "2026-11-25",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
     }
   ]
 }
