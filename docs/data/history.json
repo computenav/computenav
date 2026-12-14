@@ -581,13 +581,13 @@
         },
         {
           "asof_date_pt": "2026-12-13",
-          "computed_at_pt": "2026-12-13T05:51:21.187658-08:00",
-          "nav_indicative_usd": 21127.79,
+          "computed_at_pt": "2026-12-13T19:56:51.693544-08:00",
+          "nav_indicative_usd": 21124.66,
           "market_usd": null,
           "income_usd": 44684.3,
           "cost_usd": null,
           "market_n": 1,
-          "income_n": 7,
+          "income_n": 11,
           "cost_n": 1,
           "insufficient_sample": {
             "market": true,
@@ -1184,17 +1184,17 @@
         },
         {
           "asof_date_pt": "2026-12-13",
-          "computed_at_pt": "2026-12-13T05:51:21.187658-08:00",
-          "nav_indicative_usd": 16917.09,
+          "computed_at_pt": "2026-12-13T19:56:51.693544-08:00",
+          "nav_indicative_usd": 17451.96,
           "market_usd": null,
-          "income_usd": null,
+          "income_usd": 28115.12,
           "cost_usd": null,
           "market_n": 2,
-          "income_n": 2,
+          "income_n": 3,
           "cost_n": 1,
           "insufficient_sample": {
             "market": true,
-            "income": true,
+            "income": false,
             "cost": true
           },
           "nav_hidden": false,
@@ -1787,13 +1787,13 @@
         },
         {
           "asof_date_pt": "2026-12-13",
-          "computed_at_pt": "2026-12-13T05:51:21.187658-08:00",
+          "computed_at_pt": "2026-12-13T19:56:51.693544-08:00",
           "nav_indicative_usd": null,
-          "market_usd": 7158.23,
-          "income_usd": 14786.47,
+          "market_usd": 7154.64,
+          "income_usd": 15098.86,
           "cost_usd": null,
           "market_n": 3,
-          "income_n": 5,
+          "income_n": 9,
           "cost_n": 2,
           "insufficient_sample": {
             "market": false,
@@ -2390,20 +2390,20 @@
         },
         {
           "asof_date_pt": "2026-12-13",
-          "computed_at_pt": "2026-12-13T05:51:21.187658-08:00",
-          "nav_indicative_usd": null,
+          "computed_at_pt": "2026-12-13T19:56:51.693544-08:00",
+          "nav_indicative_usd": 20721.89,
           "market_usd": null,
-          "income_usd": null,
+          "income_usd": 20721.89,
           "cost_usd": null,
           "market_n": 0,
-          "income_n": 2,
+          "income_n": 4,
           "cost_n": 0,
           "insufficient_sample": {
             "market": false,
-            "income": true,
+            "income": false,
             "cost": false
           },
-          "nav_hidden": true,
+          "nav_hidden": false,
           "carried_forward": false,
           "stale": false,
           "dod_excluded": false,
@@ -2718,9 +2718,9 @@
         },
         {
           "asof_date_pt": "2026-12-13",
-          "computed_at_pt": "2026-12-13T05:51:21.187658-08:00",
-          "nav_indicative_usd": 15869.99,
-          "nav_hidden": false,
+          "computed_at_pt": "2026-12-13T19:56:51.693544-08:00",
+          "nav_indicative_usd": null,
+          "nav_hidden": true,
           "carried_forward": false,
           "stale": false,
           "dod_excluded": false,
@@ -3103,7 +3103,7 @@
         },
         {
           "asof_date_pt": "2026-12-13",
-          "computed_at_pt": "2026-12-13T05:51:21.187658-08:00",
+          "computed_at_pt": "2026-12-13T19:56:51.693544-08:00",
           "nav_indicative_usd": null,
           "market_usd": null,
           "income_usd": 29052.29,
@@ -5481,7 +5481,7 @@
         },
         {
           "asof_date_pt": "2026-12-13",
-          "computed_at_pt": "2026-12-13T05:51:21.187658-08:00",
+          "computed_at_pt": "2026-12-13T19:56:51.693544-08:00",
           "nav_indicative_usd": null,
           "market_usd": null,
           "income_usd": null,
@@ -5601,13 +5601,13 @@
                 "biznet_neo"
               ],
               "market_usd": null,
-              "income_usd": 51139.72,
+              "income_usd": 51080.35,
               "cost_usd": null,
-              "nav_indicative_usd": 51139.72,
+              "nav_indicative_usd": 51080.35,
               "market_n": 0,
               "income_n": 3,
               "cost_n": 0,
-              "rental_median_usd_per_hour": 4.9111,
+              "rental_median_usd_per_hour": 4.9054,
               "new_card_usd": null,
               "insufficient_sample": {
                 "market": false,
@@ -5667,5 +5667,5 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "generated_at_pt": "2026-12-13T05:51:21.187658-08:00"
+  "generated_at_pt": "2026-12-13T19:56:51.693544-08:00"
 }
