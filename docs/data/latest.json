@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "asof_date_pt": "2026-12-15",
-  "computed_at_pt": "2026-12-15T02:15:37.620672-08:00",
-  "computed_at_utc": "2026-12-15T10:15:37.620672+00:00",
-  "run_id": "20261215T021511_PT",
+  "computed_at_pt": "2026-12-15T22:04:03.632927-08:00",
+  "computed_at_utc": "2026-12-16T06:04:03.632927+00:00",
+  "run_id": "20261215T220334_PT",
   "disclaimer": "High-school student research project. Indicative data only, no sold transactions yet; income/cost parameters are placeholders to be calibrated. Not an official index. Not investment advice.",
   "sold_count_today": 0,
   "observation_count": 120,
@@ -14,7 +14,7 @@
   },
   "fx": {
     "source": "https://www.exchangerate-api.com (https://www.exchangerate-api.com/docs/free)",
-    "asof_utc": "Tue, 15 Dec 2026 00:02:31 +0000",
+    "asof_utc": "Wed, 16 Dec 2026 00:02:31 +0000",
     "note": "All published values are in USD. Non-USD source prices are converted to USD internally at this daily FX rate; the rates themselves are not published."
   },
   "assumptions": {
@@ -78,7 +78,7 @@
     "H100_SXM": {
       "model_key": "H100_SXM",
       "label": "H100 SXM",
-      "nav_indicative_usd": 21104.73,
+      "nav_indicative_usd": 21105.8,
       "market_usd": null,
       "income_usd": 44684.3,
       "cost_usd": null,
@@ -108,7 +108,7 @@
     "H100_PCIe": {
       "model_key": "H100_PCIe",
       "label": "H100 PCIe",
-      "nav_indicative_usd": 17421.01,
+      "nav_indicative_usd": 17416.47,
       "market_usd": null,
       "income_usd": 28115.12,
       "cost_usd": null,
@@ -139,7 +139,7 @@
       "model_key": "A100_80GB",
       "label": "A100 80GB",
       "nav_indicative_usd": null,
-      "market_usd": 7131.75,
+      "market_usd": 7132.98,
       "income_usd": 15098.86,
       "cost_usd": null,
       "market_n": 3,
@@ -230,7 +230,7 @@
     "SEA": {
       "model_key": "SEA",
       "label": "Southeast Asia GPU (Singapore, Malaysia, Indonesia, Vietnam) — separate sub-index, not in composite",
-      "nav_indicative_usd": 42845.56,
+      "nav_indicative_usd": 42809.69,
       "market_usd": null,
       "income_usd": null,
       "cost_usd": null,
