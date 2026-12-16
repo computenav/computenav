@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-16T07:01:08-08:00",
+  "updated_at_pt": "2026-12-16T13:20:02-08:00",
   "items": [
+    {
+      "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency — Nvidia...",
+      "source": "Tom's Hardware",
+      "date_pt": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOQkdSYjFGcjRVdmtBNGVtNkN3eHI4b29YV1dKM25fVW8tTkR0Z2JuYzFxTnJjcmh1VDFKcUVWZ1FvQUQwZmlYUHpiaGpPU19mLW9wdkhuOGJSSFFyQl9xamxVcTFGVWczcGpYNGVOaG9YaHhfSVVxdVV0NkdxR2lKN1BaTFJsY3lRTUs4SXpXdFdaSUV2aGZQcFU1Z3dyVFREVzQ1TnBGcXExcWlSTHJmRHNaU0FDd3hlaUx2Z2xEaTlCakhUQk1tNGV1WlRUa1RyVTlFT2RwMjZZVGNSTmYtSThuVEttV0NEbUhpY1dWcEVUNTZuVmVpNXBNc2Vva2cxaTZEZTFSd3Fid2VraW1NRXV0aDhvNnlhbFhZTHlPN2NfeEdVQlV3SkdZU3AxZmtLWGdDUHBwdzhjejRkSHAtMW9nbXNwRUpOSHNFSXdqalNRZW9xNHFFZHV4NmJFa2sxT2YxTnlZaWVhM3dXdWV2eGNDZWNZVlVD?oc=5"
+    },
+    {
+      "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+      "source": "The Register",
+      "date_pt": "2026-12-16",
+      "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845"
+    },
     {
       "title": "Nvidia reportedly pauses AI chip shipments to China",
       "source": "TechCrunch",
@@ -15,6 +27,12 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc3hpaFo1ZmRZaFpmV2pvRzVsZHhmcmxIUkp5WWVTZFBRZEY1UXRHVmV1UzRMNmExRU54RWpSejktV3ljcmxIV3diYnJ1UEhEVVF1Y2UySnlEY2Vxd09SYUs5TmtLd1Y2NHV4LUYyUlM1RF84ZkVHTHRCQU0xX2k1Qk9sS3pSTmZmNGs3TFdydkFnd2Q2NkgxdnJNQXBqQ1l0UExrR2N4M0tGSUpzQU1rMlRobi1TMk5HbmEtZ21sVEhNeXIyZkhoZ0JzcDdvVUg0a0NGT0l2d0RhS2pRc3cxcUNNWHVLdWw3b3k3QmpR0gHzAUFVX3lxTE5uSURIRXBoVEl5R1FwZ1pDTFFBLVJuOUdVRmtYQlhDQ3Ztd1k5Slk2ZVN2cVhqc2dVZjV2SXZXV2kxR1FNa0FsbGR3YlE1U0NEelVVYWlxRXRGeHRXOTZKRC1Ja3hhcHJkYUZfa3lETGlMaF84WUlSdTVNWktIekZnTUFFNVNKb0N0VnQzaEFuaWJ5RExid3Bxd25BUTN3YUdhQkR5RkxIUUxESXQ5bERoMjNFOWMtY1A1V2tiQVNzQWdteHNnZ29HR0pKR1llWU9aenBrMGVKWkVVN2RUUG5EZFhOaExTS0Z6eHF5aGdSWldwVQ?oc=5"
     },
     {
+      "title": "NVIDIA TensorRT-LLM & NeMo RL Become the Engines That Accelerate Vera Rubin in RL Training Workflows as MLPerf v6.1 Benchmarks Show...",
+      "source": "Wccftech",
+      "date_pt": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdEV5UDVYUGNCR0dIQWxZUEY4Q2ZPTkRUbTN0N2tMUG1GUVBTSHozQjF3Vkl2SlNleWJQNDl1TTU4dVdhQVhzVy1ONkluZjNRajVXdzZoNlVabEJGVjFYcnJPWHNFb1ZNbnNSMzJGb21VVV9IWXZLOXlLNWtzTm50bnJCMTVyaWg3d1JZNG5ueTEyLTh2Y3VvamVzSUEwcHpWTC1CUVRFckp2QdIBrwFBVV95cUxOVURQU0tBclEtZE9sM0E5bnd0ay0yVDBiekNycVUyUmZqa1R1LWZEcngycHhnZGZUZXJKdEpjT2NGX1o3alNZLUJsS21ReHdCbnJSTmRaTjFQZ05BdVh2WkRxWkowdUJSSjVVb1oxT1lQbUNRSjJQZV84UGtOVlVrTTlyOFQ5X1g3NlVZUzc2NWpacmxyX2FPb28yTkNrVjJPVGYzRmpKeW8wbFpfZmRR?oc=5"
+    },
+    {
       "title": "NVIDIA’s China Exodus And U.S. Export Controls Extensively Reward Huawei, As Its Ascend 950 Is Projected To Bring $45 billion In AI Chip...",
       "source": "Wccftech",
       "date_pt": "2026-12-14",
@@ -25,24 +43,6 @@
       "source": "Yahoo Finance",
       "date_pt": "2026-12-14",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmRVelZoQURTcUs1a0dBdGFlN0ZGV1kzcUJBMTJoOUFmZFJ3R2xnQzFqUGFTcUtSdXBvUWxqcFFnQU91bnpYTXNUaWp6MW1McEhuR1BiVG8waWxFcEpwd2VjSkZ4UHZ3dVFpamZVaEdVQ1BBSnNlYzN0dVZCUy1KUE9UTjRNNUF0bWtrZS12Ujl0ampzR0RyLTQwMjB4U0U?oc=5"
-    },
-    {
-      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the...",
-      "source": "Tom's Hardware",
-      "date_pt": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5"
-    },
-    {
-      "title": "Huawei VP Zhang Xiwei Foresees China’s Grand AI Scale Without NVIDIA GPUs; Domestic LLMs To Jump From 1T To 10T Parameters Using Ascend...",
-      "source": "Wccftech",
-      "date_pt": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUZVQmczRHI0Tm5sRW1lVTZzZUdVTGk1Z3NmOERibE9XMmYwMFhodC1qT0gwX3cyUEFwbU9NQ2N5QVZ6WHZ4TmotcDg2bGlqc3lndGdIdk1YOU5IcWdIWGlHSGUzUGJPdVhyU2FManpGY2hnUkpmeHJhVXVEOHlUd3d6emVxVGRrWnl3Q1BVS2dORWg5bW1tUGl6d2NjbHpycmgtYnRNc1lqVGlI0gGsAUFVX3lxTFBpRlVCZzNEcjRObmxFbWVVNnNlR1VMaTVnc2Y4RGJsT1cyZjAwWGh0LWpPSDBfdzJQQXBtT01DY3lBVnpYdnhOai1wODZsaWpzeWd0Z0h2TVg5TkhxZ0hYaUdIZTNQYk91WHJTYUxqekZjaGdSSmZ4cmFVdUQ4eVR3d3p6ZXFUZGtaeXdDUFVLZ05FaDltbW1QaXp3Y2NsenJyaC1idE1zWWpUaUg?oc=5"
-    },
-    {
-      "title": "Nvidia Blackwell fingerprints show up in Tencent and Alibaba models, taking the count to six Chinese AI labs, finds Checkpoint Forensics...",
-      "source": "Dealroom",
-      "date_pt": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTJ5Q0hjV0ZZYWs1LWtPRFROUWJLZ3h6SGVFcWw1ZWg5Wmw2TjFsZzl4R0xZSElJVEtvbV9VZUtsamFPeTJrbTZBNVdrbHVmMGh5dlh6VjR0eDN1eFBVeTVSeDdFNGxsY01wTC1oOUNxQTl5U0dSdHVRbWRHVXBEZy1XTG5KaFRPOVljZklDZ3k4WU00OTgtOWZkUU4?oc=5"
     },
     {
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
