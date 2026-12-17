@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>25% vs. 85%: Why Anthropic's $17 Billion Nvidia Chip-Debt Deal Can Still Close, and Why GPU Collateral Needs an Asset-Value Benchmark · ComputeNAV</title>
+<meta name="description" content="ComputeNAV commentary: Nvidia's up-to-25% residual value support versus Broadcom's roughly 85% backstop in Anthropic's chip financing, and why GPU-backed lending needs an independent asset-value benchmark. High-school student research project. Indicative data only. Not investment advice.">
+<link rel="stylesheet" href="../assets/style.css?v=20261204c">
+<style>
+main.article{max-width:760px}
+.article-meta{color:var(--muted);margin:4px 0 24px;font-size:14px}
+.article h1{font-size:28px;line-height:1.25;margin:12px 0 8px}
+.article h2{font-size:20px;margin:28px 0 10px}
+.article p{margin:0 0 16px}
+.article .byline{color:var(--muted);margin:28px 0 0;font-size:14px}
+</style>
+</head>
+<body>
+<header class="banner" role="note" aria-label="Disclaimer">
+  <div class="banner-row">
+    <span class="pill">High-school student research project</span>
+    <span class="pill">Indicative data only</span>
+    <span class="pill">Not investment advice</span>
+  </div>
+</header>
+<main class="article">
+  <p><a href="../index.html">← Back to dashboard</a></p>
+  <h1>25% vs. 85%: Why Anthropic's $17 Billion Nvidia Chip-Debt Deal Can Still Close, and Why GPU Collateral Needs an Asset-Value Benchmark</h1>
+  <p class="article-meta">ComputeNAV team · December 17, 2026 (PT)</p>
+
+  <p>On December 16, <a href="https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic" target="_blank" rel="noopener noreferrer">Bloomberg</a> reported that Anthropic is in talks with lenders to raise about $17 billion to buy Nvidia chips. <a href="https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/" target="_blank" rel="noopener noreferrer">Reuters</a> and the <a href="https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e" target="_blank" rel="noopener noreferrer">Financial Times</a> followed with the same account. Goldman Sachs, Apollo and Blackstone are discussing how to arrange the deal. If it closes, it would be the first transaction under the $500 billion AI-infrastructure financing partnership Nvidia announced in August with six firms: Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR (<a href="https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone" target="_blank" rel="noopener noreferrer">The Next Web</a>). The talks are at an early stage, and the size and structure may still change.</p>
+
+  <p>The financing would rest on Anthropic's own credit plus a claim on the chips themselves. According to the FT, Goldman is the only bank in the partnership planning to lend from its own balance sheet and then sell the debt on to other banks (<a href="https://theoutpost.ai/news-story/anthropic-lines-up-17-billion-in-chip-debt-and-nvidia-s-wall-street-plan-gets-its-first-test-35269/" target="_blank" rel="noopener noreferrer">The Outpost, summarizing the FT</a>). To make lenders more comfortable with lower-rated borrowers, Nvidia has agreed to provide a residual value support agreement covering up to 25% of such deals (<a href="https://themalaysianreserve.com/2026/12/17/anthropic-said-to-seek-us17b-debt-deal-to-buy-nvidia-chips/" target="_blank" rel="noopener noreferrer">Bloomberg, via The Malaysian Reserve</a>). The interest rate, tenor, how residual value is measured, and what triggers the support have not been disclosed.</p>
+
+  <p>Much of the coverage has focused on the gap with Broadcom. Apollo and Blackstone arranged a $35 billion debt deal for Google-designed TPUs leased to Anthropic, and Broadcom backed about 85% of that debt, The Wall Street Journal reported (<a href="https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone" target="_blank" rel="noopener noreferrer">The Next Web</a>). In October, banks lined up $63 billion to finance Broadcom chips and networking gear for Anthropic (<a href="https://www.reuters.com/legal/transactional/wall-street-banks-blackstone-line-up-63-billion-finance-broadcom-chips-anthropic-2026-10-26/" target="_blank" rel="noopener noreferrer">Reuters</a>). Bloomberg reported that Nvidia's smaller backstop has made these arrangements harder to put together.</p>
+
+  <h2>Why a 25% backstop need not stop the deal</h2>
+
+  <p>Our view is that the deal is still likely to close, and that it is the start of a wider round of chip borrowing rather than a one-off.</p>
+
+  <p>Compute is at the center of scaling for frontier labs, and Anthropic's needs are far larger than any single supplier can finance. Its IPO filing listed about $895.4 billion in future purchase commitments, almost all for computing power and AI infrastructure (<a href="https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone" target="_blank" rel="noopener noreferrer">The Next Web</a>). A company with that bill cannot depend on one chip vendor or one financing structure.</p>
+
+  <p>Anthropic has already used several routes: cloud partnerships, TPU debt backed by Broadcom, and now Nvidia GPUs financed through Wall Street. We expect it to keep diversifying its supply, most likely turning to AMD later and, over the long run, possibly developing its own chips as Google has done. That is an expectation, not a reported plan. Nvidia remains the leading general-purpose AI accelerator in performance and software ecosystem, so for Anthropic it is hard to treat as optional. A lower guarantee does not have to kill the transaction. It is more likely to show up in how the debt is structured and priced. Goldman's willingness to lend from its own balance sheet suggests banks are already working on how to put that structure together.</p>
+
+  <h2>What the gap between 25% and 85% reflects</h2>
+
+  <p>It is tempting to read the two percentages as a sign of which vendor is more eager to sell. We think the more important factor is how easily the collateral can be resold.</p>
+
+  <p>Broadcom's main AI chips are not off-the-shelf GPUs sold to the whole market. They are custom accelerators co-developed with a small number of very large customers, such as Google's TPUs used by Anthropic (TPU v7 Ironwood and TPU v8i), OpenAI's Jalapeño and Meta's MTIA, alongside Ethernet switching chips (<a href="https://aiconnect.enterprises/magazine/broadcom-q3-2026-earnings-custom-ai-accelerators-enterprise/" target="_blank" rel="noopener noreferrer">AI Enterprise Magazine</a>; <a href="https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html" target="_blank" rel="noopener noreferrer">Yahoo Finance</a>). A custom chip is designed for one kind of workload and one customer's software stack, and its design cannot be changed once it is made (<a href="https://io-fund.com/ai-stocks/ai-asic-google-amazon-openai-custom-chips" target="_blank" rel="noopener noreferrer">I/O Fund</a>). Outside that setting, there are few natural second-hand buyers, so resale in a default is difficult. Lenders therefore lean on the vendor's credit, which helps explain a backstop of about 85%.</p>
+
+  <p>Nvidia's general-purpose GPUs, by contrast, run a wide range of models and can be redeployed across many customers, which gives them a broader resale market. That liquidity lets Nvidia limit its support to 25%. Read this way, the difference between 25% and 85% is partly the market putting a price on the resale value of different AI chip architectures.</p>
+
+  <h2>From rental prices to asset value</h2>
+
+  <p>The larger point is that AI chips are becoming collateral for very large loans. When the vendor covers at most 25%, lenders carry the remaining exposure to depreciation and resale value themselves. An hourly rental-price index does not answer the questions they face:</p>
+
+  <ol>
+    <li>What is an in-service GPU worth after three to five years?</li>
+    <li>If a borrower defaults, what could the hardware realize in a forced sale?</li>
+    <li>When one borrower finances Nvidia GPUs, Broadcom-built custom chips and possibly AMD accelerators, how should the depreciation curves and loan-to-value ratios of these different assets be compared?</li>
+  </ol>
+
+  <p>This is the gap <a href="https://computenav.github.io/computenav/" target="_blank" rel="noopener noreferrer">ComputeNAV</a> is designed to study: an indicative, per-card net asset value of used data-center GPUs, built from market, income and cost approaches, with a published methodology. It is a high-school student research project, and its figures are indicative only. As more AI developers and cloud providers seek chip-backed financing in 2027, an independent and transparent benchmark for GPU asset value will matter more, not less.</p>
+
+  <p class="byline">ComputeNAV team · December 17, 2026 (PT). High-school student research project; indicative data; not investment advice.</p>
+</main>
+<footer>
+  <p>ComputeNAV is a high-school student research project for learning purposes. Indicative data only; not investment advice; no warranty of accuracy. © 2026 ComputeNAV project authors. All rights reserved.</p>
+</footer>
+</body>
+</html>
