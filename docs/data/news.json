@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-17T10:00:28-08:00",
+  "updated_at_pt": "2026-12-18T06:57:10-08:00",
   "items": [
+    {
+      "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+      "source": "The Register",
+      "date_pt": "2026-12-17",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457"
+    },
+    {
+      "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+      "source": "Reuters",
+      "date_pt": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5"
+    },
     {
       "title": "Sen. Gallego questions Commerce Sec. Howard Lutnick over Alice Huang, Nvidia H200 chip exports",
       "source": "CNBC",
@@ -19,12 +31,6 @@
       "source": "Tom's Hardware",
       "date_pt": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZXl6QmZ0UHozYWxTSmhNTlhObS1ZNVoxcDdsMzl1b0hfQV9SUmR1VVNKT3ZTMGdaWktIekNRd3RxNWkxdUM1aFUwRGU1WldnWElFdk9YYTVjbGNlNDJmVm9adUpSMThnM21TRk82azVuckI1RmwyVVU4a0pwd2tHZl9fY0JpT1p4dktIaEZ4TFZadGt1WWFXaFVpb0RXSjRiamtReFFyeGh3WmZwNVpmQ1EzdWJqcDZRRmtLRk9hYkxVNlgya01lOEtrdE16QXhBMmtjckdROGFUM1doV0h1Ty0wWXZMVk9zN3NVdDVPTm5mbE9aOTdVbWVhYXJPRHNjR190NUhoYkM3ZlFiaUwtN2JiSWpRQzFDQVQ2S1IyMmZFU3BsdDJyVkx3?oc=5"
-    },
-    {
-      "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
-      "source": "Reuters",
-      "date_pt": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5"
     },
     {
       "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency — Nvidia...",
@@ -57,22 +63,16 @@
       "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5"
     },
     {
-      "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell...",
-      "source": "The Motley Fool",
-      "date_pt": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQRm41RXJvNFdNTmtkQVFxXzRfNWZINmpuTFRlR1pWWWxxdFFKSl90azFMbDZhdGs4blNaOEE5anBOU3c1LU0yODlGMVVVZXVnYkRnQXowQndkNjJiV0NvQkxVd1hZNDZFTG1YWTd4dGRwaEdLRE54bkhLYlRxaUtXeFRCZllYY1FuR2NNaXROcmVfT3VURFNtMkpvZ0pQcXRGTnRWeUJBakVLWlowSXltbmIwQllQQmNvWGZmSFkxX3plY2hHb0dfTERzN3hzN3A3Mjd2eW45OWJYTUhiQ19pNmRjYVJQaHk3RTBseHk4cEVyN3hfY1k5SkhRMlh2VTFVZXpJX0RCV1MxaEJsVEZQN3lRa0cyRWJ1Yng4bHNER3hDVHR2MHhfZmtYcHZHY1VJQmFTb2tmeDFPU0ozOS14MnZjWm1QdE1jRXFwR3VWSWtDdmVBbnc?oc=5"
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "source": "TechCrunch",
+      "date_pt": "2026-12-10",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
     },
     {
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
       "source": "Reuters (via Investing.com)",
       "date_pt": "2026-12-04",
       "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493"
-    },
-    {
-      "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
-      "source": "CNBC",
-      "date_pt": "2026-12-03",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
     }
   ]
 }
