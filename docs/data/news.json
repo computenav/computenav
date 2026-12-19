@@ -1,13 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-18T09:49:15-08:00",
+  "updated_at_pt": "2026-12-19T06:56:30-08:00",
   "items": [
-    {
-      "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
-      "source": "The Register",
-      "date_pt": "2026-12-17",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457"
-    },
     {
       "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
       "source": "Reuters",
@@ -19,12 +13,6 @@
       "source": "CNBC",
       "date_pt": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV21VYUNfajdOUXpCVElIRXFqbnNpSEVXbXVfUzFRNndsckpvLXZ3TkdoX2VsQ0lMQkN0cVd4a21OSE54MGdmLS1ZanRfYWFPRG96cFFUakF4Vm1IWERPd1NwTGtfYkRnU05KVXdTbTM2Q3UtSEd6ZU55dEY3M0hHenl4eXMxMGFVNjhXVDJPZmhWVmxuRVFJczBDR1A2dzAzeUU1blFhdUFkTDRLMVE0a3RGb0xjN0JSWHY5SmN4MExIMHNDUGNrVnVFNDluckU?oc=5"
-    },
-    {
-      "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
-      "source": "The Register",
-      "date_pt": "2026-12-17",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786"
     },
     {
       "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs — Ingrasys workers accused of lifting hundreds of chips and selling them...",
@@ -39,12 +27,6 @@
       "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOQkdSYjFGcjRVdmtBNGVtNkN3eHI4b29YV1dKM25fVW8tTkR0Z2JuYzFxTnJjcmh1VDFKcUVWZ1FvQUQwZmlYUHpiaGpPU19mLW9wdkhuOGJSSFFyQl9xamxVcTFGVWczcGpYNGVOaG9YaHhfSVVxdVV0NkdxR2lKN1BaTFJsY3lRTUs4SXpXdFdaSUV2aGZQcFU1Z3dyVFREVzQ1TnBGcXExcWlSTHJmRHNaU0FDd3hlaUx2Z2xEaTlCakhUQk1tNGV1WlRUa1RyVTlFT2RwMjZZVGNSTmYtSThuVEttV0NEbUhpY1dWcEVUNTZuVmVpNXBNc2Vva2cxaTZEZTFSd3Fid2VraW1NRXV0aDhvNnlhbFhZTHlPN2NfeEdVQlV3SkdZU3AxZmtLWGdDUHBwdzhjejRkSHAtMW9nbXNwRUpOSHNFSXdqalNRZW9xNHFFZHV4NmJFa2sxT2YxTnlZaWVhM3dXdWV2eGNDZWNZVlVD?oc=5"
     },
     {
-      "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
-      "source": "The Register",
-      "date_pt": "2026-12-16",
-      "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845"
-    },
-    {
       "title": "Nvidia reportedly pauses AI chip shipments to China",
       "source": "TechCrunch",
       "date_pt": "2026-12-15",
@@ -57,6 +39,12 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc3hpaFo1ZmRZaFpmV2pvRzVsZHhmcmxIUkp5WWVTZFBRZEY1UXRHVmV1UzRMNmExRU54RWpSejktV3ljcmxIV3diYnJ1UEhEVVF1Y2UySnlEY2Vxd09SYUs5TmtLd1Y2NHV4LUYyUlM1RF84ZkVHTHRCQU0xX2k1Qk9sS3pSTmZmNGs3TFdydkFnd2Q2NkgxdnJNQXBqQ1l0UExrR2N4M0tGSUpzQU1rMlRobi1TMk5HbmEtZ21sVEhNeXIyZkhoZ0JzcDdvVUg0a0NGT0l2d0RhS2pRc3cxcUNNWHVLdWw3b3k3QmpR0gHzAUFVX3lxTE5uSURIRXBoVEl5R1FwZ1pDTFFBLVJuOUdVRmtYQlhDQ3Ztd1k5Slk2ZVN2cVhqc2dVZjV2SXZXV2kxR1FNa0FsbGR3YlE1U0NEelVVYWlxRXRGeHRXOTZKRC1Ja3hhcHJkYUZfa3lETGlMaF84WUlSdTVNWktIekZnTUFFNVNKb0N0VnQzaEFuaWJ5RExid3Bxd25BUTN3YUdhQkR5RkxIUUxESXQ5bERoMjNFOWMtY1A1V2tiQVNzQWdteHNnZ29HR0pKR1llWU9aenBrMGVKWkVVN2RUUG5EZFhOaExTS0Z6eHF5aGdSWldwVQ?oc=5"
     },
     {
+      "title": "NVIDIA’s China Exodus And U.S. Export Controls Extensively Reward Huawei, As Its Ascend 950 Is Projected To Bring $45 billion In AI Chip...",
+      "source": "Wccftech",
+      "date_pt": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQzBLNUdGb1lMY0lpV3hjUllKQmRPZGpqZHJjeVBqR19zTWRwMmNlTkhJdFVzTWtlWHZsanNKbWhsdGJ2NThuZnN2R0U4dHdjM1E1Szd0N2NydjJ4QjlKci1vdEhFby1yS0c2RmlPazZTQVczZ2xNLW5aemIzNDNGbTZLN2U5OWMzT1lZ0gGQAUFVX3lxTFBhNjE5NVJnVWM4V3hkR0dFTEREdmJDRE92OUhRbTNtNDRuOFdEMTI1ZGYtVmhOVlBVbDM4eldmS2RNS2VPMklnMFpCdGFhUS1XR1lLTVBMNkN2QjhlTWFTUi1uSkhwQ3IyQ29rY0YwVzI3cEgzVnlUWUw1ZGpKVUZnT0E1S2NTcGdUNDhTeXR6cA?oc=5"
+    },
+    {
       "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the...",
       "source": "Tom's Hardware",
       "date_pt": "2026-12-13",
@@ -67,6 +55,12 @@
       "source": "TechCrunch",
       "date_pt": "2026-12-10",
       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "source": "TechCrunch",
+      "date_pt": "2026-12-08",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
     },
     {
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
