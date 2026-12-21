@@ -196,6 +196,14 @@ class PublicationGuardExportTests(unittest.TestCase):
         L = json.loads((DATA / "latest.json").read_text())
         H = json.loads((DATA / "history.json").read_text())
         date = L["asof_date_pt"]
+        # Self-contained baseline: the stored same-day H100_SXM point must have
+        # 3 legs regardless of what the live latest.json happens to hold today.
+        baseline = {"market_n": 1, "income_n": 10, "cost_n": 1, "legs_present": 3,
+                    "nav_indicative_usd": 20298.57, "stale": False,
+                    "carried_forward": False, "dod_excluded": False}
+        L["models"]["H100_SXM"].update(baseline)
+        hp = next(p for p in H["series"]["H100_SXM"]["points"] if p["asof_date_pt"] == date)
+        hp.update(baseline)
         before = copy.deepcopy(H)
         # Stale incoming point must not replace the stored same-day point.
         stale = copy.deepcopy(L)
