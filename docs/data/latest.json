@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "asof_date_pt": "2026-12-19",
-  "computed_at_pt": "2026-12-19T06:56:30.597034-08:00",
-  "computed_at_utc": "2026-12-19T14:56:30.597034+00:00",
-  "run_id": "20261219T065525_PT",
+  "asof_date_pt": "2026-12-20",
+  "computed_at_pt": "2026-12-20T18:10:32.791075-08:00",
+  "computed_at_utc": "2026-12-21T02:10:32.791075+00:00",
+  "run_id": "20261220T181004_PT",
   "disclaimer": "High-school student research project. Indicative data only, no sold transactions yet; income/cost parameters are placeholders to be calibrated. Not an official index. Not investment advice.",
   "sold_count_today": 0,
-  "observation_count": 78,
+  "observation_count": 120,
   "official_observation_counts": {
-    "market": 2,
+    "market": 6,
     "income": 30,
-    "cost_new": 0
+    "cost_new": 5
   },
   "fx": {
     "source": "https://www.exchangerate-api.com (https://www.exchangerate-api.com/docs/free)",
-    "asof_utc": "Sat, 19 Dec 2026 00:02:31 +0000",
+    "asof_utc": "Mon, 21 Dec 2026 00:02:31 +0000",
     "note": "All published values are in USD. Non-USD source prices are converted to USD internally at this daily FX rate; the rates themselves are not published."
   },
   "assumptions": {
@@ -52,9 +52,9 @@
   },
   "composite": {
     "label": "Composite (equal-weight of the four NVIDIA models, to be calibrated)",
-    "nav_indicative_usd": 24711.97,
-    "nav_hidden": false,
-    "nav_hidden_reason": null,
+    "nav_indicative_usd": null,
+    "nav_hidden": true,
+    "nav_hidden_reason": "Hidden: the composite is the equal-weight mean of the model NAVs; publishing it would reveal a hidden model NAV and therefore a method value with n<3.",
     "n_models": 4,
     "members": [
       "H100_SXM",
@@ -78,17 +78,17 @@
     "H100_SXM": {
       "model_key": "H100_SXM",
       "label": "H100 SXM",
-      "nav_indicative_usd": 42335.13,
+      "nav_indicative_usd": 20280.81,
       "market_usd": null,
       "income_usd": 42335.13,
       "cost_usd": null,
-      "market_n": 0,
+      "market_n": 1,
       "income_n": 10,
-      "cost_n": 0,
-      "legs_used": 1,
+      "cost_n": 1,
+      "legs_used": 3,
       "rental_median_usd_per_hour": 4.0656,
       "new_card_usd": null,
-      "quality_flag": "no_official_listings;sold_n=0;no_new_card_anchor;income_assumptions=to-be-calibrated;cost_age_fraction=to-be-calibrated",
+      "quality_flag": "sold_n=0;income_assumptions=to-be-calibrated;cost_age_fraction=to-be-calibrated",
       "in_composite": true,
       "separate_subindex": false,
       "carried_forward": false,
@@ -96,11 +96,11 @@
       "dod_excluded": false,
       "carry_reason": null,
       "carried_from_asof": null,
-      "legs_present": 1,
+      "legs_present": 3,
       "insufficient_sample": {
-        "market": false,
+        "market": true,
         "income": false,
-        "cost": false
+        "cost": true
       },
       "nav_hidden": false,
       "nav_hidden_reason": null
@@ -108,17 +108,17 @@
     "H100_PCIe": {
       "model_key": "H100_PCIe",
       "label": "H100 PCIe",
-      "nav_indicative_usd": null,
+      "nav_indicative_usd": 17369.97,
       "market_usd": null,
       "income_usd": 28115.12,
       "cost_usd": null,
-      "market_n": 1,
+      "market_n": 2,
       "income_n": 3,
-      "cost_n": 0,
-      "legs_used": 2,
+      "cost_n": 1,
+      "legs_used": 3,
       "rental_median_usd_per_hour": 2.7,
       "new_card_usd": null,
-      "quality_flag": "sold_n=0;no_new_card_anchor;income_assumptions=to-be-calibrated;cost_age_fraction=to-be-calibrated",
+      "quality_flag": "sold_n=0;income_assumptions=to-be-calibrated;cost_age_fraction=to-be-calibrated",
       "in_composite": true,
       "separate_subindex": false,
       "carried_forward": false,
@@ -126,29 +126,29 @@
       "dod_excluded": false,
       "carry_reason": null,
       "carried_from_asof": null,
-      "legs_present": 2,
+      "legs_present": 3,
       "insufficient_sample": {
         "market": true,
         "income": false,
-        "cost": false
+        "cost": true
       },
-      "nav_hidden": true,
-      "nav_hidden_reason": "Hidden: together with other published values it would reveal a method value with n<3. The formula is unchanged; the NAV is still computed upstream from all methods."
+      "nav_hidden": false,
+      "nav_hidden_reason": null
     },
     "A100_80GB": {
       "model_key": "A100_80GB",
       "label": "A100 80GB",
       "nav_indicative_usd": null,
-      "market_usd": null,
+      "market_usd": 7084.82,
       "income_usd": 15098.86,
       "cost_usd": null,
-      "market_n": 1,
+      "market_n": 3,
       "income_n": 9,
-      "cost_n": 0,
-      "legs_used": 2,
+      "cost_n": 2,
+      "legs_used": 3,
       "rental_median_usd_per_hour": 1.45,
       "new_card_usd": null,
-      "quality_flag": "sold_n=0;no_new_card_anchor;income_assumptions=to-be-calibrated;cost_age_fraction=to-be-calibrated",
+      "quality_flag": "sold_n=0;income_assumptions=to-be-calibrated;cost_age_fraction=to-be-calibrated",
       "in_composite": true,
       "separate_subindex": false,
       "carried_forward": false,
@@ -156,11 +156,11 @@
       "dod_excluded": false,
       "carry_reason": null,
       "carried_from_asof": null,
-      "legs_present": 2,
+      "legs_present": 3,
       "insufficient_sample": {
-        "market": true,
+        "market": false,
         "income": false,
-        "cost": false
+        "cost": true
       },
       "nav_hidden": true,
       "nav_hidden_reason": "Hidden: together with other published values it would reveal a method value with n<3. The formula is unchanged; the NAV is still computed upstream from all methods."
@@ -198,17 +198,17 @@
     "MI300X": {
       "model_key": "MI300X",
       "label": "AMD Instinct MI300X (separate sub-index, not in composite)",
-      "nav_indicative_usd": 29052.29,
+      "nav_indicative_usd": null,
       "market_usd": null,
       "income_usd": 29052.29,
       "cost_usd": null,
       "market_n": 0,
       "income_n": 4,
-      "cost_n": 0,
-      "legs_used": 1,
+      "cost_n": 1,
+      "legs_used": 2,
       "rental_median_usd_per_hour": 2.79,
       "new_card_usd": null,
-      "quality_flag": "no_official_listings;sold_n=0;no_new_card_anchor;income_assumptions=to-be-calibrated;cost_age_fraction=to-be-calibrated",
+      "quality_flag": "no_official_listings;sold_n=0;income_assumptions=to-be-calibrated;cost_age_fraction=to-be-calibrated",
       "in_composite": false,
       "separate_subindex": true,
       "carried_forward": false,
@@ -216,21 +216,21 @@
       "dod_excluded": false,
       "carry_reason": null,
       "carried_from_asof": null,
-      "legs_present": 1,
+      "legs_present": 2,
       "insufficient_sample": {
         "market": false,
         "income": false,
-        "cost": false
+        "cost": true
       },
-      "nav_hidden": false,
-      "nav_hidden_reason": null,
+      "nav_hidden": true,
+      "nav_hidden_reason": "Hidden: together with other published values it would reveal a method value with n<3. The formula is unchanged; the NAV is still computed upstream from all methods.",
       "market_note": "Insufficient samples (no dealer listings or sold transactions today)",
       "income_note": "Parameters to be calibrated (placeholder assumptions)"
     },
     "SEA": {
       "model_key": "SEA",
       "label": "Southeast Asia GPU (Singapore, Malaysia, Indonesia, Vietnam) — separate sub-index, not in composite",
-      "nav_indicative_usd": 42774.01,
+      "nav_indicative_usd": 42773.27,
       "market_usd": null,
       "income_usd": null,
       "cost_usd": null,
@@ -451,13 +451,13 @@
     },
     {
       "source_id": "geniushpc",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "http_status": 522,
-      "observation_count": 0,
+      "http_status": 200,
+      "observation_count": 12,
       "role": "collected",
       "observation_only": false,
-      "error": "HTTPError 522 <none>"
+      "error": null
     },
     {
       "source_id": "creative_h100",
@@ -671,13 +671,13 @@
     },
     {
       "source_id": "genius_instinct_catalog",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "http_status": 522,
-      "observation_count": 0,
+      "http_status": 200,
+      "observation_count": 30,
       "role": "collected",
       "observation_only": false,
-      "error": "HTTPError 522 <none>"
+      "error": null
     },
     {
       "source_id": "tensorwave",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-19T06:56:30-08:00",
+  "updated_at_pt": "2026-12-20T18:10:33-08:00",
   "items": [
     {
       "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
@@ -21,12 +21,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZXl6QmZ0UHozYWxTSmhNTlhObS1ZNVoxcDdsMzl1b0hfQV9SUmR1VVNKT3ZTMGdaWktIekNRd3RxNWkxdUM1aFUwRGU1WldnWElFdk9YYTVjbGNlNDJmVm9adUpSMThnM21TRk82azVuckI1RmwyVVU4a0pwd2tHZl9fY0JpT1p4dktIaEZ4TFZadGt1WWFXaFVpb0RXSjRiamtReFFyeGh3WmZwNVpmQ1EzdWJqcDZRRmtLRk9hYkxVNlgya01lOEtrdE16QXhBMmtjckdROGFUM1doV0h1Ty0wWXZMVk9zN3NVdDVPTm5mbE9aOTdVbWVhYXJPRHNjR190NUhoYkM3ZlFiaUwtN2JiSWpRQzFDQVQ2S1IyMmZFU3BsdDJyVkx3?oc=5"
     },
     {
-      "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency — Nvidia...",
-      "source": "Tom's Hardware",
-      "date_pt": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOQkdSYjFGcjRVdmtBNGVtNkN3eHI4b29YV1dKM25fVW8tTkR0Z2JuYzFxTnJjcmh1VDFKcUVWZ1FvQUQwZmlYUHpiaGpPU19mLW9wdkhuOGJSSFFyQl9xamxVcTFGVWczcGpYNGVOaG9YaHhfSVVxdVV0NkdxR2lKN1BaTFJsY3lRTUs4SXpXdFdaSUV2aGZQcFU1Z3dyVFREVzQ1TnBGcXExcWlSTHJmRHNaU0FDd3hlaUx2Z2xEaTlCakhUQk1tNGV1WlRUa1RyVTlFT2RwMjZZVGNSTmYtSThuVEttV0NEbUhpY1dWcEVUNTZuVmVpNXBNc2Vva2cxaTZEZTFSd3Fid2VraW1NRXV0aDhvNnlhbFhZTHlPN2NfeEdVQlV3SkdZU3AxZmtLWGdDUHBwdzhjejRkSHAtMW9nbXNwRUpOSHNFSXdqalNRZW9xNHFFZHV4NmJFa2sxT2YxTnlZaWVhM3dXdWV2eGNDZWNZVlVD?oc=5"
-    },
-    {
       "title": "Nvidia reportedly pauses AI chip shipments to China",
       "source": "TechCrunch",
       "date_pt": "2026-12-15",
@@ -45,12 +39,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQzBLNUdGb1lMY0lpV3hjUllKQmRPZGpqZHJjeVBqR19zTWRwMmNlTkhJdFVzTWtlWHZsanNKbWhsdGJ2NThuZnN2R0U4dHdjM1E1Szd0N2NydjJ4QjlKci1vdEhFby1yS0c2RmlPazZTQVczZ2xNLW5aemIzNDNGbTZLN2U5OWMzT1lZ0gGQAUFVX3lxTFBhNjE5NVJnVWM4V3hkR0dFTEREdmJDRE92OUhRbTNtNDRuOFdEMTI1ZGYtVmhOVlBVbDM4eldmS2RNS2VPMklnMFpCdGFhUS1XR1lLTVBMNkN2QjhlTWFTUi1uSkhwQ3IyQ29rY0YwVzI3cEgzVnlUWUw1ZGpKVUZnT0E1S2NTcGdUNDhTeXR6cA?oc=5"
     },
     {
-      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the...",
-      "source": "Tom's Hardware",
-      "date_pt": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5"
-    },
-    {
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "source": "TechCrunch",
       "date_pt": "2026-12-10",
@@ -61,12 +49,6 @@
       "source": "TechCrunch",
       "date_pt": "2026-12-08",
       "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
-    },
-    {
-      "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
-      "source": "Reuters (via Investing.com)",
-      "date_pt": "2026-12-04",
-      "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493"
     }
   ]
 }
