@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "asof_date_pt": "2026-12-22",
-  "computed_at_pt": "2026-12-22T11:33:47.701942-08:00",
-  "computed_at_utc": "2026-12-22T19:33:47.701942+00:00",
-  "run_id": "20261222T113316_PT",
+  "asof_date_pt": "2026-12-23",
+  "computed_at_pt": "2026-12-23T07:02:32.261887-08:00",
+  "computed_at_utc": "2026-12-23T15:02:32.261887+00:00",
+  "run_id": "20261223T070024_PT",
   "disclaimer": "High-school student research project. Indicative data only, no sold transactions yet; income/cost parameters are placeholders to be calibrated. Not an official index. Not investment advice.",
   "sold_count_today": 0,
-  "observation_count": 120,
+  "observation_count": 118,
   "official_observation_counts": {
     "market": 6,
     "income": 30,
@@ -14,7 +14,7 @@
   },
   "fx": {
     "source": "https://www.exchangerate-api.com (https://www.exchangerate-api.com/docs/free)",
-    "asof_utc": "Tue, 22 Dec 2026 00:02:31 +0000",
+    "asof_utc": "Wed, 23 Dec 2026 00:02:31 +0000",
     "note": "All published values are in USD. Non-USD source prices are converted to USD internally at this daily FX rate; the rates themselves are not published."
   },
   "assumptions": {
@@ -78,7 +78,7 @@
     "H100_SXM": {
       "model_key": "H100_SXM",
       "label": "H100 SXM",
-      "nav_indicative_usd": 20290.22,
+      "nav_indicative_usd": 20291.96,
       "market_usd": null,
       "income_usd": 42335.13,
       "cost_usd": null,
@@ -108,7 +108,7 @@
     "H100_PCIe": {
       "model_key": "H100_PCIe",
       "label": "H100 PCIe",
-      "nav_indicative_usd": 17376.24,
+      "nav_indicative_usd": 17380.44,
       "market_usd": null,
       "income_usd": 28115.12,
       "cost_usd": null,
@@ -139,7 +139,7 @@
       "model_key": "A100_80GB",
       "label": "A100 80GB",
       "nav_indicative_usd": null,
-      "market_usd": 7095.63,
+      "market_usd": 7097.63,
       "income_usd": 15098.86,
       "cost_usd": null,
       "market_n": 3,
@@ -230,7 +230,7 @@
     "SEA": {
       "model_key": "SEA",
       "label": "Southeast Asia GPU (Singapore, Malaysia, Indonesia, Vietnam) — separate sub-index, not in composite",
-      "nav_indicative_usd": 42766.63,
+      "nav_indicative_usd": null,
       "market_usd": null,
       "income_usd": null,
       "cost_usd": null,
@@ -264,17 +264,19 @@
       ],
       "sea_official_observation_counts": {
         "market": 0,
-        "income": 3,
+        "income": 4,
         "cost": 0
       },
       "sea_regions_with_official_quotes": [
         "VN",
-        "MY"
+        "MY",
+        "ID"
       ],
       "sea_source_ids": [
         "fpt_vn",
         "novagpu_my",
-        "teamcloud_my"
+        "teamcloud_my",
+        "biznet_neo"
       ],
       "sea_members": {
         "H100_SXM": {
@@ -373,28 +375,30 @@
           "model_key": "H200",
           "label": "H200",
           "regions": [
-            "MY"
+            "MY",
+            "ID"
           ],
           "sources": [
             "novagpu_my",
-            "teamcloud_my"
+            "teamcloud_my",
+            "biznet_neo"
           ],
           "market_usd": null,
-          "income_usd": null,
+          "income_usd": 51045.75,
           "cost_usd": null,
-          "nav_indicative_usd": null,
+          "nav_indicative_usd": 51045.75,
           "market_n": 0,
-          "income_n": 2,
+          "income_n": 3,
           "cost_n": 0,
-          "rental_median_usd_per_hour": null,
+          "rental_median_usd_per_hour": 4.9021,
           "new_card_usd": null,
           "insufficient_sample": {
             "market": false,
-            "income": true,
+            "income": false,
             "cost": false
           },
-          "nav_hidden": true,
-          "nav_hidden_reason": "Hidden: together with other published values it would reveal a method value with n<3. The formula is unchanged; the NAV is still computed upstream from all methods."
+          "nav_hidden": false,
+          "nav_hidden_reason": null
         }
       },
       "carried_forward": false,
@@ -408,8 +412,8 @@
         "income": false,
         "cost": false
       },
-      "nav_hidden": false,
-      "nav_hidden_reason": null,
+      "nav_hidden": true,
+      "nav_hidden_reason": "Hidden: the SEA basket is the equal-weight mean of the regional model NAVs; publishing it would reveal a hidden model NAV and therefore a method value with n<3.",
       "market_note": "Regional basket: market, income and cost are computed per model across Singapore, Malaysia, Indonesia and Vietnam, then equal-weighted. Member values with n<3 are not published.",
       "income_note": "Parameters to be calibrated (placeholder assumptions)"
     }
@@ -441,13 +445,13 @@
     },
     {
       "source_id": "anchorgpu",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "http_status": 200,
-      "observation_count": 3,
+      "http_status": null,
+      "observation_count": 0,
       "role": "cross_check_only",
       "observation_only": false,
-      "error": null
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "source_id": "geniushpc",
@@ -824,7 +828,7 @@
       "ok": true,
       "skipped": false,
       "http_status": 200,
-      "observation_count": 0,
+      "observation_count": 1,
       "role": "collected",
       "observation_only": false,
       "error": null

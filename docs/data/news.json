@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-22T11:33:48-08:00",
+  "updated_at_pt": "2026-12-23T07:02:32-08:00",
   "items": [
+    {
+      "title": "Carnegie Mellon’s FlashCUA Turns Qwen4-35B Into A Real-Time Computer-Use Agent On A Single NVIDIA B300, Up To 2x Faster Than OpenAI’s...",
+      "source": "Wccftech",
+      "date_pt": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWWxzMTU0UVZiUEFFMmtHQ2NxaWYyNDJtN1BPSElySEdISXBrZi12UnpnaDI2MldKbzB1WGZnN3lkZURIVkNSZjZXVkdIRWlyR3BxaGFDdXhMMWtFc3pvRXRib3JRQkhrWThzbFY4XzVZcUpFMnhnc2ZESy1EaHEzMFBSS3ZoUXZsZ1h5bHNyOFdGUdIBlwFBVV95cUxQcllZc21xSkVEUzlUQmZaWWNiVVpwenZpaW9ZVXJhUWkydGlNb0RxcFJDR1MxX2l4dWdjTUZPVHRuUzZsTzVxdmhGQkJ4bEhSSVZCbDQySi1zaWVRWXFoUEhjVWRjNmoxNXJETk4tbDBzUWRIQ3hNaVVabjJyeFV5M0hTUERGNkVMT1lqbFo2TnpyRHMtVHFB?oc=5"
+    },
+    {
+      "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU...",
+      "source": "Tom's Hardware",
+      "date_pt": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNeGdGOFhhZlk0dVFmYS1xcGlrU0prbWg5Nm13b0lpRkdVd2lPenUyaTd0OWVYN2hzMUFZeGZrSklzVmcxWW1HVkVGSWxpaTEwODd5aERYWnZzWllEQ2pPcWpvY256VEp4QkJDZlk0ZjgydDBxMHNNWDNGdkNiYmowajUxQlN5OGc5V2xINVdicGRsdTlrUnROc3hoTkxad09ubXVUOU9kU2xKYjVOWFVZQjhTbWlDLWgta0xYbHFaTXc3d2ZLRVZLUXh3YVBxZUlKdmstQVlkUnI4OTJZWENGQWJQOFdOamV5M3k0Mm9TeDgtc3lfelZrM25SQ2w5ZmJVckFFSFNNSDQ2czZ1dHNZdWR3ekV1d0hvR19KTU9meDNyLXRJendoYnkyOU9FcTV3bHY3YWlOMW1PSnRsaTdJd0ZocW04UmdyUk9WemdaUkc3YUtSU3F3Q1NWSS1QVUhyYXFxQS01NWxZYVppamZTVjZpY0gzSTg5dm1fbg?oc=5"
+    },
     {
       "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants — Alibaba, ByteDance, and Tencent...",
       "source": "Tom's Hardware",
@@ -21,22 +33,10 @@
       "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQdFp0TlpBVlVsM2N1MzltWEdSaW5EbC1ZazE1MWhCeVBsQkMxWGdUMGJzNXJ1WXFJS1BHcUJmaVJaMmQtekd0dmgxdFZKWWZybGZTbDg2V2dDdlB6UHFDZjFmMFR4QjEycUJfYm5RZ2lQVng0dXBpNUl3ZVE0aTFGMlVBSnBWbzJaVTh1OWVPSEk2anZlSVlfd0ZmY3VydHZ4UHRQT0JtVzk0QnJiSTNxMzdtOUl6YnVobkh5dW1Va2RYY1dSamFkTjBOcnExME5OVVE1cHNhZTBSOXJYdVk1UmhSRVNtVmhId1VoX2VNTVRYbk9IS3YzbW5leXVEdjhramxVRVNLc04wcWliREFaVHhfUHRzWkpHeUg4c0dDaGh5WEp5M0ZkbUVXWXJJXzlKdlViYllpa3h4bFBhUlpzakswX2QzVnpSVThYOHBNNDE?oc=5"
     },
     {
-      "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
-      "source": "The Register",
-      "date_pt": "2026-12-17",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457"
-    },
-    {
       "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
       "source": "Reuters",
       "date_pt": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5"
-    },
-    {
-      "title": "Sen. Gallego questions Commerce Sec. Howard Lutnick over Alice Huang, Nvidia H200 chip exports",
-      "source": "CNBC",
-      "date_pt": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV21VYUNfajdOUXpCVElIRXFqbnNpSEVXbXVfUzFRNndsckpvLXZ3TkdoX2VsQ0lMQkN0cVd4a21OSE54MGdmLS1ZanRfYWFPRG96cFFUakF4Vm1IWERPd1NwTGtfYkRnU05KVXdTbTM2Q3UtSEd6ZU55dEY3M0hHenl4eXMxMGFVNjhXVDJPZmhWVmxuRVFJczBDR1A2dzAzeUU1blFhdUFkTDRLMVE0a3RGb0xjN0JSWHY5SmN4MExIMHNDUGNrVnVFNDluckU?oc=5"
     },
     {
       "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs — Ingrasys workers accused of lifting hundreds of chips and selling them...",
