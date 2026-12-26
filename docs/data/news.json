@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-25T10:56:02-08:00",
+  "updated_at_pt": "2026-12-26T06:52:55-08:00",
   "items": [
+    {
+      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "source": "Reuters",
+      "date_pt": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5"
+    },
+    {
+      "title": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip...",
+      "source": "Yahoo Finance",
+      "date_pt": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQks3bXJHeVNsdkkyS3ZzaXpVaThDejd2V0lTT2tTY3lCeVhMM3p1MjRsSXI2WGFNTXBRTEgtSm8xTTBrSkU4aHR6WmdaQ0RWd2tBSWFCdWZMSWNXSGc2XzdYVkU1ZldramtuMi1zM3ZKSkNCRzJSQkNlWFZyYzNxaTRhMXI4Tm1pX1Y0YTl5b2dITjFFdlJhMVZHU3Y?oc=5"
+    },
     {
       "title": "Robinhood Ventures backs AI GPU cloud startup Cumulus Labs",
       "source": "Dealroom",
@@ -13,12 +25,6 @@
       "source": "Yahoo Finance",
       "date_pt": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN3VlclgteFF1RE9jWjBBRkMyc0ZwUzlsZHlPRnpsLUMwY1laSTVtdWNDZDdQVkdxcFhyaTVOcW5LVVlKOEQwc1VPQlV5UkdFdHRaYXM3d1V5VE1rengwUmJNekV6RjZwMk0wVW5PMkFUajNOUjdKa2ZHQnM3UXkwOHliRk9XUW1qMXNzdlNNRVZsV3NBRWdKVy1ldEpGUQ?oc=5"
-    },
-    {
-      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-      "source": "Reuters",
-      "date_pt": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5"
     },
     {
       "title": "Carnegie Mellon’s FlashCUA Turns Qwen4-35B Into A Real-Time Computer-Use Agent On A Single NVIDIA B300, Up To 2x Faster Than OpenAI’s...",
@@ -61,12 +67,6 @@
       "source": "TechCrunch",
       "date_pt": "2026-12-15",
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
-    },
-    {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "source": "TechCrunch",
-      "date_pt": "2026-12-10",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
     }
   ]
 }
