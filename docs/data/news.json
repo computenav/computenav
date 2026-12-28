@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-27T10:13:39-08:00",
+  "updated_at_pt": "2026-12-28T07:03:39-08:00",
   "items": [
     {
       "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
@@ -13,6 +13,12 @@
       "source": "Yahoo Finance",
       "date_pt": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQks3bXJHeVNsdkkyS3ZzaXpVaThDejd2V0lTT2tTY3lCeVhMM3p1MjRsSXI2WGFNTXBRTEgtSm8xTTBrSkU4aHR6WmdaQ0RWd2tBSWFCdWZMSWNXSGc2XzdYVkU1ZldramtuMi1zM3ZKSkNCRzJSQkNlWFZyYzNxaTRhMXI4Tm1pX1Y0YTl5b2dITjFFdlJhMVZHU3Y?oc=5"
+    },
+    {
+      "title": "Trump Calls NVIDIA’s Blackwell “Obsolete in 15 Minutes” As His Lower-Tier Chip Pitch Collides With Maxed-Out Wafers, Silicon DRM, and...",
+      "source": "Wccftech",
+      "date_pt": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYldlOElqRWpLb3JRaEF6U3cyQzRJODEyYWU3ZG9ZYlpGeHUzWTVQRk9CUllLNXNnN1dVdnZfUFJ6dS03SklrVWJmR2FDSGVxc2czRmdOVTVPek1SclZRQ1laclR5Q3A3dHV6dlR5SkVPSG50Y0VrWG9lNllJQ19scy1GRUp5N2txd0ttWE03VjJCejlXbmfSAZsBQVVfeXFMTVA5UmRVc1ZnYVRxU3AtM1lfTno4ZE5CR2o1RHBLUzdPc25WdWJ2eXc0clQ1UWc5a0ZhQlpjdkNlNk5pdmlIQm5JMDl5TzlqSV9kVnpydDdmS3JOeEt6U1Q1VjF3SlZPTXR5RDZEWWhFOXE0eDU1cHR4eGs5VFpjS2kxWGFuMEtxblBTN3BkQW04bTVEa1VQYjBoZEU?oc=5"
     },
     {
       "title": "Robinhood Ventures backs AI GPU cloud startup Cumulus Labs",
@@ -55,12 +61,6 @@
       "source": "Wccftech",
       "date_pt": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJakRWdkhuRWdEdkJ2WUliaHFwU1pEMGFfOEwtSFdPY0U1NXZhb3prQ3ptaHpqTXVMaVlWTWpVWGcteHVMWW4zVU1NTi1oVV9yYklhSzlwX0hKSmFXZHVhSklWRDVkVi010gFuQVVfeXFMT25zNS1Tdnp6U1I4S2JEclZCS0tSVUd1NndITHNDNVhBMmtqNDB1TDVIZ3cxMURZd210QS14SmxNM1drUzYwR1dGa3BFQlotbmFTRDEyTlJXd1A0VkVqLXlQVVF1S09fOTljYmM2TlE?oc=5"
-    },
-    {
-      "title": "U.S. Senate passes overnight chip export control package targeting China — five-act measure aims to block Nvidia Blackwell GPUs, restrict...",
-      "source": "Tom's Hardware",
-      "date_pt": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQdFp0TlpBVlVsM2N1MzltWEdSaW5EbC1ZazE1MWhCeVBsQkMxWGdUMGJzNXJ1WXFJS1BHcUJmaVJaMmQtekd0dmgxdFZKWWZybGZTbDg2V2dDdlB6UHFDZjFmMFR4QjEycUJfYm5RZ2lQVng0dXBpNUl3ZVE0aTFGMlVBSnBWbzJaVTh1OWVPSEk2anZlSVlfd0ZmY3VydHZ4UHRQT0JtVzk0QnJiSTNxMzdtOUl6YnVobkh5dW1Va2RYY1dSamFkTjBOcnExME5OVVE1cHNhZTBSOXJYdVk1UmhSRVNtVmhId1VoX2VNTVRYbk9IS3YzbW5leXVEdjhramxVRVNLc04wcWliREFaVHhfUHRzWkpHeUg4c0dDaGh5WEp5M0ZkbUVXWXJJXzlKdlViYllpa3h4bFBhUlpzakswX2QzVnpSVThYOHBNNDE?oc=5"
     },
     {
       "title": "Nvidia reportedly pauses AI chip shipments to China",
