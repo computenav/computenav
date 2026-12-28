@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "asof_date_pt": "2026-12-28",
-  "computed_at_pt": "2026-12-28T07:03:38.631352-08:00",
-  "computed_at_utc": "2026-12-28T15:03:38.631352+00:00",
-  "run_id": "20261228T070136_PT",
+  "computed_at_pt": "2026-12-28T14:53:03.472689-08:00",
+  "computed_at_utc": "2026-12-28T22:53:03.472689+00:00",
+  "run_id": "20261228T145226_PT",
   "disclaimer": "High-school student research project. Indicative data only, no sold transactions yet; income/cost parameters are placeholders to be calibrated. Not an official index. Not investment advice.",
   "sold_count_today": 0,
-  "observation_count": 119,
+  "observation_count": 122,
   "official_observation_counts": {
     "market": 6,
     "income": 30,
@@ -445,13 +445,13 @@
     },
     {
       "source_id": "anchorgpu",
-      "ok": false,
+      "ok": true,
       "skipped": false,
-      "http_status": null,
-      "observation_count": 0,
+      "http_status": 200,
+      "observation_count": 3,
       "role": "cross_check_only",
       "observation_only": false,
-      "error": "TimeoutError: The read operation timed out"
+      "error": null
     },
     {
       "source_id": "geniushpc",
@@ -745,13 +745,13 @@
     },
     {
       "source_id": "elipic_mi300x",
-      "ok": true,
+      "ok": false,
       "skipped": false,
-      "http_status": 200,
+      "http_status": 509,
       "observation_count": 0,
       "role": "collected",
       "observation_only": false,
-      "error": null
+      "error": "HTTPError 509 Bandwidth Limit Exceeded"
     },
     {
       "source_id": "vultr_pricing",
