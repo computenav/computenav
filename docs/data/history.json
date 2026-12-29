@@ -949,7 +949,7 @@
         },
         {
           "asof_date_pt": "2026-12-29",
-          "computed_at_pt": "2026-12-29T06:58:12.374578-08:00",
+          "computed_at_pt": "2026-12-29T12:18:31.784506-08:00",
           "nav_indicative_usd": 20278.31,
           "market_usd": null,
           "income_usd": 42335.13,
@@ -1920,7 +1920,7 @@
         },
         {
           "asof_date_pt": "2026-12-29",
-          "computed_at_pt": "2026-12-29T06:58:12.374578-08:00",
+          "computed_at_pt": "2026-12-29T12:18:31.784506-08:00",
           "nav_indicative_usd": 17365.92,
           "market_usd": null,
           "income_usd": 28115.12,
@@ -2891,7 +2891,7 @@
         },
         {
           "asof_date_pt": "2026-12-29",
-          "computed_at_pt": "2026-12-29T06:58:12.374578-08:00",
+          "computed_at_pt": "2026-12-29T12:18:31.784506-08:00",
           "nav_indicative_usd": null,
           "market_usd": 7081.95,
           "income_usd": 15098.86,
@@ -3862,7 +3862,7 @@
         },
         {
           "asof_date_pt": "2026-12-29",
-          "computed_at_pt": "2026-12-29T06:58:12.374578-08:00",
+          "computed_at_pt": "2026-12-29T12:18:31.784506-08:00",
           "nav_indicative_usd": 20721.89,
           "market_usd": null,
           "income_usd": 20721.89,
@@ -4382,7 +4382,7 @@
         },
         {
           "asof_date_pt": "2026-12-29",
-          "computed_at_pt": "2026-12-29T06:58:12.374578-08:00",
+          "computed_at_pt": "2026-12-29T12:18:31.784506-08:00",
           "nav_indicative_usd": null,
           "nav_hidden": true,
           "carried_forward": false,
@@ -5135,7 +5135,7 @@
         },
         {
           "asof_date_pt": "2026-12-29",
-          "computed_at_pt": "2026-12-29T06:58:12.374578-08:00",
+          "computed_at_pt": "2026-12-29T12:18:31.784506-08:00",
           "nav_indicative_usd": null,
           "market_usd": null,
           "income_usd": 29052.29,
@@ -10009,7 +10009,7 @@
         },
         {
           "asof_date_pt": "2026-12-29",
-          "computed_at_pt": "2026-12-29T06:58:12.374578-08:00",
+          "computed_at_pt": "2026-12-29T12:18:31.784506-08:00",
           "nav_indicative_usd": null,
           "market_usd": null,
           "income_usd": null,
@@ -10211,5 +10211,5 @@
     "2026-12-28",
     "2026-12-29"
   ],
-  "generated_at_pt": "2026-12-29T06:58:12.374578-08:00"
+  "generated_at_pt": "2026-12-29T12:18:31.784506-08:00"
 }
