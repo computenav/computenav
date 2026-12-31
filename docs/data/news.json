@@ -1,48 +1,78 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-30T11:50:26-08:00",
+  "updated_at_pt": "2026-12-31T06:55:47-08:00",
   "items": [
     {
-      "title": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
-      "source": "Yahoo Finance",
-      "date_pt": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXJtRlhpc3MtVEpfOVVURnlRRXFXRWNPWXVlTzZfTmIzUjhnRk1oSjBON0VYdE9GaXVFZVNVMXBiTm0zV25mYnNoa0VqcWdiZ3Q5Q2xkeGRQTS03Sy13MkRoQkpfMHlMckpSUm5hQlQ4WGFZTE1yM0hESkZZVXdud0pYWk04dGhDVllVMm1QOHEzZm44eElsRQ?oc=5"
+      "title": "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet - TIKR.com",
+      "source": "TIKR",
+      "date_pt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNkx2T01yLTNBQlkxLVVPcXFOZWstRG1zY2dBajVZbnRHdjZEX1MxcE5LMHcwa0swX3JhU29sMC16SnUzd1l3Z016NlZJYnp4TXdEbnU1WUFaVlFhRlh0RXh3WC04MFBhc1pGVjNIMllIVkFOQjN2ai1Da0NxQkIySURXRUE0Vl9zTUQ1dlFSblVZTEtpZm1hU1BrRGNsYjNOeWhacldUbXo2UE8wQjBhbWp4N1hwSHpMU3FQU2xzTDdnb3N2bVBtYVdTRDJrTTRIazZNUXlFTklQUQ?oc=5"
     },
     {
-      "title": "Moore Threads’ 256-GPU MTT C256 Super-Node, Built on the New MTT S6000, Posts 6% Higher Training Performance Than NVIDIA’s Blackwell NVL72...",
-      "source": "Wccftech",
-      "date_pt": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmV0MGdLU0hXMWZrcWFHR3FMTnhRNmNnaHJkWnE1TjJ5YWJhTlRldm03V1B0MGFLQVBpN19xYnpkMHJoMHc1WlN4ZW5fbElNUXhnLUVVOG9lT1dscG1kdU84YUtSVXBfeWk2TW1ObmJXUGViQU5qUWNJYkctQ3N5MU81WDlXMDhONzMwSDNyOWZQcTNzYU1xSHdid1V2QkVLeF9lMVc3b9IBrAFBVV95cUxPY0F0aXNOOEYxLVAxUUU5bHR3aVNXM2lJMmllVTh5OFJydjRnOGhicHFNbzRCMjk0cVo2ZXZ6Wk9nVVc3TldldGU3OGN1QTB1VFdvR0N5TXB2R2JCUlJaNWtKeUhUNDBfSUd3Mkk3R1FITnVmR1BRc25HeWhlaXQ5b3F0R2IteHRVSDlDZUpUOUlDU29UZFpZVFl0aTFQQXc2dS1TNlROcXRpSV9l?oc=5"
+      "title": "Hyperscale Data Installs Nvidia B300 Servers at Michigan Data Center",
+      "source": "marketscreener",
+      "date_pt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd3FpaTlFT29vbFYzN3k3R3Q2S2JqcGhId0lHVTl0Q1lnYjQ4b09jaUl4S2d3eDU5WDV0ampBSjBwNlpvTXVJYS1Qd3dhM1ZUVmJmZWM2c0c2ZzlVSjd6T1pSeUstQmZIVERGWDluanBaYnhZM016OWJCNjU1VFczVmFoNU04YnhMb2czcXI4ZnJHRnJ2RjVMSThWMEpPQnZfNnhBa2hjS0NHdlZ2WnNvaWFBd2tkeDZDbVZIbVV3?oc=5"
     },
     {
-      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-      "source": "Reuters",
-      "date_pt": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5"
+      "title": "Hyperscale Data unit gets Nvidia B300 server install at Michigan site",
+      "source": "StreetInsider",
+      "date_pt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeDl1VTJYVFZ4dFN5NldWeVFvazd2d0tTd25kSktxQXZacktpTnc1X0xEU1VTN2l5cURkVXNvTERhMmZXSWtOdHM4SC1TOVJGek0tZ0s0UTFZZGhjVHFfVDVrNS1JZVBtUHVQS1FvNVk5aVpHVnZ5d05udGN0YmxNX0xMNDFzZEhBcnRHZzdCVWFRMHJFV0YxQzZuTUdnZ1IyVHVoZVVtX3gwa3VKeEN1d1NEaUYteVNzR3ZFTDdjQ1g0NnlCeVpB?oc=5"
     },
     {
-      "title": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip...",
-      "source": "Yahoo Finance",
-      "date_pt": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQks3bXJHeVNsdkkyS3ZzaXpVaThDejd2V0lTT2tTY3lCeVhMM3p1MjRsSXI2WGFNTXBRTEgtSm8xTTBrSkU4aHR6WmdaQ0RWd2tBSWFCdWZMSWNXSGc2XzdYVkU1ZldramtuMi1zM3ZKSkNCRzJSQkNlWFZyYzNxaTRhMXI4Tm1pX1Y0YTl5b2dITjFFdlJhMVZHU3Y?oc=5"
+      "title": "Rs 100 an hour for H100: Andhra Pradesh opens state-run AI compute to students and startups",
+      "source": "Indian Startup News",
+      "date_pt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObWlieTk1VGxHYzJocnpwaDNDNFcweDVRZjNDTnB0Wml3dXJDVTNXMTBoNnc0Qm1sTV9VaENRUXYydkVnVGY2SjF0T2w2SUhlOEdoU3ZJWDdaQ1VUSmtMRkRMMllIRE5BZkdOU2k1b1lJN3VpTFdoS2NwSGJxZElKQXk3aDh2b0VkVzZLYkZNcnNrT3djZHFUc1NpN1NXcDNqd3JsdnVEQjBYRVZ6RURFTmZESVVmM0FwRXFvYk5nUWRjS0NxQ1h3dWU0clFGTjTSAc8BQVVfeXFMTm1pYnk5NVRsR2MyaHJ6cGgzQzRXMHg1UWYzQ05wdFppd3VyQ1UzVzEwaDZ3NEJtbE1fVWhDUVF2MnZFZ1RmNkoxdE9sNklIZThHaFN2SVg3WkNVVEprTEZETDJZSEROQWZHTlNpNW9ZSTd1aUxXaEtjcEhicWRJSkF5N2g4dm9FZFc2S2JGTXJza093Y2RxVHNTaTdTV3AzandybHZ1REIwWEVWekVERU5mRElVZjNBcEVxb2JOZ1FkY0tDcUNYd3VlNHJRRk40?oc=5"
     },
     {
-      "title": "Trump Calls NVIDIA’s Blackwell “Obsolete in 15 Minutes” As His Lower-Tier Chip Pitch Collides With Maxed-Out Wafers, Silicon DRM, and...",
-      "source": "Wccftech",
-      "date_pt": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYldlOElqRWpLb3JRaEF6U3cyQzRJODEyYWU3ZG9ZYlpGeHUzWTVQRk9CUllLNXNnN1dVdnZfUFJ6dS03SklrVWJmR2FDSGVxc2czRmdOVTVPek1SclZRQ1laclR5Q3A3dHV6dlR5SkVPSG50Y0VrWG9lNllJQ19scy1GRUp5N2txd0ttWE03VjJCejlXbmfSAZsBQVVfeXFMTVA5UmRVc1ZnYVRxU3AtM1lfTno4ZE5CR2o1RHBLUzdPc25WdWJ2eXc0clQ1UWc5a0ZhQlpjdkNlNk5pdmlIQm5JMDl5TzlqSV9kVnpydDdmS3JOeEt6U1Q1VjF3SlZPTXR5RDZEWWhFOXE0eDU1cHR4eGs5VFpjS2kxWGFuMEtxblBTN3BkQW04bTVEa1VQYjBoZEU?oc=5"
+      "title": "Musk Says SpaceX Runs 1.2 Million Newer Nvidia Chips; Quarterly Results Give No Count",
+      "source": "Tech Times",
+      "date_pt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMjY2RXgxQnNRUjVqOHNsQkNKbnJJUzdtcjVEZnQtMEJ2b29raUFtWndVU3BHaFNqdG0xSlBrM0dSYWFMNFl6TlV5YS1QdmRnbjBrejNJOWtaVUlHYjk0ZWpqMkY5c0thQS1BR3BhVkZGRS0tdFJqbFl0YWRiZU1tdWRRaFoxRkhuOHF4UE5zUFNtMXVkenpxNzU2Zk1vUDFiRUVOZ3BGdkJKOGxtX0lKRTJQbklnU1NnTHFYTHBudldVSHFQdUY2andERXJ5RDB5T2gxRg?oc=5"
     },
     {
-      "title": "Robinhood Ventures backs AI GPU cloud startup Cumulus Labs",
-      "source": "Dealroom",
-      "date_pt": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVJUZHFGYm1WSEx1Q1VEN3VfTHBYQlM2TjNMX0RySUhJVDQ0NVplZGV3Y3A2SmV0WEhaSUN1UEdsUjJGSHpzZ0VpY3FBSEEzOVlhZUpJNUNFdzR5bExXam5xeTB2N1prQm9uVjRpQ201RldRV29EaTdqRExfWllaNlF4S1I0dVJDQ3lNQWdkSXgtMjNPZmp3?oc=5"
+      "title": "Musk Says More Than 1.2 Million Nvidia Blackwell Chips Now in Operation, With GB300 Accounting for the Million-Unit Share",
+      "source": "BigGo Finance",
+      "date_pt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Xd2oyTmxWUk1zaHBSTmJ0SkVuX09nS3lEUF8xTW45OWVIUTdlMmw4c2pIVktrbnlrV3l0b0F4SVZhbXJUU0pXLWFQZk9CRUY0M0Y1VVlBY09TejFaVkRjWGoyNVM3Mmc2QU9wcnU5TmN5dzVXeXc?oc=5"
     },
     {
-      "title": "‘Blackwell Will Be Obsolete In 15 Minutes, We Have Others Coming Along,’ Trump Says Amid Export Curbs Push — Beth Kindig Warns Of 2027...",
-      "source": "Yahoo Finance",
-      "date_pt": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN3VlclgteFF1RE9jWjBBRkMyc0ZwUzlsZHlPRnpsLUMwY1laSTVtdWNDZDdQVkdxcFhyaTVOcW5LVVlKOEQwc1VPQlV5UkdFdHRaYXM3d1V5VE1rengwUmJNekV6RjZwMk0wVW5PMkFUajNOUjdKa2ZHQnM3UXkwOHliRk9XUW1qMXNzdlNNRVZsV3NBRWdKVy1ldEpGUQ?oc=5"
+      "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips — increasingly common...",
+      "source": "Tom's Hardware",
+      "date_pt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOMzVUQ0pka0NhZFRVTWhNbXk1em0xX2NWZWdCUVlwXy02OGVlTy1vdmozNmlQSXgzSkNvMkZNN1cyV3NwZFVxaEI5dlBUSHVPVWhBV2hBYkttXzZydkc5XzI4ekZJTXZNbGdsMHRNcWhhZGFDTlhqei1RR2x4SVowTms1YlVjTk1TTnpmLVBOZkdmcHA2aWtRS3hnYUZnV2w0eXdfeEd2eVZrMEpFZmtPQUdrZGJTamtERjRQbXh4eC1hNlkyYXhJenFFdUdvRnFJNDVPMHdvUkRTbDdxUGR3ZE9RY2VJamlQTWJUMUtyQmp3M2NSbkZGNVhkTDNMOUtHbFBNY1FacklyLV85d214MkV2NlRpYWxweDlnTnZ5NEF3T2xzVFgwWHFMU0hNR1l5TEw1RUtZNk1KTkpUSlJkLVpKSVM4ajlSNmZSWmtEajZ0eGRZVUhkdzRraGVDQmhxaEppdUlpelk3Nm5la3lGRWxCWEpNTGppZ2UxaWdBSTRlVEREa0FtYnNDdEZQdkk5cUx5V3RTd0tCaW8?oc=5"
+    },
+    {
+      "title": "Musk: Colossus 2 has over 1.2M Nvidia Blackwell chips",
+      "source": "Breakingthenews.net",
+      "date_pt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONkhRUkVFM0hnWnF1ZnQzVVNnRzdZQ3IzUkZ6N19IbFJtRGstX0k1ektDU0ZEeWNLWndtbGZnVUJrLXZ1aGlTbzQtRDRTX09PNXQzYXU5YUs5bkhHRzJ0Vmo1OXZzOWhLaExYR2ZzcG9UWnV1T0lMdTViRHduRDZhR1BCZE1JU2h4dTVBeHhCUDJBdHZjUHFENFZEUXYtV0U?oc=5"
+    },
+    {
+      "title": "Nvidia Reorganizes Its AI Chip Testing Unit",
+      "source": "WinBuzzer",
+      "date_pt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN1llRDdqa1BJVTVMVUlwUDVVVjVPUjVhQnFoRHBfREgtejJiWlYwRlN3bkRjV0tacmFFWXZraXJ4UE1BbU9OcGh5Yk05eXdRTml3TFdlOUl6MjNoQWd4OUdxWHBSaEEyX0NCQ1NFRTBzLWt6ZHVOT2lZRmdNWmRDbEFZUkZWblE4OWpQNQ?oc=5"
+    },
+    {
+      "title": "Chinese Buyers Turn to South Korea for Restricted Nvidia GPUs",
+      "source": "Businesskorea",
+      "date_pt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15Sm5XY1MzZy1rbUM5bGUtMWdJa0tPM2NmXzRyUm9UQ0lRMnN3MXhPWXJtNTR6SVpRb0RUakkzcVlZeHEzMWF0QVA0Wlh5Y2t6NmNFbWpvaHZ0MU93U2VPZUIwYlNvVVhweUZ3LXBaNld1SEM3?oc=5"
+    },
+    {
+      "title": "FT: Smuggler 'Gate of the Era' Reinvests $400M of Diverted Nvidia B200 Profits Into Its Own AI Software and Data Center",
+      "source": "AI Weekly",
+      "date_pt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXl3eVhmckNwU1VLbExYUC1ndWphVmlMUzFZd2RLYUFlblIwSnp0V3JWcGdPLTFDekk5dWh1YlVPekRWTUxxY1dhZGdvUFloWm1ZcUhtZlBZNXAzclhHaTJ1SGJ0VFZGaE1TYWJ1NXphaTc1NENWOHJBbEtqeldkTklIWmNMeUdVQ1J3aHVNRl9CUjdVOU10NG1oeF9LbHJiX2w1bjh5bGhpQQ?oc=5"
+    },
+    {
+      "title": "Key facts: NVDA revenue jumps, forecasts growth; Blackwell China sales restricted; S&P cuts rating",
+      "source": "TradingView",
+      "date_pt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTF8xNUpOWnlyeDk5WlVRZ3JmYTY2b1VmaUY1MTU2SWpiczd0dXp3RFlsLTA0Z1dRWUVmeEZCb1J3ZVRwcF9Uc0R5eWJFeHBlSDF0UmFjUTZrQm5WV19EVWZWYnJlRktFU3A0ZHlaOUpLVWJpWjN2cUhjd3FvcGM5VkJDY1ZhTVBmbEpqNnFYblByem1PR2tvODlaWGREMnM5bXJiU0pvZkdUbmhTc1E4dGt0Y1FSZWhtSUluQzliQkxHRFhPenlLczF5TDI2U1NTRk1BSjMycjhHSktybXM4VkJqRzUzWFY4N3VPRA?oc=5"
     }
   ]
 }
