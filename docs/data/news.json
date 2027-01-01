@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2026-12-31T12:06:53-08:00",
+  "updated_at_pt": "2027-01-01T07:06:15-08:00",
   "items": [
+    {
+      "title": "AMD and NVIDIA GPUs now working with Apple M4 - VideoCardz.com",
+      "source": "VideoCardz",
+      "date_pt": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rNTF6SlViZUpCT3ZnRnhTLXVLQ1NYVUtyNkx0dUQ4aVZrYmlwZmRPZ01EdlN4d0luSTVZS0hNMDVFTVBXR1ZScGtOeWYzM0txaHFYSm5DcW4wUTRGTDU5MXYyb1NUOTZjd1V6OV9SNmtKR0ZIT1VBckJjeVFBQQ?oc=5"
+    },
+    {
+      "title": "Hyperscale Data's Michigan Site Adds NVIDIA B300 Servers as Shares Slip",
+      "source": "BigGo Finance",
+      "date_pt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MbVhOSTU0X2ZFdE56MVhlZk01R0FtUmt2Ui1YMTdsQ3Bhck5xeGxmbjJ4YUp5OVM1TEV5UjhWQ0pGMkU1Y3JyT09zR24zOS13d3YwX1VSay1zbHBPLTVsQjNqNHVkR0NmZEZKMERQSWZJbHZyZ1E?oc=5"
+    },
     {
       "title": "Whistleblower claims Supermicro CEO knew about bribe in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen...",
       "source": "Tom's Hardware",
@@ -19,12 +31,6 @@
       "source": "TIKR",
       "date_pt": "2026-12-31",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0JMUWI5a083MmVQVm9TRWlud05CTmxySVhoUHM4Mk0ySGVsNnNjU2IyQWQ2VnhLbU9Dc2o4SHAtY09Bc0dFNXpGQy1wRVRCRHpDSkJJRDlEdE1BV2hLTTdzeUJ2QlIxYWxOMTYtZWFQTGRvc2ROLWYydE5aZmwtOU9BZFhmY0V6YVF4NWVZbm9MekJycWU0RjhXbGhJdHhvSzFn?oc=5"
-    },
-    {
-      "title": "Hyperscale Data Installs Nvidia B300 Servers at Michigan Data Center",
-      "source": "marketscreener",
-      "date_pt": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd3FpaTlFT29vbFYzN3k3R3Q2S2JqcGhId0lHVTl0Q1lnYjQ4b09jaUl4S2d3eDU5WDV0ampBSjBwNlpvTXVJYS1Qd3dhM1ZUVmJmZWM2c0c2ZzlVSjd6T1pSeUstQmZIVERGWDluanBaYnhZM016OWJCNjU1VFczVmFoNU04YnhMb2czcXI4ZnJHRnJ2RjVMSThWMEpPQnZfNnhBa2hjS0NHdlZ2WnNvaWFBd2tkeDZDbVZIbVV3?oc=5"
     },
     {
       "title": "Musk Says SpaceX Runs 1.2 Million Newer Nvidia Chips; Quarterly Results Give No Count",
@@ -67,12 +73,6 @@
       "source": "Businesskorea",
       "date_pt": "2026-12-30",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15Sm5XY1MzZy1rbUM5bGUtMWdJa0tPM2NmXzRyUm9UQ0lRMnN3MXhPWXJtNTR6SVpRb0RUakkzcVlZeHEzMWF0QVA0Wlh5Y2t6NmNFbWpvaHZ0MU93U2VPZUIwYlNvVVhweUZ3LXBaNld1SEM3?oc=5"
-    },
-    {
-      "title": "FT: Smuggler 'Gate of the Era' Reinvests $400M of Diverted Nvidia B200 Profits Into Its Own AI Software and Data Center",
-      "source": "AI Weekly",
-      "date_pt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXl3eVhmckNwU1VLbExYUC1ndWphVmlMUzFZd2RLYUFlblIwSnp0V3JWcGdPLTFDekk5dWh1YlVPekRWTUxxY1dhZGdvUFloWm1ZcUhtZlBZNXAzclhHaTJ1SGJ0VFZGaE1TYWJ1NXphaTc1NENWOHJBbEtqeldkTklIWmNMeUdVQ1J3aHVNRl9CUjdVOU10NG1oeF9LbHJiX2w1bjh5bGhpQQ?oc=5"
     }
   ]
 }
