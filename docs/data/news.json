@@ -1,18 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at_pt": "2027-01-01T07:06:15-08:00",
+  "updated_at_pt": "2027-01-01T12:17:37-08:00",
   "items": [
     {
-      "title": "AMD and NVIDIA GPUs now working with Apple M4 - VideoCardz.com",
-      "source": "VideoCardz",
+      "title": "The rise of the alt AI accelerators",
+      "source": "The Register",
       "date_pt": "2027-01-01",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rNTF6SlViZUpCT3ZnRnhTLXVLQ1NYVUtyNkx0dUQ4aVZrYmlwZmRPZ01EdlN4d0luSTVZS0hNMDVFTVBXR1ZScGtOeWYzM0txaHFYSm5DcW4wUTRGTDU5MXYyb1NUOTZjd1V6OV9SNmtKR0ZIT1VBckJjeVFBQQ?oc=5"
-    },
-    {
-      "title": "Hyperscale Data's Michigan Site Adds NVIDIA B300 Servers as Shares Slip",
-      "source": "BigGo Finance",
-      "date_pt": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MbVhOSTU0X2ZFdE56MVhlZk01R0FtUmt2Ui1YMTdsQ3Bhck5xeGxmbjJ4YUp5OVM1TEV5UjhWQ0pGMkU1Y3JyT09zR24zOS13d3YwX1VSay1zbHBPLTVsQjNqNHVkR0NmZEZKMERQSWZJbHZyZ1E?oc=5"
+      "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280"
     },
     {
       "title": "Whistleblower claims Supermicro CEO knew about bribe in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen...",
@@ -21,58 +15,22 @@
       "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxObGNVY2Jic3NuMHFtbmVFQTRRTkl2ZTRMZF9sRl9tS1JCb3BPdHpxNkNRLWVhMWluZUE4ZnlNVExlVUFTSURlOVdOa3B3aEVoLXFqVFJIc3lHSEMxVEljWlN1RUNhbjdHX3o5enVRRTVob3dET05HZVJtNHNPZjVGMWRsOVI1VThhYUdfa01iWEhUVDJHLWNWdEtreUt0czduQVpDQ0M2VFdhNTc5Y1dOZEF2NWFkWDFBNW1JNkIyZGdkdHRoU3FGNEg0dzdZdHA4cFVFcnhUOG5LNGZxSXFXTWZpUGszQko0NzFSUEdsNGxyTHVHSDJ5Tk53cG9KekxqbHpmbDJZeUtTMHptbzVrdFRBdGRKcDU0YU1XODlvcld4UUlsd2JoTGFkR1ExSGcwUkJqVlIxeVNud1pnb1EwTmFrYkFpUHN0MFdfVzhJVTdLLVNUcTVnanQyWVhxQzZ2TFpDeEZpenhSQjdNMDJxWnQ1aVM2aHhKODZmRDB0SEJNNFNJZGRfM2JRd2JyQQ?oc=5"
     },
     {
-      "title": "Andhra Pradesh government has opened its AI computing facilities to students and startups through its AI Living Labs initiative and offered...",
-      "source": "Instagram",
-      "date_pt": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MaVdib2VaNXNYNXNlZ0x2anVDLTBRdm9ySEt6VFVpX2sxYTMzYXpVMHhYQ1JyR2w0STJRc2duTTUwVW91QmVRbGU4eWhFcFJzckE?oc=5"
-    },
-    {
-      "title": "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet - TIKR.com",
-      "source": "TIKR",
-      "date_pt": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0JMUWI5a083MmVQVm9TRWlud05CTmxySVhoUHM4Mk0ySGVsNnNjU2IyQWQ2VnhLbU9Dc2o4SHAtY09Bc0dFNXpGQy1wRVRCRHpDSkJJRDlEdE1BV2hLTTdzeUJ2QlIxYWxOMTYtZWFQTGRvc2ROLWYydE5aZmwtOU9BZFhmY0V6YVF4NWVZbm9MekJycWU0RjhXbGhJdHhvSzFn?oc=5"
-    },
-    {
-      "title": "Musk Says SpaceX Runs 1.2 Million Newer Nvidia Chips; Quarterly Results Give No Count",
-      "source": "Tech Times",
-      "date_pt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMjY2RXgxQnNRUjVqOHNsQkNKbnJJUzdtcjVEZnQtMEJ2b29raUFtWndVU3BHaFNqdG0xSlBrM0dSYWFMNFl6TlV5YS1QdmRnbjBrejNJOWtaVUlHYjk0ZWpqMkY5c0thQS1BR3BhVkZGRS0tdFJqbFl0YWRiZU1tdWRRaFoxRkhuOHF4UE5zUFNtMXVkenpxNzU2Zk1vUDFiRUVOZ3BGdkJKOGxtX0lKRTJQbklnU1NnTHFYTHBudldVSHFQdUY2andERXJ5RDB5T2gxRg?oc=5"
-    },
-    {
-      "title": "Musk Says More Than 1.2 Million Nvidia Blackwell Chips Now in Operation, With GB300 Accounting for the Million-Unit Share",
-      "source": "BigGo Finance",
-      "date_pt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Xd2oyTmxWUk1zaHBSTmJ0SkVuX09nS3lEUF8xTW45OWVIUTdlMmw4c2pIVktrbnlrV3l0b0F4SVZhbXJUU0pXLWFQZk9CRUY0M0Y1VVlBY09TejFaVkRjWGoyNVM3Mmc2QU9wcnU5TmN5dzVXeXc?oc=5"
-    },
-    {
-      "title": "Accused of Selling $400 Million in B200 Chips, Shanghai's Gate of the Era Pivots to AI Software and Data Centers",
-      "source": "BigGo Finance",
-      "date_pt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uTUF6dWFjOGw0Z0wzMDNnV0w5eExFRVQ4WU4tMFk2X3NPdzFRakZScVRZam05bEcyYUUzdW5aa2NfN21WQlJSbDNuMGJYbzB0NHg0SlNGZkh5NWhlVzRNT3RDbW02Q0JweHJlMGJJbndxYllWV2c?oc=5"
-    },
-    {
       "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips — increasingly common...",
       "source": "Tom's Hardware",
       "date_pt": "2026-12-30",
       "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOMzVUQ0pka0NhZFRVTWhNbXk1em0xX2NWZWdCUVlwXy02OGVlTy1vdmozNmlQSXgzSkNvMkZNN1cyV3NwZFVxaEI5dlBUSHVPVWhBV2hBYkttXzZydkc5XzI4ekZJTXZNbGdsMHRNcWhhZGFDTlhqei1RR2x4SVowTms1YlVjTk1TTnpmLVBOZkdmcHA2aWtRS3hnYUZnV2w0eXdfeEd2eVZrMEpFZmtPQUdrZGJTamtERjRQbXh4eC1hNlkyYXhJenFFdUdvRnFJNDVPMHdvUkRTbDdxUGR3ZE9RY2VJamlQTWJUMUtyQmp3M2NSbkZGNVhkTDNMOUtHbFBNY1FacklyLV85d214MkV2NlRpYWxweDlnTnZ5NEF3T2xzVFgwWHFMU0hNR1l5TEw1RUtZNk1KTkpUSlJkLVpKSVM4ajlSNmZSWmtEajZ0eGRZVUhkdzRraGVDQmhxaEppdUlpelk3Nm5la3lGRWxCWEpNTGppZ2UxaWdBSTRlVEREa0FtYnNDdEZQdkk5cUx5V3RTd0tCaW8?oc=5"
     },
     {
-      "title": "Musk: Colossus 2 has over 1.2M Nvidia Blackwell chips",
-      "source": "Breakingthenews.net",
-      "date_pt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONkhRUkVFM0hnWnF1ZnQzVVNnRzdZQ3IzUkZ6N19IbFJtRGstX0k1ektDU0ZEeWNLWndtbGZnVUJrLXZ1aGlTbzQtRDRTX09PNXQzYXU5YUs5bkhHRzJ0Vmo1OXZzOWhLaExYR2ZzcG9UWnV1T0lMdTViRHduRDZhR1BCZE1JU2h4dTVBeHhCUDJBdHZjUHFENFZEUXYtV0U?oc=5"
+      "title": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+      "source": "Yahoo Finance",
+      "date_pt": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXJtRlhpc3MtVEpfOVVURnlRRXFXRWNPWXVlTzZfTmIzUjhnRk1oSjBON0VYdE9GaXVFZVNVMXBiTm0zV25mYnNoa0VqcWdiZ3Q5Q2xkeGRQTS03Sy13MkRoQkpfMHlMckpSUm5hQlQ4WGFZTE1yM0hESkZZVXdud0pYWk04dGhDVllVMm1QOHEzZm44eElsRQ?oc=5"
     },
     {
-      "title": "Nvidia Reorganizes Its AI Chip Testing Unit",
-      "source": "WinBuzzer",
-      "date_pt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN1llRDdqa1BJVTVMVUlwUDVVVjVPUjVhQnFoRHBfREgtejJiWlYwRlN3bkRjV0tacmFFWXZraXJ4UE1BbU9OcGh5Yk05eXdRTml3TFdlOUl6MjNoQWd4OUdxWHBSaEEyX0NCQ1NFRTBzLWt6ZHVOT2lZRmdNWmRDbEFZUkZWblE4OWpQNQ?oc=5"
-    },
-    {
-      "title": "Chinese Buyers Turn to South Korea for Restricted Nvidia GPUs",
-      "source": "Businesskorea",
-      "date_pt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15Sm5XY1MzZy1rbUM5bGUtMWdJa0tPM2NmXzRyUm9UQ0lRMnN3MXhPWXJtNTR6SVpRb0RUakkzcVlZeHEzMWF0QVA0Wlh5Y2t6NmNFbWpvaHZ0MU93U2VPZUIwYlNvVVhweUZ3LXBaNld1SEM3?oc=5"
+      "title": "Moore Threads’ 256-GPU MTT C256 Super-Node, Built on the New MTT S6000, Posts 6% Higher Training Performance Than NVIDIA’s Blackwell NVL72...",
+      "source": "Wccftech",
+      "date_pt": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmV0MGdLU0hXMWZrcWFHR3FMTnhRNmNnaHJkWnE1TjJ5YWJhTlRldm03V1B0MGFLQVBpN19xYnpkMHJoMHc1WlN4ZW5fbElNUXhnLUVVOG9lT1dscG1kdU84YUtSVXBfeWk2TW1ObmJXUGViQU5qUWNJYkctQ3N5MU81WDlXMDhONzMwSDNyOWZQcTNzYU1xSHdid1V2QkVLeF9lMVc3b9IBrAFBVV95cUxPY0F0aXNOOEYxLVAxUUU5bHR3aVNXM2lJMmllVTh5OFJydjRnOGhicHFNbzRCMjk0cVo2ZXZ6Wk9nVVc3TldldGU3OGN1QTB1VFdvR0N5TXB2R2JCUlJaNWtKeUhUNDBfSUd3Mkk3R1FITnVmR1BRc25HeWhlaXQ5b3F0R2IteHRVSDlDZUpUOUlDU29UZFpZVFl0aTFQQXc2dS1TNlROcXRpSV9l?oc=5"
     }
   ]
 }
