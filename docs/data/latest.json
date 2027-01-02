@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "asof_date_pt": "2027-01-01",
-  "computed_at_pt": "2027-01-01T12:17:37.329265-08:00",
-  "computed_at_utc": "2027-01-01T20:17:37.329265+00:00",
-  "run_id": "20270101T121703_PT",
+  "asof_date_pt": "2027-01-02",
+  "computed_at_pt": "2027-01-02T07:00:05.798583-08:00",
+  "computed_at_utc": "2027-01-02T15:00:05.798583+00:00",
+  "run_id": "20270102T065934_PT",
   "disclaimer": "High-school student research project. Indicative data only, no sold transactions yet; income/cost parameters are placeholders to be calibrated. Not an official index. Not investment advice.",
   "sold_count_today": 0,
   "observation_count": 121,
@@ -14,7 +14,7 @@
   },
   "fx": {
     "source": "https://www.exchangerate-api.com (https://www.exchangerate-api.com/docs/free)",
-    "asof_utc": "Fri, 01 Jan 2027 00:02:31 +0000",
+    "asof_utc": "Sat, 02 Jan 2027 00:02:31 +0000",
     "note": "All published values are in USD. Non-USD source prices are converted to USD internally at this daily FX rate; the rates themselves are not published."
   },
   "assumptions": {
@@ -78,7 +78,7 @@
     "H100_SXM": {
       "model_key": "H100_SXM",
       "label": "H100 SXM",
-      "nav_indicative_usd": 20216.71,
+      "nav_indicative_usd": 20210.51,
       "market_usd": null,
       "income_usd": 42335.13,
       "cost_usd": null,
@@ -108,7 +108,7 @@
     "H100_PCIe": {
       "model_key": "H100_PCIe",
       "label": "H100 PCIe",
-      "nav_indicative_usd": 17298.73,
+      "nav_indicative_usd": 17292.63,
       "market_usd": null,
       "income_usd": 28115.12,
       "cost_usd": null,
@@ -139,7 +139,7 @@
       "model_key": "A100_80GB",
       "label": "A100 80GB",
       "nav_indicative_usd": null,
-      "market_usd": 7011.21,
+      "market_usd": 7004.1,
       "income_usd": 15098.86,
       "cost_usd": null,
       "market_n": 3,
@@ -384,13 +384,13 @@
             "biznet_neo"
           ],
           "market_usd": null,
-          "income_usd": 50997.79,
+          "income_usd": 51001.39,
           "cost_usd": null,
-          "nav_indicative_usd": 50997.79,
+          "nav_indicative_usd": 51001.39,
           "market_n": 0,
           "income_n": 3,
           "cost_n": 0,
-          "rental_median_usd_per_hour": 4.8975,
+          "rental_median_usd_per_hour": 4.8979,
           "new_card_usd": null,
           "insufficient_sample": {
             "market": false,
